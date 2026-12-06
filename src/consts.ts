@@ -5,4 +5,7 @@ export const SITE_DESCRIPTION =
 
 export const TOOLBOX_URL = '/toolbox/';
 export const COMPANY_URL = 'https://taxlegal.jp/';
+// T&Lサポート(株)の公式LINE（@116simak）。エルメッセージで「流入経路」のURLを作ったら、ここだけ差しかえる
+export const LINE_OA_URL = 'https://line.me/R/ti/p/@116simak';
+export const LINE_OA_NAME = 'T&Lサポート｜おきなわ経営DX';
 export const CONTACT_EMAIL = 'tamashiro@taxlegal.jp';

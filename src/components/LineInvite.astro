@@ -1,0 +1,81 @@
+---
+import { LINE_OA_NAME, LINE_OA_URL } from '../consts';
+---
+
+<section class="line-invite" aria-labelledby="line-invite-heading">
+	<p class="line-invite-title" id="line-invite-heading">AIとデジタルの話を、LINEで受け取れます</p>
+	<p class="line-invite-body">
+		沖縄の小さな会社の仕事で使える方法と、新しい記事のお知らせを送ります。「うちの場合はどうしたらいい？」という相談も、そのまま送ってください。
+	</p>
+	<a
+		class="line-invite-button"
+		href={LINE_OA_URL}
+		target="_blank"
+		rel="noopener noreferrer"
+		data-cta="line-oa"
+	>
+		LINEで友だち追加する
+	</a>
+	<p class="line-invite-note">T&Lサポート(株)の公式LINE「{LINE_OA_NAME}」です。</p>
+</section>
+
+<style>
+	.line-invite {
+		margin-top: clamp(2.5rem, 6vw, 4rem);
+		padding: clamp(1.5rem, 4vw, 2.25rem);
+		border: 1px solid var(--line);
+		border-radius: var(--radius);
+		background: var(--white);
+	}
+
+	.line-invite-title {
+		margin: 0 0 0.9rem;
+		color: var(--ink);
+		font-size: clamp(1.3rem, 3vw, 1.6rem);
+		font-weight: 700;
+		line-height: 1.5;
+		word-break: auto-phrase;
+		text-wrap: pretty;
+	}
+
+	.line-invite-body {
+		margin: 0 0 1.4rem;
+		color: var(--ink-soft);
+		line-height: 1.9;
+		word-break: auto-phrase;
+	}
+
+	.line-invite-button {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 3.25rem;
+		padding: 0.8rem 1.6rem;
+		border-radius: 999px;
+		background: #06c755;
+		color: #fff;
+		font-weight: 700;
+		text-decoration: none;
+	}
+
+	.line-invite-button:hover,
+	.line-invite-button:focus-visible {
+		background: #05a948;
+		color: #fff;
+	}
+
+	.line-invite-button:focus-visible {
+		outline: 3px solid var(--coral);
+		outline-offset: 4px;
+	}
+
+	.line-invite-note {
+		margin: 0.9rem 0 0;
+		color: var(--muted);
+		font-size: 0.8rem;
+	}
+
+	@media (max-width: 560px) {
+		.line-invite-button { width: 100%; }
+	}
+</style>
