@@ -19,3 +19,11 @@
 - Codex CLI（-m gpt-6-astra）。tamashiro-product-article の generate_character_image.sh に -m を足した写しで、3枚を同時に作った。正本シート tamashiro-yusuke-character-sheet-v5.png・worried-business-owner-character-sheet-v1.png・tl-four-character-style-master-v2.png を毎回渡し、CHARACTER_GUIDE.md のコピペ用プロンプトに場面だけを足した。「ノートパソコンを出さない・文字を入れない」も書き足した
 - 正本と並べて見た：玉城（ネイビーのスーツ・青いネクタイ・黒い紐の革靴・髪と笑顔）、悩める社長（無精ひげ・グレーのブルゾン・縞のポロ・ベージュのパンツ・茶色のワークブーツ）ともに正本どおり。ノートパソコンは出ていない
 - 本文の2枚の説明文（alt）を「スマホで質問」「スマホを手に」に直した
+
+## 4回目（同じ日・玉城さんの指示「ブログ記事にもこの連携のことを書き足して」）
+
+- 節「答えから、図解マニュアルの画面へ移れる」を「AI に聞くと、出どころを付けて答える」の後に足した。冒頭の12月10日の書き足しにも一文足した
+- 図 diagram-ai-web-link.webp（docs/figures/jc-kisoku-zaishin-mcp/fig-link.html を shot.cjs で撮った）。ChatGPT の答えの見本と、図解マニュアルの見本（AI につなぐ案内・有効期限の見出し）を並べた。答えの文は get_manual_topic mitsumori#kigen の本番の答えに合わせた
+- ご支援の案内（Web 版だけ・3回目から30日に1回）は、記事の話から外れるので書いていない
+- 流れを知らない読み手に2回読ませた。1回目4件（「画面で見る」の形・「画面が動く」の意味・「リンクが付く」と言い切って後で「AI が決める」の食い違い・どの合言葉か）、2回目3件（URL の実例・押し方・合言葉の画面が出る理由）をすべて直した
+- 本体のフォルダ（tamashiro-blog）は別のセッションが codex-kimari のブランチで CLAUDE.md→AGENTS.md の改名を進めていたので触らず、worktree（tamashiro-blog-renkei・ブランチ renkei-ai-web）で作業した
