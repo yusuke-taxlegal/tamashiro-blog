@@ -50,7 +50,7 @@ AI が使えるようにした機能（ここでは「道具」と呼びます�
 
 2つ目は、管理が増えないことです。入り方は、議案まるごとチェックと同じ合言葉（申し込んだ人にメールで届く、パスワードにあたる言葉）にしました。私が管理するのは、今までどおり合言葉1つだけです。合言葉を変えれば、前の合言葉でつないだ AI も使えなくなります。
 
-![夜の事務所で、悩める社長がノートパソコンに質問し、画面から本とチェックの絵が入った吹き出しが返ってきてほっとしている。横で玉城祐輔が吹き出しを指さして親指を立てているイラスト](../../assets/blog/jc-kisoku-zaishin-mcp/worried-business-owner-tamashiro-yusuke-ask-ai.webp)
+![夜の事務所で、悩める社長が椅子に座ってスマホで質問し、スマホから本とチェックの絵が入った吹き出しが返ってきてほっとしている。横で玉城祐輔が吹き出しを指さして親指を立てているイラスト](../../assets/blog/jc-kisoku-zaishin-mcp/worried-business-owner-tamashiro-yusuke-ask-ai.webp)
 
 ## つなぐ前に用意するもの
 
@@ -126,7 +126,7 @@ claude mcp add --transport http kisoku-zaishin https://kisoku-zaishin.com/check/
 
 ## うまくつながらないとき
 
-![悩める社長がノートパソコンの前で頭をかき、上に砂が落ちきりそうな砂時計が浮かんでいる。横で玉城祐輔が金色の鍵を持ち、くるっと回る矢印の絵の下で、落ち着いて説明しているイラスト](../../assets/blog/jc-kisoku-zaishin-mcp/worried-business-owner-tamashiro-yusuke-time-limit.webp)
+![悩める社長がスマホを手に頭をかき、上に砂が落ちきりそうな砂時計が浮かんでいる。横で玉城祐輔が金色の鍵を持ち、くるっと回る矢印の絵のそばで、落ち着いて説明しているイラスト](../../assets/blog/jc-kisoku-zaishin-mcp/worried-business-owner-tamashiro-yusuke-time-limit.webp)
 
 よくある止まり方と、そのときにすることをまとめます。
 
