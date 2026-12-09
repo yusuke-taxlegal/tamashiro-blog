@@ -25,12 +25,6 @@ JC規則財審アシスタント（kisoku-zaishin.com）は、議案づくりと
 
 この記事では、できることと、ChatGPT につなぐ手順をまとめます。
 
-**2026年12月10日に書き足しました。** ChatGPT のプラグインの一覧に載りました。
-
-これまでは設定に URL を貼ってつないでいました。いまは一覧から［プラグインをインストール］を押すだけです。
-
-12月10日には、AI の答えから図解マニュアルの画面へ移れるようにもしました。
-
 ## 先に結論：自分の AI から、図解マニュアルを読めるようにしました
 
 ![自分の AI が MCP の入口を通って図解マニュアルを読みに行く仕組みの図。上から順に、ChatGPT・Claude、kisoku-zaishin.com/check/mcp と4つの道具と「最初の1回だけ合言葉」、原文の引用・資料名とページが積まれ、いちばん下に「議案ファイルは受け取らない」と書いてある](../../assets/blog/jc-kisoku-zaishin-mcp/diagram-how-mcp-works.webp)
@@ -242,3 +236,9 @@ AI が出すのは想定の番号です。議案には、発行された番号�
 - [Connecting custom MCP servers in ChatGPT（OpenAI ヘルプ）](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt)
 - [Add custom MCP server（OpenAI 開発者向けの案内）](https://developers.openai.com/api/docs/guides/developer-mode)
 - [JC規則財審アシスタント・AI につなぐ（私のサイト）](https://kisoku-zaishin.com/ai.html)
+
+## 更新履歴
+
+- 2026年12月9日：公開しました。
+- 2026年12月10日：ChatGPT のプラグインの一覧に載ったので、つなぐ手順を書き直しました。設定に URL を貼らなくても、一覧から［プラグインをインストール］を押すだけでつながります。
+- 2026年12月10日：AI の答えから、図解マニュアルの画面へ移れるようにしました。
