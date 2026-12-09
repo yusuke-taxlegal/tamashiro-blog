@@ -36,7 +36,7 @@ const wordSegmenter = new Intl.Segmenter('ja', { granularity: 'word' });
 
 // 英字と日本語の境目。かっこや句読点の内側では分けない。
 const SCRIPT_BOUNDARY =
-	/(?<=[A-Za-z0-9])(?=[^A-Za-z0-9 \-.、。」』）!?！？])|(?<=[^A-Za-z0-9 \-.「『（])(?=[A-Za-z0-9])/g;
+	/(?<=[A-Za-z0-9])(?=[^A-Za-z0-9 \-.、。」』）!?！？・])|(?<=[^A-Za-z0-9 \-.「『（・])(?=[A-Za-z0-9])/g;
 
 // 1行に入らない長い文節を、さらに折り返せる切れ目で分ける。
 // 1文字だけが行に残る分け方（「なぜSeminarFlow｜を」）はしない。
@@ -54,6 +54,15 @@ function splitLongPhrase(phrase: string): string[] {
 	// 長いカタカナ語（「フラット｜スパイラル｜ケーブル」）。どれも3文字以上に分かれるときだけ使う
 	const words = [...wordSegmenter.segment(phrase)].map((segment) => segment.segment);
 	if (words.length > 1 && words.every((word) => word.length >= 3)) return words;
+
+	// 漢字の熟語のあとにカタカナ語が続く長い文節（「規則財審｜アシスタントを」）。
+	// 漢字とカタカナの境目で、どちらも3文字以上になるときだけ分ける
+	const kanjiKatakana = [...phrase.matchAll(/(?<=[\u4E00-\u9FFF々])(?=[\u30A1-\u30FA\u30FC])/g)]
+		.map((match) => match.index)
+		.find((index) => index >= 3 && phrase.length - index >= 3);
+	if (kanjiKatakana !== undefined) {
+		return [phrase.slice(0, kanjiKatakana), ...splitLongPhrase(phrase.slice(kanjiKatakana))];
+	}
 
 	return [phrase];
 }

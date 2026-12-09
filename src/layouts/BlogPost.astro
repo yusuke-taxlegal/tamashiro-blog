@@ -199,6 +199,12 @@ const titlePhrases = splitPhrases(title);
 		margin-bottom: 1.3rem;
 		font-size: clamp(2.2rem, 4.7vw, 4.5rem);
 		overflow-wrap: anywhere;
+		text-wrap: balance;
+	}
+
+	/* パソコンでは画像と左右に並ぶので、見出しの文字を小さめにして、長い文節が途中で割れないようにする */
+	@media (min-width: 1081px) {
+		.article-copy h1 { font-size: clamp(2.2rem, 3.3vw, 3.25rem); }
 	}
 
 	/* 文節ごとのかたまり。かたまりの間でだけ折り返し、1行に入らない長い文節だけ中で折る。
@@ -212,6 +218,7 @@ const titlePhrases = splitPhrases(title);
 		max-width: 760px;
 		color: var(--ink-soft);
 		font-size: 1rem;
+		word-break: auto-phrase;
 	}
 
 	.article-meta {
