@@ -5,4 +5,4 @@
 - 図：新しく `fig-install.html`（一覧で探して［プラグインをインストール］）。`fig-routes.html` を「どちらも一覧から」に、`fig-step5`・`fig-step6` の番号を③④に。Playwright（tl-seminar-console-mcp2 の node_modules を NODE_PATH で借りた）で2倍で撮り、cwebp -q 82
 - 使わなくなった画像（screen-step1-plugins・screen-step3-form・screen-step4-create）は残してある
 - yasashii-bunsho の14項目の点検と、流れを知らない読み手（別のAI）の点検をした。指摘10件のうち、今回書いた所の「合言葉を入れるページ」が手順3の許可のページと結びつかない、を直した。ほかは前からの文で、今回は直していない
-- スマホのアプリから入れられるかは、OpenAI のヘルプに書かれていない。玉城さんの iPhone での確かめ待ち。よくある質問「スマホだけでつなげますか？」はまだ前の文のまま
+- スマホのアプリから入れられるかは、OpenAI のヘルプに書かれていない。玉城さんが iPhone の ChatGPT アプリで入れられることを確かめたので、手順1とよくある質問に書いた
