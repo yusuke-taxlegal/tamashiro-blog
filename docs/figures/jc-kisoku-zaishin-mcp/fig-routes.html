@@ -1,0 +1,25 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.lane{background:#fff;border-radius:16px;padding:18px 18px 20px;box-shadow:0 6px 18px rgba(30,40,60,.08)}
+.lane h3{font-size:19px;font-weight:800;margin-bottom:4px}
+.lane .st{font-size:13.5px;font-weight:800;border-radius:10px;padding:3px 10px;display:inline-block;margin-bottom:12px}
+.ok{background:#DCFCE7;color:#15803D}.wait{background:#FEF3C7;color:#B45309}
+.s{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px dashed #E2E8F0;font-size:15px;line-height:1.55}
+.s b{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--shu);color:var(--shu);display:grid;place-items:center;font-size:13px}
+.plan{margin-top:12px;font-size:13.5px;color:var(--sub);line-height:1.6;background:var(--soft);border-radius:10px;padding:10px 12px}
+</style></head><body><div class="stage">
+<div class="cap">Claude は一覧から、ChatGPT はいまは URL を貼って足す<small>どちらも、最後に合言葉を入れるところは同じです（2026年12月9日時点）</small></div>
+<div class="two">
+ <div class="lane"><h3>Claude</h3><span class="st ok">コネクタの一覧に載った</span>
+  <div class="s"><b>1</b>設定の「コネクタ」で一覧を開く</div>
+  <div class="s"><b>2</b>「JC規則財審アシスタント」を探して追加</div>
+  <div class="s"><b>3</b>許可のページで合言葉を入れて［つなぐ］</div>
+  <div class="plan">一度つなげば、スマホの Claude アプリからも使えます。</div></div>
+ <div class="lane"><h3>ChatGPT</h3><span class="st wait">プラグインの一覧は審査中</span>
+  <div class="s"><b>1</b>パソコンのブラウザでプラグインの画面を開く</div>
+  <div class="s"><b>2</b>「カスタム MCP サーバーを追加」で URL を貼る</div>
+  <div class="s"><b>3</b>許可のページで合言葉を入れて［つなぐ］</div>
+  <div class="plan">URL を貼る方法は、OpenAI の案内では Business などの会社向けのプランです。審査が通れば、一覧から探して足せるようになります。</div></div>
+</div>
+</div></body></html>
