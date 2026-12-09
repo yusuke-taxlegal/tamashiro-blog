@@ -338,6 +338,13 @@ a {
 	font-size: 0.72rem;
 }
 
+/* 図解（diagram-）は幅360pxの縦長で作る。パソコンでは大きくなりすぎないよう幅を絞って真ん中に置く（2026-12-10） */
+.prose img[src*="/diagram-"] {
+	width: 100%;
+	max-width: 440px;
+	margin-inline: auto;
+}
+
 .prose .article-screen {
 	margin: 2rem 0;
 }

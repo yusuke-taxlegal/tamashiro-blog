@@ -1,33 +1,42 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
 <style>
-.cols{display:flex;gap:16px}
-.col{flex:1;border-radius:16px;padding:16px 18px 18px}
-.col h3{font-size:17px;font-weight:800;margin-bottom:12px}
-.flow{display:flex;align-items:center;gap:8px;margin-bottom:12px}
-.node{flex:1;background:#fff;border-radius:12px;border:2px solid #CBD5E1;padding:10px 8px;font-size:14px;font-weight:700;text-align:center;line-height:1.45;word-break:auto-phrase}
+/* スマホで読める縦長の図。幅360px・本文15px以上（2026-12-10 玉城さん指示） */
+.stage{width:360px;padding:22px 18px 20px}
+.cap{letter-spacing:0;font-size:20px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.note{font-size:12px;line-height:1.6;margin-top:12px;color:var(--sub);word-break:auto-phrase}
+.down{text-align:center;font-size:16px;color:#94A3B8;font-weight:800;line-height:1;margin:3px 0}
+.nw{white-space:nowrap}
+.cols{display:flex;gap:10px;margin-bottom:2px}
+.col{flex:1 1 0;min-width:0;border-radius:16px;padding:12px 10px 12px}
+.col h3{font-size:16px;font-weight:800;margin-bottom:6px;text-align:center}
+.node{background:#fff;border-radius:12px;border:2px solid #CBD5E1;padding:5px 4px;font-size:15px;font-weight:700;text-align:center;line-height:1.4;word-break:auto-phrase}
 .node.x{border-color:var(--coral);background:var(--coral-l);color:var(--coral)}
 .node.ok{border-color:var(--olive);background:var(--olive-l);color:var(--olive)}
-.ar{font-size:22px}
-.ex{font-size:14px;line-height:1.7;color:var(--sub);word-break:auto-phrase}
+.down{margin:2px 0;font-size:14px}
+.ex{font-size:15px;line-height:1.55;color:var(--sub);word-break:auto-phrase;margin-top:8px;border-radius:12px;padding:7px 12px}
+.ex b{display:block;color:var(--ink);font-size:15px}
+.ex.bad{border-left:4px solid var(--coral)}.ex.good{border-left:4px solid var(--olive)}
 .bad{background:#FFF6F3}.good{background:#F6F8EE}
-.need{margin-top:16px;background:#fff;border-radius:16px;padding:14px 18px;display:flex;gap:14px;align-items:center}
-.need b{font-size:16px;flex:none}
-.chip{flex:1;background:var(--soft);border:2px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14px;line-height:1.6;word-break:auto-phrase}
-.chip strong{display:block;font-size:15px}
+.need{margin-top:12px;background:#fff;border-radius:16px;padding:10px 12px}
+.need b{display:block;font-size:16px;margin-bottom:6px}
+.chip{background:var(--soft);border:2px solid var(--line);border-radius:12px;padding:6px 10px;font-size:15px;line-height:1.5;word-break:auto-phrase}
+.chip+.chip{margin-top:8px}
+.chip strong{display:block;font-size:16px}
 </style></head><body><div class="stage">
-<div class="cap">災害のときもつながりやすいのは、空の衛星と直接やりとりするから<small>家のまわりの線や、近くの携帯電話の基地局が止まっても、使える場合があります</small></div>
+<div class="cap"><span class="nw">災害のときもつながりやすいのは、</span><br>空の衛星と直接やりとりするから<small>家のまわりの線や、近くの携帯電話の基地局が止まっても、使える場合があります</small></div>
 <div class="cols">
  <div class="col bad">
   <h3>ふだんの回線</h3>
-  <div class="flow"><div class="node">家</div><div class="ar">›</div><div class="node x">光回線の線・携帯の基地局</div><div class="ar">›</div><div class="node">インターネット</div></div>
-  <div class="ex">地震で線が切れたり、停電で基地局が止まったりすると、家からつながらなくなります。</div>
+  <div class="node">家</div><div class="down">▼</div><div class="node x">光回線の線・携帯の基地局</div><div class="down">▼</div><div class="node">インターネット</div>
  </div>
  <div class="col good">
   <h3>スターリンク</h3>
-  <div class="flow"><div class="node">家のアンテナ</div><div class="ar">›</div><div class="node ok">空の衛星</div><div class="ar">›</div><div class="node">インターネット</div></div>
-  <div class="ex">家のまわりの線や近くの基地局を通らないので、それらが止まっても使える場合があります。</div>
+  <div class="node">家のアンテナ</div><div class="down">▼</div><div class="node ok">空の衛星</div><div class="down">▼</div><div class="node">インターネット</div>
  </div>
 </div>
+<div class="ex bad">地震で線が切れたり、停電で基地局が止まったりすると、家からつながらなくなります。</div>
+<div class="ex good">家のまわりの線や近くの基地局を通らないので、それらが止まっても使える場合があります。</div>
 <div class="need"><b>使うのに要るもの</b>
  <div class="chip"><strong>電気</strong>コンセントにつないで動きます。停電の日に使うなら、ポータブル電源などの備えが別に要ります</div>
  <div class="chip"><strong>空が見える置き場所</strong>アンテナを空に向けて置きます。木や建物で少しさえぎられても動く作りです</div>

@@ -30,7 +30,7 @@ API（ほかのソフトからAIを呼び出すための窓口）を使うと、
 
 同じAIでも、会話で使うときとは条件がずいぶん違います。
 
-![会話で使うAIは、自分がその場で読んで聞き直せて、頼む内容が毎回違い、深い答えを求める。アプリに組み込むAIは、使う人が結果をそのまま受け取り、頼む内容が毎回同じで、いつも同じ品質を求めることを比べた図](../../assets/blog/gemini-api-web-app/diagram-chat-vs-app.webp)
+![上に会話で使うAI、下にアプリに組み込むAIを並べた図。会話で使うAIは、自分がその場で読んで聞き直せて、頼む内容が毎回違い、深い答えを求める。アプリに組み込むAIは、使う人が結果をそのまま受け取り、頼む内容が毎回同じで、いつも同じ品質を求める](../../assets/blog/gemini-api-web-app/diagram-chat-vs-app.webp)
 
 会話なら「ここは違う」と言い直せますが、アプリでは使う人が結果をそのまま受け取ります。100回動かして100回とも同じ出来で返ることが、何より大事です。
 
@@ -136,7 +136,7 @@ Google自身が、Geminiだけで済ませず、ほかのAIとつないで使う
 
 私の使い分けは、次の形に落ち着きました。
 
-![資料はGoogle Workspaceに置き、分析や相談の相手にはChatGPTとClaude、アプリに組み込むAIにはGeminiの小さいモデルを使い、どちらにも資料を渡す形を示した図](../../assets/blog/gemini-api-web-app/diagram-roles.webp)
+![いちばん上のGoogle Workspaceに資料を置き、その下に並べた2つの役割、分析や相談の相手のChatGPTとClaude、アプリに組み込むAIのGeminiの小さいモデルの、どちらにも資料を渡す形を示した図](../../assets/blog/gemini-api-web-app/diagram-roles.webp)
 
 「Geminiは弱い」という評判は、会話の相手として比べたときの話です。
 

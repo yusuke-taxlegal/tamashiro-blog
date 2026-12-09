@@ -1,0 +1,11 @@
+/* JC 議案まるごとチェックの記事の図。色は今の図（入口の画面の紺と青）に合わせる。画面の文字は見本 */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0B2A4A;--body:#333C46;--sub:#57606A;--mute:#6b7280;--line:#E3E6EA;--soft:#F2F7FA;--blue:#0B65B1;--blue-d:#0A4F8C;--blue-l:#E3EEF8;--link:#1D5A8A}
+html,body{background:#F2F7FA}
+body{font-family:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","IPAPGothic",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.stage{width:1010px;padding:28px 32px 30px;position:relative;background:#F2F7FA}
+.cap{font-size:24px;font-weight:800;margin-bottom:18px;letter-spacing:.02em;word-break:auto-phrase;color:var(--ink)}
+.cap small{display:block;font-size:15px;font-weight:500;color:var(--sub);margin-top:6px}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+.card{background:#fff;border-radius:16px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:18px}
+.ar{align-self:center;font-size:28px;color:var(--blue);font-weight:800;flex:none}

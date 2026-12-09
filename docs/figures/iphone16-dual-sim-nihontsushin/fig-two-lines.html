@@ -1,0 +1,46 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+/* スマホで読める縦長の図。幅360px・本文15px以上（2026-12-10 玉城さん指示） */
+.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.tag{display:inline-block;font-size:14px;font-weight:800;border-radius:999px;padding:3px 14px;margin-bottom:8px}
+.tag.before{background:#E5E7EB;color:var(--sub)}
+.tag.after{background:var(--olive);color:#fff}
+.box{background:#fff;border-radius:16px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:16px;display:flex;gap:12px;justify-content:center}
+.phone{flex:1;max-width:150px;border:4px solid var(--ink);border-radius:20px;background:var(--soft);padding:16px 8px 10px;text-align:center;position:relative}
+.phone:before{content:"";position:absolute;top:6px;left:50%;transform:translateX(-50%);width:30px;height:5px;border-radius:3px;background:var(--ink)}
+.phone.big{max-width:220px;padding:18px 12px 10px}
+.line{border-radius:10px;padding:8px 6px;font-size:15px;font-weight:700;line-height:1.45;margin-top:6px}
+.line small{display:block;font-size:13px;font-weight:500}
+.work{background:var(--blue-l);color:#1E3A8A}
+.home{background:var(--olive-l);color:#3F4A1F}
+.lbl{font-size:14px;color:var(--sub);margin-top:6px;text-align:center}
+.down{text-align:center;font-size:26px;color:#94A3B8;font-weight:800;line-height:1;margin:10px 0 8px}
+.facts{display:flex;flex-direction:column;gap:6px;margin-top:14px}
+.f{background:#fff;border-radius:12px;border:2px solid #CBD5E1;padding:9px 14px;font-size:15px;font-weight:700;line-height:1.5;word-break:auto-phrase}
+.f b{display:block;font-size:16px;margin-bottom:2px}
+.note{font-size:12px;line-height:1.6;margin-top:10px;color:var(--sub)}
+</style></head><body><div class="stage">
+<div class="cap">2台持ちから、1台へ<small>iPhone 16 は、SIMカードとeSIMで番号を2つ持てます</small></div>
+<span class="tag before">これまで</span>
+<div class="box">
+ <div class="phone"><div class="line home">プライベート<small>日本通信<br>SIMカード</small></div><div class="lbl">私用のスマホ</div></div>
+ <div class="phone"><div class="line work">仕事<small>業務用の<br>番号</small></div><div class="lbl">業務用のスマホ</div></div>
+</div>
+<div class="down">▼</div>
+<span class="tag after">いま</span>
+<div class="box">
+ <div class="phone big">
+  <div class="line home">個人の番号<small>日本通信・nano-SIM</small></div>
+  <div class="line work">仕事の番号<small>日本通信・eSIM</small></div>
+  <div class="lbl">iPhone 16 の1台</div>
+ </div>
+</div>
+<div class="facts">
+ <div class="f">● どちらの番号に電話が来ても鳴る</div>
+ <div class="f">● ネットに使うのは、片方の回線だけ</div>
+ <div class="f">● 「仕事」「個人」の名前で見分ける</div>
+</div>
+<div class="note">※ 2026年12月10日に Apple の公式ページで確かめた内容</div>
+</div></body></html>

@@ -1,25 +1,27 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
 <style>
-.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.lane{background:#fff;border-radius:16px;padding:18px 18px 20px;box-shadow:0 6px 18px rgba(30,40,60,.08)}
+/* スマホで読める縦長の図。幅360px・本文15px以上（2026-12-10 玉城さん指示） */
+.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.lane{background:#fff;border-radius:16px;padding:14px 16px 16px;box-shadow:0 6px 18px rgba(30,40,60,.08)}
+.lane+.lane{margin-top:14px}
 .lane h3{font-size:19px;font-weight:800;margin-bottom:4px}
-.lane .st{font-size:13.5px;font-weight:800;border-radius:10px;padding:3px 10px;display:inline-block;margin-bottom:12px}
-.ok{background:#DCFCE7;color:#15803D}.wait{background:#FEF3C7;color:#B45309}
-.s{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px dashed #E2E8F0;font-size:15px;line-height:1.55}
+.lane .st{font-size:14px;font-weight:800;border-radius:10px;padding:3px 10px;display:inline-block;margin-bottom:8px}
+.ok{background:#DCFCE7;color:#15803D}
+.s{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px dashed #E2E8F0;font-size:15px;line-height:1.55;word-break:auto-phrase}
 .s b{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--shu);color:var(--shu);display:grid;place-items:center;font-size:13px}
-.plan{margin-top:12px;font-size:13.5px;color:var(--sub);line-height:1.6;background:var(--soft);border-radius:10px;padding:10px 12px}
+.plan{margin-top:8px;font-size:15px;color:var(--sub);line-height:1.6;background:var(--soft);border-radius:10px;padding:9px 12px;word-break:auto-phrase}
 </style></head><body><div class="stage">
 <div class="cap">Claude も ChatGPT も、一覧から探して足せる<small>どちらも、最後に合言葉を入れるところは同じです（2026年12月10日時点）</small></div>
-<div class="two">
- <div class="lane"><h3>Claude</h3><span class="st ok">コネクタの一覧に載った</span>
-  <div class="s"><b>1</b>設定の「コネクタ」で一覧を開く</div>
-  <div class="s"><b>2</b>「JC規則財審アシスタント」を探して追加</div>
-  <div class="s"><b>3</b>許可のページで合言葉を入れて［つなぐ］</div>
-  <div class="plan">一度つなげば、スマホの Claude アプリからも使えます。</div></div>
- <div class="lane"><h3>ChatGPT</h3><span class="st ok">プラグインの一覧に載った</span>
-  <div class="s"><b>1</b>「プラグイン」で一覧を開く</div>
-  <div class="s"><b>2</b>「JC規則財審アシスタント」を探してインストール</div>
-  <div class="s"><b>3</b>許可のページで合言葉を入れて［つなぐ］</div>
-  <div class="plan">会社のワークスペースでは、管理者がプラグインを止めていると使えません。</div></div>
-</div>
+<div class="lane"><h3>Claude</h3><span class="st ok">コネクタの一覧に載った</span>
+ <div class="s"><b>1</b>設定の「コネクタ」で一覧を開く</div>
+ <div class="s"><b>2</b>「JC規則財審アシスタント」を探して追加</div>
+ <div class="s"><b>3</b>許可のページで合言葉を入れて［つなぐ］</div>
+ <div class="plan">一度つなげば、スマホの Claude アプリからも使えます。</div></div>
+<div class="lane"><h3>ChatGPT</h3><span class="st ok">プラグインの一覧に載った</span>
+ <div class="s"><b>1</b>「プラグイン」で一覧を開く</div>
+ <div class="s"><b>2</b>「JC規則財審アシスタント」を探してインストール</div>
+ <div class="s"><b>3</b>許可のページで合言葉を入れて［つなぐ］</div>
+ <div class="plan">会社のワークスペースでは、管理者がプラグインを止めていると使えません。</div></div>
 </div></body></html>

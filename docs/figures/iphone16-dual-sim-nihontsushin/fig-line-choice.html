@@ -1,0 +1,61 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.row{display:flex;gap:14px;align-items:stretch}
+.step{flex:1;display:flex;flex-direction:column;align-items:center}
+.no{font-size:13px;font-weight:800;color:#fff;background:var(--ink);border-radius:10px;padding:3px 10px;margin-bottom:6px}
+.t{font-size:16.5px;font-weight:800;margin-bottom:10px;text-align:center;word-break:auto-phrase}
+.phone{width:250px;height:440px;border:5px solid var(--ink);border-radius:34px;background:#fff;position:relative;overflow:hidden;padding:30px 14px 14px}
+.phone:before{content:"";position:absolute;top:9px;left:50%;transform:translateX(-50%);width:70px;height:16px;border-radius:9px;background:var(--ink)}
+.bar{font-size:12.5px;color:var(--mute);margin-bottom:10px}
+.h{font-size:16px;white-space:nowrap;font-weight:800;margin-bottom:10px}
+.cell{background:var(--soft);border-radius:10px;padding:10px 12px;font-size:14px;margin-bottom:7px;display:flex;justify-content:space-between;align-items:center}
+.cell.on{outline:3px solid var(--coral);background:#fff}
+.chip{font-size:12.5px;font-weight:800;border-radius:999px;padding:3px 10px}
+.work{background:var(--blue-l);color:#1E3A8A}
+.home{background:var(--olive-l);color:#3F4A1F}
+.call{background:linear-gradient(#3A4660,#1E2230);color:#fff;text-align:center}
+.call .who{font-size:22px;font-weight:800;margin-top:40px}
+.call .sub{font-size:13px;opacity:.8;margin-top:4px}
+.call .chip{display:inline-block;margin-top:14px;font-size:15px;padding:6px 16px;outline:3px solid #F9B4A2}
+.btns{position:absolute;bottom:40px;left:0;right:0;display:flex;justify-content:space-around}
+.b{width:60px;height:60px;border-radius:50%}
+.b.r{background:#DC2626}.b.g{background:#16A34A}
+.sel{text-align:center;margin-bottom:12px}
+.sel .chip{display:inline-block;font-size:14px;padding:5px 14px;outline:3px solid var(--coral)}
+.menu{background:#fff;border-radius:12px;box-shadow:0 6px 18px rgba(30,40,60,.18);padding:6px;margin:0 10px 12px}
+.menu div{padding:8px 10px;font-size:14px;border-radius:8px;display:flex;justify-content:space-between}
+.menu .ck{background:var(--soft);font-weight:700}
+.num{font-size:24px;font-weight:700;text-align:center;letter-spacing:.04em;margin-bottom:10px}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 16px}
+.keys span{height:40px;border-radius:50%;background:var(--soft);display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:600}
+.cap2{font-size:13.5px;color:var(--sub);line-height:1.6;margin-top:10px;text-align:center;word-break:auto-phrase;max-width:270px}
+</style></head><body><div class="stage">
+<div class="cap">回線に名前を付けると、かかってきた番号もかける番号も見分けやすい<small>画面はイメージです。実際の表示は iOS のバージョンで少し変わります</small></div>
+<div class="row">
+ <div class="step"><span class="no">1</span><div class="t">回線に名前を付ける</div>
+  <div class="phone"><div class="bar">設定 › モバイル通信</div><div class="h">モバイル通信プランの名称</div>
+   <div class="cell">主回線<span></span></div>
+   <div class="cell">副回線<span></span></div>
+   <div class="cell on">仕事<span class="chip work">選択中</span></div>
+   <div class="cell">個人<span></span></div>
+   <div class="cell">カスタムラベル<span>›</span></div>
+  </div>
+  <div class="cap2">番号ごとに「仕事」「個人」などを選ぶか、自分で名前を入れる</div>
+ </div>
+ <div class="step"><span class="no">2</span><div class="t">着信で、どちらの番号か分かる</div>
+  <div class="phone call"><div class="who">山田商店（見本）</div><div class="sub">携帯電話</div><span class="chip work">仕事</span>
+   <div class="btns"><span class="b r"></span><span class="b g"></span></div>
+  </div>
+  <div class="cap2">どちらの番号にかかってきたかが、着信の画面に出る</div>
+ </div>
+ <div class="step"><span class="no">3</span><div class="t">かける前に番号を選ぶ</div>
+  <div class="phone"><div class="sel"><span class="chip home">個人 ▾</span></div>
+   <div class="menu"><div class="ck">個人<span>✓</span></div><div>仕事<span></span></div></div>
+   <div class="num">090 0000 0000</div>
+   <div class="keys"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span></div>
+  </div>
+  <div class="cap2">キーパッドの上の名前を押して切り替える。連絡先は前に使った番号が選ばれる</div>
+ </div>
+</div>
+<div class="note">※ 2026年12月10日に Apple のサポートページ「eSIMでデュアルSIMを活用する」で確かめた手順をもとにした図です。番号と名前は見本です。</div>
+</div></body></html>

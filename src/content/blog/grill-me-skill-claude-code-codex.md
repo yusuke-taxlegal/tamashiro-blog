@@ -33,7 +33,7 @@ grill-me は、**やりたいことを伝えると、AIが質問を重ねて、�
 
 日本語で1問ずつ聞いてほしい方は、自分用の grill-me を作る方法もあります。
 
-![grill-me を使う前と後の流れの図。いきなり頼むと、AIがすぐ作り、決まっていないところを想像で埋めるので、できてから「そうじゃない」となってやり直しになる。grill-me を挟むと、AIがおすすめの答えつきで質問し、決まったことと決めていないことを並べて確かめてから作り始める](../../assets/blog/grill-me-skill-claude-code-codex/diagram-grill-flow.webp)
+![grill-me を使う前と後の流れを上下に並べた図。上は、いきなり頼むと、AIがすぐ作り、決まっていないところを想像で埋めるので、できてから「そうじゃない」となってやり直しになる。下は、grill-me を挟むと、AIがおすすめの答えつきで質問し、決まったことと決めていないことを並べて確かめてから作り始める](../../assets/blog/grill-me-skill-claude-code-codex/diagram-grill-flow.webp)
 
 ## grill-me は何をするのか
 
@@ -133,7 +133,7 @@ ChatGPT や Claude のチャットの画面だけを使っている方は、最�
 
 気をつけたいのは、**同じAI（Claude Code か Codex）に、2つの方法で入れないこと**です。同じスキルが2つずつ並んでしまいます。
 
-![grill-me の入れ方4つの図。Claude Code のプラグインはコマンド1行で更新も自動、grill-me を含む27個のスキルがまとめて入る。Codex のプラグインはコマンド2行で、起動するたびに更新される。grill-me だけを入れる方法は Node.js 22.20以上が要り、更新は自分でする。日本語の grill-me を自分で作る方法は、説明書のファイルを1枚置くだけで、作者の更新は届かない](../../assets/blog/grill-me-skill-claude-code-codex/diagram-install-routes.webp)
+![grill-me の入れ方4つを上から順に並べた図。上の2つがおすすめのプラグイン。Claude Code のプラグインはコマンド1行で更新も自動、grill-me を含む27個のスキルがまとめて入る。Codex のプラグインはコマンド2行で、起動するたびに更新される。grill-me だけを入れる方法は Node.js 22.20以上が要り、更新は自分でする。日本語の grill-me を自分で作る方法は、説明書のファイルを1枚置くだけで、作者の更新は届かない](../../assets/blog/grill-me-skill-claude-code-codex/diagram-install-routes.webp)
 
 ## Claude Code に入れる
 

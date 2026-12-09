@@ -33,7 +33,7 @@ JC規則財審アシスタント（kisoku-zaishin.com）は、議案づくりと
 
 ## 先に結論：自分の AI から、図解マニュアルを読めるようにしました
 
-![自分の AI が MCP の入口を通って図解マニュアルを読みに行く仕組みの図。左に ChatGPT・Claude、真ん中に kisoku-zaishin.com/check/mcp と4つの道具と「最初の1回だけ合言葉」、右に原文の引用・資料名とページが並び、下に「議案ファイルは受け取らない」と書いてある](../../assets/blog/jc-kisoku-zaishin-mcp/diagram-how-mcp-works.webp)
+![自分の AI が MCP の入口を通って図解マニュアルを読みに行く仕組みの図。上から順に、ChatGPT・Claude、kisoku-zaishin.com/check/mcp と4つの道具と「最初の1回だけ合言葉」、原文の引用・資料名とページが積まれ、いちばん下に「議案ファイルは受け取らない」と書いてある](../../assets/blog/jc-kisoku-zaishin-mcp/diagram-how-mcp-works.webp)
 
 AI から使える機能を、ここでは「道具」と呼びます。道具は次の4つで、どれも読むだけです。
 
