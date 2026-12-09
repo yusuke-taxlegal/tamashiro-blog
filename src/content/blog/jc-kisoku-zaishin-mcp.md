@@ -70,7 +70,7 @@ AI の答えの最後に、図解マニュアルの見出しへのリンクを�
 
 その URL をタップ（パソコンならクリック）すると、ブラウザで図解マニュアルのページが開き、「有効期限」の見出しの位置まで自動で下がります。文で読んだ答えを、図で見直せます。
 
-![AI の答えと図解マニュアルの画面を行き来する図。左は ChatGPT の答えの見本で、有効期限の答えと出どころの下に「画面で見る：kisoku-zaishin.com/check/manual/mitsumori#kigen」のリンクがある。右は図解マニュアルの見本で、上に「この図解は、ご自分の ChatGPT・Claude からも聞けます。AI につなぐ方法」の案内があり、「有効期限」の見出しが赤い枠で囲まれている](../../assets/blog/jc-kisoku-zaishin-mcp/diagram-ai-web-link.webp)
+![AI の答えと図解マニュアルの画面を行き来する図。上は ChatGPT の答えの見本で、有効期限の答えと出どころの下に「画面で見る：kisoku-zaishin.com/check/manual/mitsumori#kigen」のリンクがある。リンクを開くと、下の図解マニュアルの見本へ移る。図解マニュアルの上には「この図解は、ご自分の ChatGPT・Claude からも聞けます。AI につなぐ方法」の案内があり、「有効期限」の見出しが赤い枠で囲まれている](../../assets/blog/jc-kisoku-zaishin-mcp/diagram-ai-web-link.webp)
 
 議案番号を聞いたときは、番号の案を作る議案番号ガイドと、議案まるごとチェックの画面へのリンクも付きます。
 

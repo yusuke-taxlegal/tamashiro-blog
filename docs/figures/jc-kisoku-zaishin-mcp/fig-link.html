@@ -1,38 +1,39 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
 <style>
-.row{display:grid;grid-template-columns:1fr 48px 1fr;gap:10px;align-items:stretch}
-.box{background:#fff;border-radius:16px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:16px 18px;font-size:14.5px;line-height:1.6}
+/* スマホで読める縦長の図。幅360px・本文15px以上（2026-12-10） */
+.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:20px;line-height:1.45;margin-bottom:12px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.box{background:#fff;border-radius:16px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:14px 15px;font-size:15px;line-height:1.65;word-break:auto-phrase}
 .lab{font-size:13px;font-weight:800;color:var(--sub);margin-bottom:10px;letter-spacing:.04em}
-.q{background:#F1F5F9;border-radius:12px;padding:9px 12px;margin-left:40px;margin-bottom:12px}
+.q{background:#F1F5F9;border-radius:12px;padding:8px 12px;margin-left:28px;margin-bottom:10px}
 .a p+p{margin-top:8px}
 .src{color:var(--sub);font-size:13.5px}
-.lk{display:block;margin-top:10px;padding:8px 10px;border-radius:10px;background:var(--shu-l);font-size:13.5px}
-.lk u{color:var(--blue);text-decoration-thickness:1.5px;word-break:break-all}
-.mid{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:60px;font-size:30px;font-weight:800;color:#94A3B8}
-.hint{border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px}
+.lk{display:block;margin-top:10px;padding:8px 10px;border-radius:10px;background:var(--shu-l);font-size:14px}
+.lk u{display:block;color:var(--blue);text-decoration-thickness:1.5px;word-break:keep-all;font-size:13.5px}
+.arrow{display:flex;align-items:center;gap:10px;margin:10px 4px;font-size:15px;font-weight:700;color:var(--ink);word-break:auto-phrase}
+.arrow i{font-style:normal;font-size:24px;color:#94A3B8;flex:none}
+.hint{border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:14px}
 .hint b{color:var(--blue);text-decoration:underline}
-.h1{font-size:24px;font-weight:900;color:var(--kon);margin:12px 0 10px}
+.h1{font-size:19px;font-weight:900;color:var(--kon);margin:10px 0 8px}
 .sec{border:3px solid var(--shu);border-radius:12px;padding:10px 12px}
 .sec h4{font-size:16px;font-weight:800;color:var(--kon)}
-.tl{display:flex;gap:6px;margin-top:8px;font-size:12px;flex-wrap:wrap}
-.tl span{background:var(--kon-l);border-radius:8px;padding:3px 7px}
-.foot{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px;font-size:14px;font-weight:700}
-.foot div{background:#fff;border-radius:12px;padding:9px 12px}
+.tl{display:flex;gap:4px;margin-top:8px;font-size:12px;flex-wrap:wrap}
+.tl span{background:var(--kon-l);border-radius:8px;padding:3px 5px}
+.back{margin-top:10px;background:#fff;border-radius:12px;border:2px dashed #CBD5E1;padding:10px 12px;font-size:15px;font-weight:700;line-height:1.6;word-break:auto-phrase}
 </style></head><body><div class="stage">
-<div class="cap">AI の答えと、図解マニュアルの画面が行き来できる<small>答えの最後のリンクから図へ。図解の画面からは AI につなぐ方法へ（2026年12月10日〜・画面は見本）</small></div>
-<div class="row">
- <div class="box"><div class="lab">ChatGPT の答え（見本）</div>
-  <div class="q">見積書の有効期限は、いつまでにしてもらえばいい？</div>
-  <div class="a"><p>原則は、2026年12月31日までにしてもらいます。無理なときは、事業の終了日から2か月以上先の日付にします。</p>
-  <p class="src">出どころ：2026年度 会計マニュアル p.22</p>
-  <span class="lk">画面で見る：<u>kisoku-zaishin.com/check/manual/<br>mitsumori#kigen</u></span></div></div>
- <div class="mid"><span>→</span><span>←</span></div>
- <div class="box"><div class="lab">図解マニュアル（Web 版）</div>
-  <div class="hint">この図解は、ご自分の ChatGPT・Claude からも聞けます。<br><b>AI につなぐ方法</b></div>
-  <div class="h1">見積書</div>
-  <div class="sec"><h4>有効期限</h4>
-   <div class="tl"><span>予算の審議</span><span>事業の実施</span><span>終了日</span><span>12月31日</span></div></div>
- </div>
+<div class="cap">AI の答えと、図解マニュアルの画面が行き来できる<small>2026年12月10日から（画面は見本）</small></div>
+<div class="box"><div class="lab">ChatGPT の答え（見本）</div>
+ <div class="q">見積書の有効期限は、いつまでにしてもらえばいい？</div>
+ <div class="a"><p>原則は、2026年12月31日までにしてもらいます。無理なときは、事業の終了日から2か月以上先の日付にします。</p>
+ <p class="src">出どころ：2026年度 会計マニュアル p.22</p>
+ <span class="lk">画面で見る：<u>kisoku-zaishin.com/check/manual/<br>mitsumori#kigen</u></span></div></div>
+<div class="arrow"><i>▼</i>リンクを開くと、その見出しの図まで画面が動く</div>
+<div class="box"><div class="lab">図解マニュアル（Web の画面）</div>
+ <div class="hint">この図解は、ご自分の ChatGPT・Claude からも聞けます。<br><b>AI につなぐ方法</b></div>
+ <div class="h1">見積書</div>
+ <div class="sec"><h4>有効期限</h4>
+  <div class="tl"><span>予算の審議</span><span>事業の実施</span><span>終了日</span><span>12月31日</span></div></div>
 </div>
-<div class="foot"><div>→ リンクを開くと、その見出しの図まで画面が動く</div><div>← 図解の上の案内から、AI のつなぎ方へ進める</div></div>
+<div class="back">図解の上の「AI につなぐ方法」から、AI のつなぎ方へ進める</div>
 </div></body></html>
