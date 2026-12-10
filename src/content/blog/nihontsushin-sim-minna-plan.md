@@ -243,3 +243,8 @@ SIMカードは新しい端末に差し替えられますが、eSIMは再発行�
 - [日本通信SIMの注意事項](https://www.nihontsushin.com/contract_notice/TermOfUseNotesPanel_NT-GMVC.pdf)
 
 料金・仕様・申込み条件は、2026年9月26日に公式情報を確認しました。
+
+## 更新履歴
+
+- 2026年8月15日：公開しました。
+- 2026年9月26日：分かりやすく書き直し、挿絵5枚を描き直しました。
