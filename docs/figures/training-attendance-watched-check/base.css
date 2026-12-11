@@ -1,0 +1,12 @@
+/* 縦長の図の共通の見た目（iphone16-dual-sim-nihontsushin から写した） */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1f2a37;--sub:#4a5563;--mute:#6b7280;--line:#E2E8F0;--soft:#F8FAFC;--olive:#5B6B2E;--olive-l:#EEF2DF;--coral:#C2563B;--coral-l:#FBE7E0;--blue:#2563EB;--blue-l:#DBEAFE;--green:#15803D;--green-l:#DCFCE7;--amber:#B45309;--amber-l:#FEF3C7;--shu:#C8392B}
+html,body{background:#F4F1EA}
+body{font-family:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.stage{width:360px;padding:22px 18px 20px;position:relative;background:#F4F1EA}
+.cap{font-size:21px;font-weight:800;line-height:1.45;margin-bottom:14px;letter-spacing:.02em;word-break:auto-phrase}
+.cap small{display:block;font-size:14px;font-weight:500;line-height:1.6;color:var(--sub);margin-top:6px;word-break:auto-phrase}
+.note{font-size:12px;line-height:1.6;color:var(--sub);margin-top:12px;word-break:auto-phrase}
+.card{background:#fff;border-radius:16px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:14px 16px}
+.down{text-align:center;font-size:22px;color:#94A3B8;font-weight:800;line-height:1;margin:6px 0}
+p,li,div{word-break:auto-phrase}
