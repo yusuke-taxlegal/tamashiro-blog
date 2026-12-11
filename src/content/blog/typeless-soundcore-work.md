@@ -26,6 +26,19 @@ Soundcore Workをマイクにすると、相当小さい声で話しても聞き
 
 ![小さな声がMacの文字になるまでの縦長の図。小さな声で話す、襟元のSoundcore Workが拾う、Typelessが文章に整える、Macの入力欄に入る、の4段が下向きの矢印でつながっている](../../assets/blog/typeless-soundcore-work/diagram-flow.webp)
 
+<div class="affiliate-product-card">
+  <a class="affiliate-product-image" href="https://link.amazon/B0cSVIFqX" target="_blank" rel="sponsored noopener noreferrer" aria-label="Amazon.co.jpでAnker Soundcore Workを見る">
+    <img src="https://m.media-amazon.com/images/I/71u00h1LbDL._AC_SL1500_.jpg" width="1149" height="1500" loading="lazy" referrerpolicy="no-referrer" alt="Anker Soundcore Work ブラック。小さな丸い本体と充電ケース、文字起こしと要約を表示したスマホの画面" />
+  </a>
+  <div class="affiliate-product-body">
+    <p class="affiliate-product-store">Amazon.co.jp</p>
+    <h3>Anker Soundcore Work（64GB）</h3>
+    <p>襟元に付けられる小さなAIボイスレコーダーです。名前に「for Notta」が付く法人向けの商品は、音声入力モードを使えません。</p>
+    <a class="affiliate-product-button" href="https://link.amazon/B0cSVIFqX" target="_blank" rel="sponsored noopener noreferrer">Amazon.co.jpで商品を見る</a>
+    <p class="affiliate-product-disclosure">広告・アフィリエイトリンクです。価格、在庫、カラー、付属品はAmazonの商品ページでご確認ください。</p>
+  </div>
+</div>
+
 ## 前の記事の「人がいる場所では使いにくい」が軽くなった
 
 9月の記事「[話すだけで、整った文章になる。AI音声入力「Typeless」の魅力と注意点](/blog/typeless-ai-voice-typing/)」では、気をつけることの1つに「周りに人がいる場所では使いにくい」と書きました。
@@ -153,6 +166,19 @@ Typelessのホーム画面の「Soundcore Work」で［接続］を押し、マ�
 Soundcore Workをマイクにすると、小さな声で済むので、その理由がほとんど気にならなくなります。
 
 Soundcore Workを持っている人は、ファームウェアを最新にして、明日送るメールを1通、小さな声で話して作ってみてください。
+
+<div class="affiliate-product-card">
+  <a class="affiliate-product-image" href="https://link.amazon/B0cSVIFqX" target="_blank" rel="sponsored noopener noreferrer" aria-label="Amazon.co.jpでAnker Soundcore Workを見る">
+    <img src="https://m.media-amazon.com/images/I/71u00h1LbDL._AC_SL1500_.jpg" width="1149" height="1500" loading="lazy" referrerpolicy="no-referrer" alt="Anker Soundcore Work ブラック。小さな丸い本体と充電ケース、文字起こしと要約を表示したスマホの画面" />
+  </a>
+  <div class="affiliate-product-body">
+    <p class="affiliate-product-store">Amazon.co.jp</p>
+    <h3>Anker Soundcore Work（64GB）</h3>
+    <p>襟元に付けられる小さなAIボイスレコーダーです。名前に「for Notta」が付く法人向けの商品は、音声入力モードを使えません。</p>
+    <a class="affiliate-product-button" href="https://link.amazon/B0cSVIFqX" target="_blank" rel="sponsored noopener noreferrer">Amazon.co.jpで商品を見る</a>
+    <p class="affiliate-product-disclosure">広告・アフィリエイトリンクです。価格、在庫、カラー、付属品はAmazonの商品ページでご確認ください。</p>
+  </div>
+</div>
 
 <div class="affiliate-product-card">
   <a class="affiliate-product-image" href="https://www.typeless.com/?via=dfbad3" target="_blank" rel="sponsored noopener noreferrer" aria-label="Typeless公式サイトを紹介リンクで開く">

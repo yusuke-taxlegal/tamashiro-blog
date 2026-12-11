@@ -38,3 +38,9 @@
 
 - 公開（main への合流）は玉城さんの OK 待ち
 - Soundcore Work 本体の Amazon の紹介リンクは無いので付けていない。付けるなら SiteStripe のリンクが要る
+
+## 2026-12-12 追記
+
+- 玉城さんから Soundcore Work の Amazon のアソシエイトリンク（link.amazon）をもらい、購入枠を2か所（前の記事の章の前・Typeless の枠の前）に足した。行き先は ASIN B0GVH52FLS「Anker Soundcore Work (64GB) ブラック」（for Notta ではない）、tag=tamashirotool-22 を確かめた
+- 商品画像は Amazon の画像URL（m.media-amazon.com）を直接参照。ブラウザで2枚とも表示（1149×1500）を確かめた
+- 玉城さんの「公開してオッケー」で main に合流して公開
