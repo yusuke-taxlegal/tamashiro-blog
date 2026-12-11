@@ -1,0 +1,39 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.down{text-align:center;font-size:22px;color:#94A3B8;font-weight:800;line-height:1;margin:6px 0}
+.st{background:#fff;border-radius:14px;box-shadow:0 4px 12px rgba(30,40,60,.07);padding:10px 14px;display:flex;gap:10px;align-items:flex-start}
+.who{flex:none;font-size:12.5px;font-weight:800;border-radius:999px;padding:3px 10px;margin-top:2px}
+.ai{background:var(--blue-l);color:#1E3A8A}
+.app{background:var(--olive-l);color:#3F4A1F}
+.hum{background:var(--coral-l);color:#7A2E1C}
+.mt{background:#E5E7EB;color:var(--sub)}
+.tx{font-size:15.5px;font-weight:800;line-height:1.45;word-break:auto-phrase}
+.tx small{display:block;font-size:13.5px;font-weight:500;color:var(--sub);margin-top:2px}
+.note{font-size:12px;line-height:1.6;margin-top:10px;color:var(--sub);word-break:auto-phrase}
+.col{background:#fff;border-radius:16px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:12px 14px;margin-bottom:10px}
+.col .h{font-size:17px;font-weight:800;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.col ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+.col li{font-size:15px;font-weight:600;line-height:1.5;padding-left:1.2em;text-indent:-1.2em;word-break:auto-phrase}
+.col.a li:before{content:"○ ";color:#1E3A8A}
+.col.n li:before{content:"× ";color:var(--coral)}
+.col.h2 li:before{content:"● ";color:var(--coral)}
+</style></head><body><div class="stage">
+<div class="cap">AI に任せること、<br>任せないこと<small>任せない所を先に決めました</small></div>
+<div class="col a"><div class="h"><span class="who ai">AI</span>任せること</div><ul>
+ <li>Gemini のメモを、要約・決まったこと・報告されたことに分ける</li>
+ <li>報告は短くまとめる。次の動きは報告の最後に書く</li>
+</ul></div>
+<div class="col n"><div class="h"><span class="who ai">AI</span>任せないこと</div><ul>
+ <li>メモに無いことを書く</li>
+ <li>宿題を作る</li>
+ <li>人が直した下書きを書きかえる</li>
+</ul></div>
+<div class="col h2"><div class="h"><span class="who hum">人</span>人がすること</div><ul>
+ <li>下書きを読んで直す</li>
+ <li>宿題を足す（担当と期限）</li>
+ <li>確定して、チャットで知らせる</li>
+</ul></div>
+</div></body></html>
