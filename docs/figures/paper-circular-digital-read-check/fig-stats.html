@@ -1,0 +1,25 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.box{background:#fff;border-radius:16px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:16px}
+.hd{display:flex;justify-content:space-between;align-items:center;font-size:16px;font-weight:800;margin-bottom:12px}
+.hd span{font-size:14px;font-weight:700;color:var(--sub)}
+.row{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding:11px 2px}
+.row:first-of-type{border-top:none}
+.k{font-size:15px;font-weight:700;line-height:1.5}
+.k small{display:block;font-size:12px;font-weight:500;color:var(--mute)}
+.v{font-size:20px;font-weight:800;color:#2B2A27}
+.main{background:#F7F3EA;border-radius:12px;padding:12px 10px;margin:4px -2px}
+.main .v{color:var(--shu);font-size:24px}
+.dl{margin-top:12px;border:2px solid var(--ink);border-radius:12px;text-align:center;font-size:15px;font-weight:800;padding:10px 0}
+.hint{background:var(--amber-l);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.6;margin-top:12px;color:#7C3A0A}
+</style></head><body><div class="stage">
+<div class="cap">管理者が見る「回覧の数字」<small>月ごとに切り替えて見られます</small></div>
+<div class="box">
+ <div class="hd">回覧の数字 <span>‹ ○年○月 ›</span></div>
+ <div class="row"><div class="k">回した回覧<small>確認が必要なものと、お知らせ</small></div><div class="v">○件</div></div>
+ <div class="row main"><div class="k">全員確認までの日数<small>まん中の値（中央値）</small></div><div class="v">○日</div></div>
+ <div class="row"><div class="k">まだ確認が残る回覧<small>うち、期限を過ぎたもの</small></div><div class="v">○件</div></div>
+ <div class="dl">この月の確認記録を CSV で保存</div>
+</div>
+<div class="hint">紙で回した件数は、アプリでは分かりません。そこは事務局で数えてもらう前提です</div>
+</div></body></html>

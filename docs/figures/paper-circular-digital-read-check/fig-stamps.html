@@ -1,0 +1,35 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.phone{margin:0 auto;width:300px;border:6px solid var(--ink);border-radius:30px;background:#F7F3EA;padding:22px 14px 16px;position:relative}
+.phone:before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:54px;height:6px;border-radius:3px;background:var(--ink)}
+.title{font-size:17px;font-weight:800;line-height:1.5;color:#2B2A27}
+.meta{font-size:12px;color:var(--mute);margin-top:2px}
+.sum{background:#fff;border:1px solid #E7E0D0;border-radius:12px;padding:10px 12px;margin-top:10px}
+.sum b{display:block;font-size:12px;color:var(--mute);margin-bottom:4px}
+.sum p{font-size:15px;line-height:1.6}
+.lbl{font-size:13px;font-weight:700;color:var(--sub);margin:12px 0 6px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.cell{background:#fff;border:1px solid #E7E0D0;border-radius:8px;text-align:center;padding:6px 2px 6px}
+.cell .n{font-size:13px;font-weight:700}
+.han{width:38px;height:38px;margin:4px auto 2px;border-radius:50%;border:2px solid var(--shu);color:var(--shu);font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;font-family:"Hiragino Mincho ProN","Noto Serif JP",serif}
+.empty{width:38px;height:38px;margin:4px auto 2px;border-radius:50%;border:2px dashed #CBD5E1}
+.dt{font-size:11px;color:var(--mute)}
+.btn{margin-top:14px;background:var(--shu);color:#fff;border-radius:12px;text-align:center;font-size:17px;font-weight:800;padding:12px 0}
+.tag{display:inline-block;font-size:11px;font-weight:700;background:#E5E7EB;color:var(--sub);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+</style></head><body><div class="stage">
+<div class="cap">押した人の欄に、名前と日時が残る<small>紙の回覧板の押印欄と同じ見え方にしました</small></div>
+<div class="phone">
+ <div class="title">○月の役員会のご案内<span class="tag">見本</span></div>
+ <div class="meta">回した人：伊藤　期限：○月○日</div>
+ <div class="sum"><b>AIによる要約</b><p>・○月○日に役員会を開く<br>・出欠を○日までに回答<br>・資料は当日に配る</p></div>
+ <div class="lbl">確認の状況</div>
+ <div class="grid">
+  <div class="cell"><div class="n">山田</div><div class="han">山田</div><div class="dt">○/○ 9:12</div></div>
+  <div class="cell"><div class="n">鈴木</div><div class="han">鈴木</div><div class="dt">○/○ 9:40</div></div>
+  <div class="cell"><div class="n">高橋</div><div class="empty"></div><div class="dt">まだ</div></div>
+  <div class="cell"><div class="n">田中</div><div class="empty"></div><div class="dt">まだ</div></div>
+ </div>
+ <div class="btn">確認しました</div>
+</div>
+<div class="note">※ 人の名前と書類は見本です</div>
+</div></body></html>
