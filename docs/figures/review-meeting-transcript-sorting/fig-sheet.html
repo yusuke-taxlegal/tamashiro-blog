@@ -1,0 +1,38 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>.stage{width:360px;padding:18px 14px 18px}
+.cap{font-size:20px;line-height:1.45;margin-bottom:12px}
+.win{background:#fff;border-radius:12px;box-shadow:0 6px 18px rgba(30,40,60,.08);overflow:hidden}
+.bar{background:#E8F0E3;padding:7px 10px;font-size:13px;font-weight:800;color:#2F4A1F}
+.r{display:grid;grid-template-columns:22px 40px 40px 1fr;border-top:1px solid var(--line);font-size:13px;line-height:1.45}
+.r>div{padding:6px 4px;border-left:1px solid var(--line);word-break:auto-phrase}
+.r>div:first-child{border-left:none;text-align:center;color:var(--mute)}
+.r.h{background:var(--soft);font-weight:800}
+.r.t{grid-template-columns:1fr}
+.r.t div{font-weight:800}
+.r.new{background:#FFFBEB}
+.r.keep>div{color:var(--sub)}
+.tabs{display:flex;gap:4px;padding:6px 8px;background:var(--soft);border-top:1px solid var(--line)}
+.tab{font-size:12px;font-weight:800;border-radius:6px;padding:2px 8px;background:#fff;color:var(--sub);border:1px solid var(--line)}
+.tab.on{background:#2F4A1F;color:#fff;border-color:#2F4A1F}
+.legend{display:flex;flex-direction:column;gap:5px;margin-top:12px}
+.lg{font-size:14px;line-height:1.5;display:flex;gap:8px;align-items:flex-start;word-break:auto-phrase}
+.sw{flex:none;width:16px;height:16px;border-radius:4px;margin-top:3px;border:1px solid var(--line)}
+.note{font-size:12px;line-height:1.6;margin-top:10px;color:var(--sub)}
+</style></head><body><div class="stage">
+<div class="cap">書くのは、空いている行だけ</div>
+<div class="win">
+<div class="bar">意見・質問シート（見本）</div>
+<div class="r t"><div>議案名：見本の事業計画の件</div></div>
+<div class="r h"><div>No</div><div>区分</div><div>種別</div><div>意見・質問内容</div></div>
+<div class="r keep"><div>1</div><div>規則</div><div>意見</div><div>前からある行は、そのまま残す</div></div>
+<div class="r new"><div>2</div><div>財政</div><div>質問</div><div>収支予算書の金額の根拠について、説明をお願いします。</div></div>
+<div class="r new"><div>3</div><div>規則</div><div>意見</div><div>添付資料のファイル名を、決まりの形に修正願います。</div></div>
+<div class="r"><div>4</div><div></div><div></div><div></div></div>
+<div class="tabs"><span class="tab on">議案A</span><span class="tab">議案B</span><span class="tab">議案C</span></div>
+</div>
+<div class="legend">
+<div class="lg"><span class="sw" style="background:#FFFBEB"></span>AIが下書きした行。書いたあと読み戻して確かめる</div>
+<div class="lg"><span class="sw" style="background:#fff"></span>前からある行・番号・状況の欄には触らない</div>
+</div>
+<div class="note">※ 議案名と指摘は見本です。発言者の欄は省いています</div>
+</div></body></html>

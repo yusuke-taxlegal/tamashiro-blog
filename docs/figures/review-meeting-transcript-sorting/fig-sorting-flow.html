@@ -1,0 +1,33 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.down{text-align:center;font-size:24px;color:#94A3B8;font-weight:800;line-height:1;margin:6px 0}
+.down span{display:block;font-size:13px;color:var(--sub);font-weight:700;margin-top:2px}
+.note{font-size:12px;line-height:1.6;margin-top:10px;color:var(--sub)}
+.scroll{background:#fff;border-radius:14px;padding:12px 14px;border:2px dashed #CBD5E1}
+.scroll b{display:block;font-size:16px;margin-bottom:6px}
+.ln{height:7px;border-radius:4px;background:#E2E8F0;margin:5px 0}
+.ln.s{width:70%}.ln.m{width:85%}
+.trays{display:flex;flex-direction:column;gap:8px}
+.tr{background:#fff;border-radius:12px;padding:9px 12px;border-left:6px solid var(--blue)}
+.tr.b{border-left-color:var(--olive)}.tr.c{border-left-color:var(--coral)}
+.tr h4{font-size:15px;font-weight:800;margin-bottom:4px}
+.it{font-size:14px;line-height:1.5;padding:3px 0;border-top:1px solid var(--line);word-break:auto-phrase}
+.it:first-of-type{border-top:none}
+.pill{display:inline-block;font-size:12px;font-weight:800;border-radius:6px;padding:0 6px;margin-right:4px;background:var(--soft);color:var(--sub)}
+.out{background:var(--olive);color:#fff;border-radius:14px;padding:12px 14px;text-align:center;font-size:16px;font-weight:800;line-height:1.5}
+.out small{display:block;font-size:13px;font-weight:500;opacity:.9}
+</style></head><body><div class="stage">
+<div class="cap">長い文字起こしを、議案ごとに分ける<small>話した順のままでは、どの議案の話か分かりにくい</small></div>
+<div class="scroll"><b>会議の文字起こし（話した順）</b><div class="ln"></div><div class="ln m"></div><div class="ln s"></div><div class="ln"></div><div class="ln m"></div></div>
+<div class="down">▼<span>AIが議案ごと・1行1論点に分ける</span></div>
+<div class="trays">
+ <div class="tr"><h4>議案 A</h4><div class="it"><span class="pill">規則・意見</span>ファイル名の書き方を直す</div><div class="it"><span class="pill">財政・質問</span>見積の金額の根拠を聞く</div></div>
+ <div class="tr b"><h4>議案 B</h4><div class="it"><span class="pill">規則・意見</span>必要な書類を足す</div></div>
+ <div class="tr c"><h4>議案 C</h4><div class="it"><span class="pill">要確認</span>発言した人がはっきりしない</div></div>
+</div>
+<div class="down">▼<span>人が中身を見てから</span></div>
+<div class="out">意見・質問シートへ下書き<small>議案ごとのタブの、空いている行にだけ書く</small></div>
+<div class="note">※ 議案名と指摘は、説明のための見本です</div>
+</div></body></html>
