@@ -1,0 +1,30 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+/* スマホのトーク画面を見本の値で組んだ図（実在の画面の写しではない） */
+.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.phone{border:5px solid var(--ink);border-radius:30px;background:#DCE6EE;padding:18px 12px 14px;position:relative}
+.phone:before{content:"";position:absolute;top:7px;left:50%;transform:translateX(-50%);width:44px;height:6px;border-radius:3px;background:var(--ink)}
+.head{text-align:center;font-size:14px;font-weight:800;color:var(--ink);margin:4px 0 12px}
+.me{display:flex;justify-content:flex-end;margin-bottom:10px}
+.photo{width:120px;height:150px;border-radius:12px;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.08);padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.photo i{display:block;height:6px;border-radius:3px;background:#CBD5E1}
+.photo i.s{width:60%}.photo i.m{width:80%}
+.photo b{margin-top:auto;font-size:14px;text-align:right;color:var(--sub)}
+.bot{display:flex;gap:8px;align-items:flex-start;margin-bottom:10px}
+.av{flex:none;width:34px;height:34px;border-radius:50%;background:#CDB2EA;color:#3B2346;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.bubble{background:#fff;border-radius:4px 16px 16px 16px;padding:10px 12px;font-size:15px;line-height:1.6;max-width:240px;word-break:auto-phrase}
+.qr{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.qr span{border:2px solid var(--olive);background:#fff;color:var(--olive);font-size:15px;font-weight:700;border-radius:999px;padding:4px 12px}
+.note{font-size:12px;line-height:1.6;margin-top:12px;color:var(--sub)}
+</style></head><body><div class="stage">
+<div class="cap">送ったあとに届く質問は1つだけ<small>支払い方法を、下のボタンから選ぶ</small></div>
+<div class="phone">
+ <div class="head">受付の窓口</div>
+ <div class="me"><div class="photo"><i class="m"></i><i class="s"></i><i></i><i class="m"></i><i class="s"></i><b>1,650円</b></div></div>
+ <div class="bot"><div class="av">AI</div><div class="bubble">受付番号 R-0001<br>この書類の支払い方法を、下の選択肢から選んでください。</div></div>
+ <div class="qr"><span>代表立替</span><span>事業用カード</span><span>口座振替</span></div>
+</div>
+<div class="note">※ 見本の画面です。番号と金額は架空の値です</div>
+</div></body></html>
