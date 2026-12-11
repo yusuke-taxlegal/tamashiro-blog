@@ -1,0 +1,32 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.stage{width:360px;padding:20px 16px 18px}
+.cap{font-size:20px;line-height:1.45;margin-bottom:12px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.pane{background:#fff;border-radius:16px;box-shadow:0 6px 18px rgba(30,40,60,.10);padding:12px 14px}
+.ph{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:8px}
+.ph b{font-size:15px}
+.badge{font-size:12px;font-weight:800;background:var(--blue-l);color:#1E3A8A;border-radius:999px;padding:2px 10px}
+.fld{margin-top:8px}
+.fld .l{font-size:12.5px;font-weight:800;color:var(--sub)}
+.fld .v{font-size:14.5px;line-height:1.55;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:6px 9px;margin-top:3px}
+.fld.warn .v{background:#FFF7E6;border-color:#F3C77A}
+.btns{display:flex;gap:8px;margin-top:12px}
+.btn{flex:1;text-align:center;font-size:14px;font-weight:800;border-radius:10px;padding:8px 6px}
+.btn.p{background:var(--ink);color:#fff}
+.btn.s{background:#fff;border:2px solid #CBD5E1;color:var(--ink)}
+.note{font-size:12px;line-height:1.6;margin-top:10px;color:var(--sub)}
+</style></head><body><div class="stage">
+<div class="cap">面談記録の下書き<small>文字起こしを貼ると、欄ごとに案が出る（見本）</small></div>
+<div class="pane">
+ <div class="ph"><b>AIの下書き（確かめてから反映）</b></div>
+ <div class="fld"><div class="l">要約（いまの要約と置き換えます）</div><div class="v">売上は計画どおり。人件費が先月より増えた理由を確かめた。</div></div>
+ <div class="fld"><div class="l">決まったこと</div><div class="v">・来月から仕入れの発注を週1回にまとめる</div></div>
+ <div class="fld"><div class="l">お客様側のアクション</div><div class="v">・12月の賞与の予定額を知らせる（12/15まで）</div></div>
+ <div class="fld"><div class="l">こちら側のアクション</div><div class="v">・資金繰り表に賞与を入れて見直す</div></div>
+ <div class="fld"><div class="l">次回の面談日</div><div class="v">12月18日</div></div>
+ <div class="fld warn"><div class="l">聞き取りにくかった所</div><div class="v">「借入の時期」の話が聞き取れず。確かめる</div></div>
+ <div class="btns"><div class="btn s">使わない</div><div class="btn s">要約・決定だけ反映</div></div><div class="btns" style="margin-top:6px"><div class="btn p">アクションも登録して反映</div></div>
+</div>
+<div class="note">※ 内容は見本です。反映して保存するまでは記録になりません</div>
+</div></body></html>
