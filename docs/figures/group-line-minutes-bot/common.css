@@ -1,0 +1,16 @@
+/* 縦長の図（幅360px・本文15px以上） */
+.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.step{background:#fff;border-radius:14px;box-shadow:0 4px 14px rgba(30,40,60,.08);padding:12px 14px;font-size:15px;line-height:1.55;word-break:auto-phrase}
+.step b{display:block;font-size:16px;margin-bottom:2px}
+.step .n{display:inline-block;background:var(--olive);color:#fff;border-radius:999px;font-size:13px;font-weight:800;padding:1px 9px;margin-right:6px;vertical-align:2px}
+.down{text-align:center;font-size:22px;color:#94A3B8;font-weight:800;line-height:1;margin:6px 0}
+.row{display:flex;gap:8px}
+.row>.k{flex:1;border-radius:12px;padding:9px 8px;text-align:center;font-size:15px;font-weight:700;line-height:1.4;word-break:auto-phrase}
+.row>.k small{display:block;font-size:13px;font-weight:500;margin-top:2px}
+.urg{background:var(--coral-l);color:#8A2E17;border:2px solid #F0B8A6}
+.nor{background:var(--olive-l);color:#3F4A1F;border:2px solid #CBD5A0}
+.ad{background:#F1F5F9;color:var(--mute);border:2px dashed #CBD5E1}
+.note{font-size:12px;line-height:1.6;margin-top:10px;color:var(--sub)}
+.tag{display:inline-block;font-size:14px;font-weight:800;border-radius:999px;padding:3px 14px;margin-bottom:8px}
