@@ -1,0 +1,24 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="common.css">
+<style>
+.phone{border:5px solid var(--ink);border-radius:28px;background:#EEF1F5;padding:16px 10px 14px;position:relative}
+.phone:before{content:"";position:absolute;top:7px;left:50%;transform:translateX(-50%);width:44px;height:5px;border-radius:3px;background:var(--ink)}
+.top{font-size:14px;font-weight:800;text-align:center;color:var(--sub);margin:6px 0 12px}
+.time{font-size:12px;color:var(--mute);text-align:center;margin-bottom:8px}
+.msg{display:flex;gap:8px;align-items:flex-start}
+.av{flex:none;width:32px;height:32px;border-radius:50%;background:#EDE3F7;color:#5B3B7A;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.bub{background:#fff;border-radius:4px 16px 16px 16px;padding:11px 12px;font-size:15px;line-height:1.6;word-break:auto-phrase;box-shadow:0 2px 6px rgba(30,40,60,.06)}
+.bub .it{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.bub b{color:#5B3B7A}
+.memo{display:block;margin-top:4px;font-size:13px;color:var(--sub);background:#F7F2FB;border-radius:8px;padding:5px 8px}
+</style></head><body><div class="stage">
+<div class="cap">朝8時に届く知らせ<small>AI秘書から担当者への1通（見本）</small></div>
+<div class="phone">
+ <div class="top">AI秘書</div>
+ <div class="time">8:00</div>
+ <div class="msg"><div class="av">R</div><div class="bub">おはようございます。この数日の準備です。
+  <div class="it"><b>土曜：例会</b><br>会場の予約がまだ「対応待ち」のままです。</div>
+  <div class="it"><b>月曜：理事会</b><br>資料の締切は前の日です。<span class="memo">メモ：去年は前の日に資料がそろわず、慌ただしかった</span></div>
+ </div></div>
+</div>
+<div class="note">※ 急いで伝えることが無い日は、何も送りません。</div>
+</div></body></html>

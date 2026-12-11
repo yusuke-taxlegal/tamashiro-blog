@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="common.css">
+<style>
+.res{border-radius:14px;padding:11px 13px;font-size:15px;line-height:1.55;word-break:auto-phrase;margin-top:8px}
+.res b{display:block;font-size:16px;margin-bottom:3px}
+.ok{background:var(--olive-l);border:2px solid #CBD5A0;color:#2F3818}
+.hold{background:#FEF3C7;border:2px solid #F5D78A;color:#6B4A08}
+.if{font-size:14px;font-weight:800;color:var(--sub);margin-top:12px}
+</style></head><body><div class="stage">
+<div class="cap">届いた案内のPDFの<br>振り分け方<small>AIが読んで、カレンダーに入れるかを決める</small></div>
+<div class="step"><b>案内のPDFが届く</b>ドライブの受付のフォルダに置かれる</div>
+<div class="down">▼</div>
+<div class="step"><b>AIが中身を読む</b>日程の案内かどうか、日付と件名を確かめる</div>
+<div class="if">日付と件名が、はっきり1つに決まる</div>
+<div class="res ok"><b>カレンダーに登録する</b>PDFのリンクも付ける。時刻や担当など、書いていないことは入れない</div>
+<div class="if">日付があいまい・候補が2つ以上・読み取りに自信がない</div>
+<div class="res hold"><b>登録しないで「要確認」へ</b>人に確かめてもらうことを、対応待ちに書き残す</div>
+</div></body></html>
