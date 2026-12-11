@@ -1,0 +1,21 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.box{border-radius:16px;padding:14px 16px;margin-bottom:12px}
+.box h3{font-size:17px;font-weight:800;margin-bottom:4px}
+.box p{font-size:14px;line-height:1.6;margin-bottom:8px;word-break:auto-phrase}
+.box ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+.box li{font-size:15px;line-height:1.55;background:#fff;border-radius:10px;padding:6px 10px;word-break:auto-phrase}
+.red{background:#FEE2E2;border:2px solid #F87171} .red h3{color:#991B1B}
+.yel{background:#FEF9C3;border:2px solid #FACC15} .yel h3{color:#713F12}
+.note{font-size:12px;line-height:1.6;margin-top:2px;color:var(--sub)}
+</style></head><body><div class="stage">
+<div class="cap">色ごとに、見ていること<small>取り込む前に、全部の行を点検する</small></div>
+<div class="box red"><h3>赤：このままでは、はじかれる</h3><p>直さないと書き出せない</p><ul>
+<li>日付が読めない・会計期間の外</li><li>金額が読めない・0円</li><li>入金と出金の両方に金額がある</li><li>会計ソフトで使えない文字（一部の旧字体など）</li><li>通帳の残高が計算と合わない</li></ul></div>
+<div class="box yel"><h3>黄：人が決める</h3><p>道具が勝手に決めない</p><ul>
+<li>科目が決まっていない</li><li>日付・金額・内容が同じ行がある（二重の疑い）</li><li>税率が読めない</li><li>記帳代行で「要確認」になっていた行</li></ul></div>
+<div class="note">※ 試作で点検している主なもの</div>
+</div></body></html>
