@@ -1,0 +1,41 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.stage{width:1010px;padding:24px 28px 26px}
+.win{background:#fbf6ea;border-radius:14px;box-shadow:0 6px 18px rgba(30,40,60,.1);overflow:hidden;border:1px solid #E7DCC0}
+.bar{display:flex;align-items:center;gap:14px;padding:12px 20px;background:#f8edcd;font-size:16px}
+.bar .app{font-weight:800;font-size:18px;color:#5f6f3b}.bar .sp{flex:1}
+.bar .btn{background:#5f6f3b;color:#fff;border-radius:10px;padding:8px 18px;font-weight:800}
+.body{padding:18px 22px}
+.date{font-size:22px;font-weight:800;margin-bottom:12px}
+.date small{font-size:15px;color:var(--sub);font-weight:500;margin-left:10px}
+.make{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}
+.m{background:#fff;border-radius:12px;border:2px solid #E7DCC0;padding:12px;text-align:center}
+.m .n{font-size:15px;color:var(--sub)}.m .q{font-size:30px;font-weight:800;color:#5f6f3b}
+.m .q small{font-size:15px;color:var(--sub)}
+h4{font-size:17px;margin-bottom:8px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:16px}
+th,td{padding:10px 12px;border-bottom:1px solid #EFE6CF;text-align:left}
+th{background:#f3e6c2;font-size:14px;color:var(--sub)}
+td.t{font-size:20px;font-weight:800;width:90px}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+</style></head><body><div class="stage">
+<div class="win">
+<div class="bar"><span class="app">予約受付（見本）</span><span>今日</span><span>写真で受付</span><span>注文一覧</span><b>仕込み表</b><span class="sp"></span><span class="btn">印刷する</span></div>
+<div class="body">
+<div class="date">12月20日（日）<small>受付済み 3件</small></div>
+<div class="make">
+<div class="m"><div class="n">白まんじゅう</div><div class="q">60<small> 個</small></div></div>
+<div class="m"><div class="n">紅白まんじゅう</div><div class="q">20<small> 組</small></div></div>
+<div class="m"><div class="n">折詰</div><div class="q">8<small> 個</small></div></div>
+<div class="m"><div class="n">重箱</div><div class="q">3<small> 段</small></div></div>
+</div>
+<h4>お渡しの順番</h4>
+<table>
+<tr><th>時刻</th><th>お名前</th><th>品物</th><th>受け取り方</th></tr>
+<tr><td class="t">9:30</td><td>見本 花子 様</td><td>白まんじゅう 30・折詰 4</td><td>店頭</td></tr>
+<tr><td class="t">10:00</td><td>見本 太郎 様</td><td>紅白まんじゅう 20</td><td>店頭</td></tr>
+<tr><td class="t">11:00</td><td>見本 一郎 様</td><td>重箱 3・折詰 4</td><td>配達</td></tr>
+</table>
+</div></div>
+<div class="note">※ 店名・品物・名前はすべて見本です</div>
+</div></body></html>
