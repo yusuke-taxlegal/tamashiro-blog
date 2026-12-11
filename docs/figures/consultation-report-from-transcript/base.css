@@ -1,0 +1,30 @@
+/* 縦長の図の共通の見た目（iphone16-dual-sim-nihontsushin から写した） */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1f2a37;--sub:#4a5563;--mute:#6b7280;--line:#E2E8F0;--soft:#F8FAFC;--olive:#5B6B2E;--olive-l:#EEF2DF;--coral:#C2563B;--coral-l:#FBE7E0;--blue:#2563EB;--blue-l:#DBEAFE;--amber:#B45309;--amber-l:#FEF3C7}
+html,body{background:#F4F1EA}
+body{font-family:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.stage{width:360px;padding:22px 18px 20px;background:#F4F1EA}
+.cap{font-size:21px;font-weight:800;line-height:1.45;margin-bottom:14px;word-break:auto-phrase}
+.cap small{display:block;font-size:14px;font-weight:500;color:var(--sub);line-height:1.6;margin-top:6px;word-break:auto-phrase}
+.tag{display:inline-block;font-size:14px;font-weight:800;border-radius:999px;padding:3px 14px;margin-bottom:8px}
+.tag.ai{background:var(--olive);color:#fff}
+.tag.me{background:var(--coral);color:#fff}
+.tag.gray{background:#E5E7EB;color:var(--sub)}
+.step{background:#fff;border-radius:14px;box-shadow:0 4px 14px rgba(30,40,60,.08);padding:12px 14px;font-size:15px;line-height:1.55;word-break:auto-phrase}
+.step b{display:block;font-size:16px;margin-bottom:2px}
+.step .who{float:right;font-size:12px;font-weight:800;border-radius:999px;padding:1px 9px;margin-left:6px}
+.who.ai{background:var(--olive-l);color:#3F4A1F}
+.who.me{background:var(--coral-l);color:#8A3520}
+.step.me{border:2px solid var(--coral)}
+.step.stop{border:2px dashed #94A3B8;background:var(--soft)}
+.down{text-align:center;font-size:22px;color:#94A3B8;font-weight:800;line-height:1;margin:6px 0}
+.row{display:flex;gap:10px}
+.row>.col{flex:1}
+.box{background:#fff;border-radius:14px;box-shadow:0 4px 14px rgba(30,40,60,.08);padding:12px;font-size:15px;line-height:1.55;word-break:auto-phrase}
+.box h4{font-size:16px;margin-bottom:6px}
+.box ul{list-style:none}
+.box li{padding:3px 0;border-bottom:1px dashed var(--line)}
+.box li:last-child{border-bottom:none}
+.olive{background:var(--olive-l)}
+.coral{background:var(--coral-l)}
+.note{font-size:12px;line-height:1.6;margin-top:12px;color:var(--sub)}
