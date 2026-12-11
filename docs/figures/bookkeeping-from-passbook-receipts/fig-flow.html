@@ -1,0 +1,33 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.inbox{background:var(--coral);color:#fff;border-radius:16px;padding:14px 16px;text-align:center}
+.inbox b{display:block;font-size:18px;margin-bottom:4px}
+.inbox span{font-size:14px;line-height:1.6}
+.step{background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:10px 14px;display:flex;gap:10px;align-items:center}
+.no{flex:none;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center}
+.t{font-size:16px;font-weight:800;line-height:1.45;word-break:auto-phrase}
+.t small{display:block;font-size:13px;font-weight:500;color:var(--sub)}
+.down{text-align:center;font-size:16px;color:#94A3B8;line-height:1;margin:5px 0}
+.out{display:flex;gap:8px}
+.out div{flex:1;background:var(--olive-l);border:2px solid var(--olive);border-radius:12px;padding:8px;text-align:center;font-size:15px;font-weight:800;color:#3F4A1F;line-height:1.45}
+.q{background:#FEF3C7;border:2px solid var(--amber)}
+.q .no{background:var(--amber)}
+.note{font-size:12px;line-height:1.6;margin-top:10px;color:var(--sub)}
+</style></head><body><div class="stage">
+<div class="cap">受け箱に置いてから、収支表ができるまで<small>事業者は書類を分けなくてよい</small></div>
+<div class="inbox"><b>受け箱（1か所だけ）</b><span>通帳・カード明細・領収書・請求書を<br>そのまま入れる</span></div>
+<div class="down">▼</div>
+<div class="step"><div class="no">1</div><div class="t">AIが書類の種類を見分けて仕分ける</div></div>
+<div class="down">▼</div>
+<div class="step"><div class="no">2</div><div class="t">通帳とカード明細から仕訳を作る<small>紙の通帳は、残高を計算で検算する</small></div></div>
+<div class="down">▼</div>
+<div class="step"><div class="no">3</div><div class="t">領収書を明細に突き合わせる</div></div>
+<div class="down">▼</div>
+<div class="step q"><div class="no">4</div><div class="t">分からない取引を質問票にする<small>答えを人が受け取り、仕訳に反映</small></div></div>
+<div class="down">▼</div>
+<div class="out"><div>月別・年間の<br>収支表</div><div>会計ソフト用の<br>CSV</div></div>
+<div class="note">※ 税額の計算と申告書の作成はしません</div>
+</div></body></html>

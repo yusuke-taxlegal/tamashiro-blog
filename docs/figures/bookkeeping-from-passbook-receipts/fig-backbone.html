@@ -1,0 +1,22 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.spine{background:var(--ink);color:#fff;border-radius:14px;padding:12px 14px;font-size:16px;font-weight:800;line-height:1.5;text-align:center}
+.spine small{display:block;font-size:13px;font-weight:500;color:#CBD5E1}
+.lead{font-size:15px;font-weight:700;margin:14px 0 8px;line-height:1.5;word-break:auto-phrase}
+.c{background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:11px 14px;margin-bottom:9px;border-left:8px solid}
+.c.g{border-color:var(--green)} .c.y{border-color:var(--amber)} .c.b{border-color:var(--blue)}
+.c b{display:block;font-size:16px;margin-bottom:3px}
+.c span{font-size:14px;color:var(--sub);line-height:1.6;display:block;word-break:auto-phrase}
+.note{font-size:12px;line-height:1.6;margin-top:6px;color:var(--sub)}
+</style></head><body><div class="stage">
+<div class="cap">通帳とカード明細を「背骨」にする<small>領収書は、仕訳を増やさず証拠として結びつける</small></div>
+<div class="spine">通帳・カード明細の1行 ＝ 仕訳の1行<small>カードの引き落としの行は、二重にしない</small></div>
+<div class="lead">領収書1枚ごとに、明細の中から相手を探す</div>
+<div class="c g"><b>見つかった → 結びつけるだけ</b><span>金額が同じ・日付が前後3日以内・店名が摘要と合う明細が1件だけ</span></div>
+<div class="c y"><b>迷う → 要確認へ</b><span>日付が4〜7日離れている、候補が複数ある、金額の読み取りに自信がない</span></div>
+<div class="c b"><b>見つからない → 現金払いとして仕訳</b><span>明細のどこにもない領収書だけ、新しい仕訳にする</span></div>
+<div class="note">※ 日数は既定の設定。事業者ごとに変えられる</div>
+</div></body></html>
