@@ -1,0 +1,26 @@
+/* 事例記事の図の共通の見た目。図は幅360pxの縦長（スマホで読めるように） */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1f2a37;--sub:#4a5563;--mute:#6b7280;--line:#E2E8F0;--soft:#F8FAFC;--olive:#5B6B2E;--olive-l:#EEF2DF;--coral:#C2563B;--coral-l:#FBE7E0;--blue:#2563EB;--blue-l:#DBEAFE;--amber:#B45309;--amber-l:#FEF3C7}
+html,body{background:#F4F1EA}
+body{font-family:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.stage{width:360px;padding:22px 18px 20px;background:#F4F1EA}
+.cap{font-size:21px;font-weight:800;line-height:1.45;margin-bottom:14px;word-break:auto-phrase}
+.cap small{display:block;font-size:14px;font-weight:500;color:var(--sub);line-height:1.6;margin-top:4px}
+.legend{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.legend span{font-size:13px;font-weight:700;border-radius:999px;padding:3px 12px}
+.who-h{background:var(--coral);color:#fff}
+.who-a{background:var(--olive);color:#fff}
+.who-p{background:#64748B;color:#fff}
+.step{background:#fff;border-radius:14px;box-shadow:0 4px 14px rgba(30,40,60,.08);padding:12px 14px;border-left:6px solid var(--olive)}
+.step.h{border-left-color:var(--coral)}
+.step.p{border-left-color:#64748B}
+.step .t{font-size:16px;font-weight:800;line-height:1.5;word-break:auto-phrase}
+.step .d{font-size:15px;color:var(--sub);line-height:1.6;margin-top:3px;word-break:auto-phrase}
+.step .tag{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:1px 9px;margin-bottom:4px;color:#fff;background:var(--olive)}
+.step.h .tag{background:var(--coral)}
+.step.p .tag{background:#64748B}
+.down{text-align:center;font-size:20px;color:#94A3B8;font-weight:800;line-height:1;margin:5px 0}
+.card{background:#fff;border-radius:14px;box-shadow:0 4px 14px rgba(30,40,60,.08);padding:12px 14px;margin-top:10px}
+.card .t{font-size:16px;font-weight:800;line-height:1.5;word-break:auto-phrase}
+.card .d{font-size:15px;color:var(--sub);line-height:1.6;margin-top:3px;word-break:auto-phrase}
+.note{font-size:12px;line-height:1.6;margin-top:12px;color:var(--sub);word-break:auto-phrase}
