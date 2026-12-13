@@ -4,11 +4,11 @@ description: '同窓会の幹事は、名簿集めと会費の確認で手が止
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/alumni-roster-fee-web/hero-tamashiro-yusuke-rira-reunion.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（同窓会の受付の机で、玉城祐輔がスマホの登録画面を手で示し、Riraがチェックの並んだタブレットを持っている。確認のメールの封筒が飛んでいく）
-     生成後の保存先: src/assets/blog/alumni-roster-fee-web/hero-tamashiro-yusuke-rira-reunion.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/alumni-roster-fee-web/hero-tamashiro-yusuke-rira-reunion.webp' を足す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, worried-business-owner-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 同窓会の幹事を引き受けると、最初にぶつかるのが名簿です。
 
@@ -27,10 +27,7 @@ accent: 'ink'
 
 名簿集めと会費の確認は、手間のわりに間違いが許されない作業です。
 
-<!-- 画像プレースホルダー: 夜の居間で、同窓会の幹事を引き受けた悩める社長が、たくさんのトークが重なったスマホと、空欄の多い古いクラス名簿を前に困っている
-     生成後の保存先: src/assets/blog/alumni-roster-fee-web/worried-business-owner-reunion-roster.webp
-     alt: 同窓会の幹事を引き受けた悩める社長が、スマホのトークと古い名簿を前に困っている
-     → 画像設置後、この行を ![同窓会の幹事を引き受けた悩める社長が、スマホのトークと古い名簿を前に困っている](../../assets/blog/alumni-roster-fee-web/worried-business-owner-reunion-roster.webp) に置き換える -->
+![同窓会の幹事を引き受けた悩める社長が、スマホのトークと古い名簿を前に困っている](../../assets/blog/alumni-roster-fee-web/worried-business-owner-reunion-roster.webp)
 
 送ってもらった連絡先を書き写すと、写し間違いが出ます。
 
