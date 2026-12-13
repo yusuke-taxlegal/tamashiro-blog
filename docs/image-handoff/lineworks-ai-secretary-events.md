@@ -1,5 +1,7 @@
 # 画像の引き継ぎ：lineworks-ai-secretary-events
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 > ChatGPTで GPT Image 2 を選び、記載の正本シートを画像添付のうえ、下記プロンプトをそのまま貼り付けて生成してください。
 > 生成後は `CHARACTER_GUIDE.md` の「生成後の確認項目」で崩れがないか確認し、`.webp` に変換して指定パスへ保存し、チェックを入れてください。
 
@@ -19,7 +21,7 @@
 - alt：朝、Rira🌸が壁のカレンダーを指さし、スマホを持った玉城祐輔にこの数日の準備を知らせているイラスト
 - 添付する正本シート：tamashiro-yusuke-character-sheet-v5.png、rira-character-sheet-v3.png、2026-09-19_style-unified/tl-four-character-style-master-v2.png（正本の場所：`00_Obsidian/01_T&L_収益化プロジェクト/brand-assets/tl-support/character-sheets/`）
 - 縦横比：3:2（1536x1024）。切らずにそのまま使う
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached tamashiro-yusuke-character-sheet-v5.png as the canonical illustration identity reference. Do not use a portrait photo to regenerate his face.
@@ -43,7 +45,7 @@ Aspect ratio: 3:2
 - alt：何も届いていないスマホの画面を見つめ、玉城祐輔があごに手を当てて考えているイラスト
 - 添付する正本シート：tamashiro-yusuke-character-sheet-v5.png（正本の場所：`00_Obsidian/01_T&L_収益化プロジェクト/brand-assets/tl-support/character-sheets/`）
 - 縦横比：3:2（1536x1024）。切らずにそのまま使う
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached tamashiro-yusuke-character-sheet-v5.png as the canonical illustration identity reference. Do not use a portrait photo to regenerate his face.

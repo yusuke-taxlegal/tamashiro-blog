@@ -4,12 +4,11 @@ description: '宜野湾JCのLINE WORKSに、行事の準備を毎朝知らせる
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/lineworks-ai-secretary-events/hero-tamashiro-yusuke-rira-morning-notice.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（朝、Rira🌸がカレンダーを指さしながら、玉城祐輔のスマホに今日の準備を知らせている場面）
-     生成後の保存先: src/assets/blog/lineworks-ai-secretary-events/hero-tamashiro-yusuke-rira-morning-notice.webp
-     alt: 朝、Rira🌸が壁のカレンダーを指さし、スマホを持った玉城祐輔にこの数日の準備を知らせているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/lineworks-ai-secretary-events/hero-tamashiro-yusuke-rira-morning-notice.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 行事の前の日になって、「会場の予約、だれか取った？」と慌てる。
 
@@ -91,10 +90,7 @@ AI秘書は、AIの会社に前払いした残高で動いていました。そ�
 
 私が気づいたのは10月3日です。約4週間、止まっていることにだれも気づきませんでした。
 
-<!-- 画像プレースホルダー: 何も届かないスマホを見て、玉城祐輔があごに手を当てて考えている場面
-     生成後の保存先: src/assets/blog/lineworks-ai-secretary-events/tamashiro-yusuke-silent-phone.webp
-     alt: 何も届いていないスマホの画面を見つめ、玉城祐輔があごに手を当てて考えているイラスト
-     → 画像設置後、このコメントを上の alt と保存先を使った画像の行に置き換える -->
+![何も届いていないスマホの画面を見つめ、玉城祐輔があごに手を当てて考えているイラスト](../../assets/blog/lineworks-ai-secretary-events/tamashiro-yusuke-silent-phone.webp)
 
 気づけなかった理由は、毎朝の知らせを「急いで伝えることが無い日は送らない」にしていたことです。
 
