@@ -1,5 +1,7 @@
 # 画像の引き継ぎ：ブログは、自分専用の「書き方スキル」で書く
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 > ChatGPTで GPT Image 2 を選び、記載の正本シートを画像添付のうえ、下記プロンプトをそのまま貼り付けて生成してください。
 > 生成後は `CHARACTER_GUIDE.md` の「生成後の確認項目」で崩れがないか確認し、`.webp` に変換して指定パスへ保存し、チェックを入れてください。
 
@@ -9,7 +11,7 @@ PC の Claude Code なら「イラスト含め、仕上げたい」と言えば�
 
 ## 1. ヒーロー（フロントマターの heroImage）
 
-- [ ] 生成・目視確認・設置
+- [x] 生成・目視確認・設置
 - 保存先：`src/assets/blog/my-own-blog-writing-skill/hero-tamashiro-yusuke-rira-blog-skill.webp`
 - alt：玉城祐輔がノートパソコンの記事とスマホの記事を見比べ、横でRira🌸が点検表を持ってうなずいているイラスト
 - 添付する正本シート：tamashiro-yusuke-character-sheet-v5.png、rira-character-sheet-v3.png、tl-four-character-style-master-v2.png
@@ -29,7 +31,7 @@ Aspect ratio: 3:2
 
 ## 2. 本文「挿絵は、正本のキャラクターと見比べて作る」
 
-- [ ] 生成・目視確認・設置
+- [x] 生成・目視確認・設置
 - 保存先：`src/assets/blog/my-own-blog-writing-skill/rira-compare-canonical-sheet.webp`
 - alt：Rira🌸が机の上でキャラクターの見本の紙と新しく描いた挿絵を並べ、虫めがねで髪型や服がそろっているか見比べているイラスト
 - 添付する正本シート：rira-character-sheet-v3.png、tl-four-character-style-master-v2.png

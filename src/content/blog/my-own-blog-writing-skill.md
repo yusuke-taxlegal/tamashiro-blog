@@ -4,11 +4,11 @@ description: 'AIにブログを手伝ってもらうとき、毎回の注意を�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/my-own-blog-writing-skill/hero-tamashiro-yusuke-rira-blog-skill.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 玉城祐輔がノートパソコンの記事とスマホの記事を見比べ、横でRira🌸が点検表を持ってうなずいている場面
-     生成後の保存先: src/assets/blog/my-own-blog-writing-skill/hero-tamashiro-yusuke-rira-blog-skill.webp
-     → 画像設置後、このコメントを消し、フロントマターに heroImage を足す。引き継ぎは docs/image-handoff/my-own-blog-writing-skill.md -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 AIにブログの下書きを頼むと、文はすぐに出てきます。
 
@@ -48,10 +48,7 @@ AIに頼むときの注意は、だいたい毎回同じです。
 
 ## 挿絵は、正本のキャラクターと見比べて作る
 
-<!-- 画像プレースホルダー: 正本のキャラクターと新しい挿絵を見比べるRira🌸
-     生成後の保存先: src/assets/blog/my-own-blog-writing-skill/rira-compare-canonical-sheet.webp
-     alt: Rira🌸が机の上でキャラクターの見本の紙と新しく描いた挿絵を並べ、虫めがねで髪型や服がそろっているか見比べているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/my-own-blog-writing-skill/rira-compare-canonical-sheet.webp) に置き換える -->
+![Rira🌸が机の上でキャラクターの見本の紙と新しく描いた挿絵を並べ、虫めがねで髪型や服がそろっているか見比べているイラスト](../../assets/blog/my-own-blog-writing-skill/rira-compare-canonical-sheet.webp)
 
 記事の挿絵には、私と、AI秘書の Rira🌸 などのキャラクターを使います。
 
