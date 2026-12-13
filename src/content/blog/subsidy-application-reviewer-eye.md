@@ -4,12 +4,11 @@ description: '持続化補助金の申請書を、審査の着眼点に沿って
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/subsidy-application-reviewer-eye/hero-tamashiro-yusuke-worried-business-owner-review.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（申請書を審査する側の目で読む場面）
-     生成後の保存先: src/assets/blog/subsidy-application-reviewer-eye/hero-tamashiro-yusuke-worried-business-owner-review.webp
-     alt: 悩める社長が不安そうに補助金の申請書を持ち、向かいの玉城祐輔が大きな虫めがねで申請書の一か所を読みながら、やさしく指さしているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/subsidy-application-reviewer-eye/hero-tamashiro-yusuke-worried-business-owner-review.webp' を足し、この行を消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, worried-business-owner-character-sheet-v1.png, tl-four-character-style-master-v2.png, rira-character-sheet-v3.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 補助金の申請書を書き上げたあと、読み直してはいるけれど、どこが弱いのか自分では分からない。
 
@@ -81,10 +80,7 @@ AIに「この申請書を見て」とだけ頼むと、目についた所から
 
 審査する側の役をさせるからこそ、させないことも決めています。
 
-<!-- 画像プレースホルダー: 本文挿絵（直す順番を説明する場面）
-     生成後の保存先: src/assets/blog/subsidy-application-reviewer-eye/rira-worried-business-owner-fix-order.webp
-     alt: Rira🌸が5つの色分けされた欄のあるクリップボードを見せて順番に説明し、悩める社長が申請書を持ってうなずいているイラスト
-     → 画像設置後、この行を、上の alt と保存先を使った画像の行（../../assets/blog/ から始まるパス）に置き換える -->
+![Rira🌸が5つの色分けされた欄のあるクリップボードを見せて順番に説明し、悩める社長が申請書を持ってうなずいているイラスト](../../assets/blog/subsidy-application-reviewer-eye/rira-worried-business-owner-fix-order.webp)
 
 採択されるかどうかの予想はさせません。「これなら通ります」も「必ず落ちます」も言わせない決まりです。
 
