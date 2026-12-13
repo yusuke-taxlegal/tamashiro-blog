@@ -4,11 +4,11 @@ description: '社長が領収書をため込む会社に向けて、LINEに写�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/receipts-via-line/hero-worried-business-owner-rira-line-receipt.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 領収書をLINEに送る社長とRira🌸
-     生成後の保存先: src/assets/blog/receipts-via-line/hero-worried-business-owner-rira-line-receipt.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/receipts-via-line/hero-worried-business-owner-rira-line-receipt.webp' を足す -->
+<!-- product-article-character-sheets: worried-business-owner-character-sheet-v1.png, rira-character-sheet-v3.png, tamashiro-yusuke-character-sheet-v5.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 月末になると、社長の財布やカバンから、くしゃくしゃの領収書がまとめて出てくる。
 
@@ -72,10 +72,7 @@ LINEに送られた画像は、あとから取りに行こうとしても、取�
 
 経理の仕組みでは、AIに何をさせるかより、何をさせないかを先に決めることが大切だと考えています。
 
-<!-- 画像プレースホルダー: 仕訳の案を1件ずつ確かめる場面
-     生成後の保存先: src/assets/blog/receipts-via-line/tamashiro-yusuke-approve-one-by-one.webp
-     alt: 玉城祐輔がノートパソコンの前で、画面のカードを1件ずつ確かめてボタンを押しているイラスト
-     → 画像設置後、この行を画像の記法に置き換える（alt は上、パスは保存先） -->
+![玉城祐輔がノートパソコンの前で、画面のカードを1件ずつ確かめてボタンを押しているイラスト](../../assets/blog/receipts-via-line/tamashiro-yusuke-approve-one-by-one.webp)
 
 決めたことは次のとおりです。
 

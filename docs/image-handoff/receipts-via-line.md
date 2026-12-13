@@ -4,12 +4,13 @@
 > 生成後は `CHARACTER_GUIDE.md` の「生成後の確認項目」で崩れがないか確認し、`.webp` に変換して指定パスへ保存し、チェックを入れてください。
 
 - 記事を書いた日（2026-12-12）に Codex CLI での生成を試しましたが、利用枠切れ（out of credits）で8枚すべて作れませんでした。そのため、この記事の挿絵2枚はすべて引き継ぎです。
+- 状態：設置済み（2026-12-13 Codex CLI で生成・正本と目視で照合）
 - 正本シートの場所：`~/Cursor/00_Obsidian/01_T&L_収益化プロジェクト/brand-assets/tl-support/character-sheets/`
 - 画像がそろったら、AGENTS.md の「画像がそろった後の手順」で仕上げる（heroImage を足す・本文のコメントを画像の記法に置き換える・証跡コメント `product-article-character-sheets` と `product-article-character-check: hero-and-body-verified` を足す・check スクリプト・`npm run build`）。
 
 ## 1. ヒーロー（フロントマターの heroImage）
 
-- [ ] 生成・確認・保存した
+- [x] 生成・確認・保存した
 
 - 保存先：`src/assets/blog/receipts-via-line/hero-worried-business-owner-rira-line-receipt.webp`
 - 用途：ヒーロー（フロントマターの heroImage）
@@ -36,7 +37,7 @@ Aspect ratio: 3:2 (1536x1024)
 
 ## 2. 本文「AIに任せないところを、先に決めた」
 
-- [ ] 生成・確認・保存した
+- [x] 生成・確認・保存した
 
 - 保存先：`src/assets/blog/receipts-via-line/tamashiro-yusuke-approve-one-by-one.webp`
 - 用途：本文「AIに任せないところを、先に決めた」
