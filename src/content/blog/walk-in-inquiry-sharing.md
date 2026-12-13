@@ -4,11 +4,11 @@ description: '窓口やWebに届いた相談を、番号付きで台帳に残し
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/walk-in-inquiry-sharing/hero-accounting-staff-rira-reception-share.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 受付カウンターで総務・経理担当者がスマホで受付を入力し、Rira🌸が全員への知らせを送っている場面
-     生成後の保存先: src/assets/blog/walk-in-inquiry-sharing/hero-accounting-staff-rira-reception-share.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/walk-in-inquiry-sharing/hero-accounting-staff-rira-reception-share.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: accounting-staff-character-sheet-v1.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, worried-business-owner-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 「先週来られたお客様、誰が話を聞いたんだっけ？」
 
@@ -26,10 +26,7 @@ accent: 'olive'
 
 紙の受付表と記録が別々なので、あとから探すのも手間でした。
 
-<!-- 画像プレースホルダー: 悩める社長が付箋とメモだらけの机の前で、どのお客様を誰が受けたか分からず困っている場面
-     生成後の保存先: src/assets/blog/walk-in-inquiry-sharing/worried-business-owner-scattered-memos.webp
-     alt: 悩める社長が、付箋とメモが散らばった机の前で頭をかき、どのお客様を誰が受けたのか分からず困っているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/walk-in-inquiry-sharing/worried-business-owner-scattered-memos.webp) に置き換える -->
+![悩める社長が、付箋とメモが散らばった机の前で頭をかき、どのお客様を誰が受けたのか分からず困っているイラスト](../../assets/blog/walk-in-inquiry-sharing/worried-business-owner-scattered-memos.webp)
 
 職員が少ない事務所ほど、「聞けば分かる」で回ってしまいます。
 

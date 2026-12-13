@@ -1,5 +1,7 @@
 # 画像の引き継ぎ：来所やWebの相談を全員に残す（walk-in-inquiry-sharing）
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 > ChatGPTで GPT Image 2 を選び、記載の正本シートを画像添付のうえ、下記プロンプトをそのまま貼り付けて生成してください。
 > 生成後は `CHARACTER_GUIDE.md` の「生成後の確認項目」で崩れがないか確認し、`.webp` に変換して指定パスへ保存し、チェックを入れてください。
 
@@ -9,7 +11,7 @@ Codex CLI の画像生成が利用枠切れで止まったため、挿絵2枚を
 
 ## 1. ヒーロー（記事の先頭）
 
-- [ ] 生成・確認・設置した
+- [x] 生成・確認・設置した
 
 - 保存先：`src/assets/blog/walk-in-inquiry-sharing/hero-accounting-staff-rira-reception-share.webp`
 - 用途：ヒーロー（記事の先頭）
@@ -37,7 +39,7 @@ Aspect ratio: 3:2
 
 ## 2. 本文「「誰が受けたか」が見えないと、抜け漏れが出る」
 
-- [ ] 生成・確認・設置した
+- [x] 生成・確認・設置した
 
 - 保存先：`src/assets/blog/walk-in-inquiry-sharing/worried-business-owner-scattered-memos.webp`
 - 用途：本文「「誰が受けたか」が見えないと、抜け漏れが出る」
