@@ -4,11 +4,11 @@ description: '出欠はボタンで答えてもらい、締切の2日前にま�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/attendance-button-auto-reminder/hero-accounting-staff-rira-attendance.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（総務・経理担当者がスマホを手にほっとしている。画面には大きな緑のボタン。横でRiraが、2日分に丸の付いた卓上カレンダーとベルを見せて説明している）
-     生成後の保存先: src/assets/blog/attendance-button-auto-reminder/hero-accounting-staff-rira-attendance.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/attendance-button-auto-reminder/hero-accounting-staff-rira-attendance.webp' を足す -->
+<!-- product-article-character-sheets: accounting-staff-character-sheet-v1.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, worried-business-owner-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 「来週の例会、出欠をお願いします」。
 
@@ -27,10 +27,7 @@ accent: 'coral'
 
 ただ、出欠を集める場所としては向いていません。
 
-<!-- 画像プレースホルダー: 作業場の休憩中に、悩める社長がスマホの大きな緑のボタンを親指で押している。小さなチェックの吹き出しが出る
-     生成後の保存先: src/assets/blog/attendance-button-auto-reminder/worried-business-owner-tap-button.webp
-     alt: 悩める社長が、仕事の合間にスマホの出欠ボタンを押している
-     → 画像設置後、この行を ![悩める社長が、仕事の合間にスマホの出欠ボタンを押している](../../assets/blog/attendance-button-auto-reminder/worried-business-owner-tap-button.webp) に置き換える -->
+![悩める社長が、仕事の合間にスマホの出欠ボタンを押している](../../assets/blog/attendance-button-auto-reminder/worried-business-owner-tap-button.webp)
 
 返事が流れていくので、誰が答えて誰がまだかを、あとから数え直すことになります。
 

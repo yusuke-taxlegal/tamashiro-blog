@@ -1,5 +1,7 @@
 # 画像引き継ぎ｜出欠はボタンで、締切2日前に自動で催促（商工会青年部の事例）
 
+- 状態：設置済み（2026-12-13 Codex CLI で生成・正本と目視で照合）
+
 対象記事: `src/content/blog/attendance-button-auto-reminder.md`
 作成日: 2026-12-12
 
@@ -27,7 +29,7 @@ Codex CLI が使えるようになったら、`~/.claude/skills/tamashiro-produc
 - alt文言: ヒーローのため本文に書かない（heroImage に指定）
 - 添付する正本シート: `accounting-staff-character-sheet-v1.png`、`rira-character-sheet-v3.png`
 - アスペクト比: 3:2（1536x1024）。切って比率を合わせない
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Two characters appear together. Keep each character identical to her own reference sheet; do not blend faces or exchange clothing.
@@ -56,7 +58,7 @@ Aspect ratio: 3:2 landscape (1536x1024)
 - alt文言: 悩める社長が、仕事の合間にスマホの出欠ボタンを押している
 - 添付する正本シート: `worried-business-owner-character-sheet-v1.png`
 - アスペクト比: 3:2（1536x1024）。切って比率を合わせない
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached worried-business-owner-character-sheet-v1.png as the canonical identity and outfit reference.
