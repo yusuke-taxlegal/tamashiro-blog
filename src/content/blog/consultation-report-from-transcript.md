@@ -4,12 +4,11 @@ description: '商工会の専門家相談の報告書と勤務報告書を、相
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/consultation-report-from-transcript/hero-tamashiro-yusuke-worried-business-owner-consultation.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（相談の場面）
-     生成後の保存先: src/assets/blog/consultation-report-from-transcript/hero-tamashiro-yusuke-worried-business-owner-consultation.webp
-     alt: 商工会の相談室で、悩める社長が困りごとを話し、玉城祐輔がうなずきながらメモを取っているイラスト。机の上に録音機が置かれている
-     → 画像設置後、フロントマターに heroImage として書く -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, worried-business-owner-character-sheet-v1.png, tl-four-character-style-master-v2.png, rira-character-sheet-v3.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 相談が終わってから、報告書を書くまでに何日もたっていませんか。
 
@@ -74,10 +73,7 @@ Claude Code は、パソコンの中でAIに作業をさせる道具です。ス
 
 AIに任せないと決めているのは、名前の確認と提出です。
 
-<!-- 画像プレースホルダー: 報告書を確かめる場面
-     生成後の保存先: src/assets/blog/consultation-report-from-transcript/tamashiro-yusuke-rira-report-check.webp
-     alt: 玉城祐輔が夕方の事務所でノートパソコンの報告書の表を見ていて、横でRiraが文字起こしの入ったタブレットを差し出しているイラスト。机の上には3つの項目にチェックの付いた確認表がある
-     → 画像設置後、この行を ![alt](../../assets/blog/consultation-report-from-transcript/tamashiro-yusuke-rira-report-check.webp) に置き換える -->
+![玉城祐輔が夕方の事務所でノートパソコンの報告書の表を見ていて、横でRiraが文字起こしの入ったタブレットを差し出しているイラスト。机の上には3つの項目にチェックの付いた確認表がある](../../assets/blog/consultation-report-from-transcript/tamashiro-yusuke-rira-report-check.webp)
 
 報告文を書く前に、会社名・屋号・代表者名の3つを確かめます。屋号が無い事業者もいるので、そのときは「無し」とはっきり書きます。
 

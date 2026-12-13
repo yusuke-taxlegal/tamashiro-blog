@@ -1,5 +1,7 @@
 # 画像引き継ぎ｜専門家相談の報告書を、文字起こしから作る
 
+- 状態：設置済み（2026-12-13 Codex CLI で生成・正本と目視で照合）
+
 対象記事: `src/content/blog/consultation-report-from-transcript.md`  
 作成日: 2026-12-12
 
@@ -27,7 +29,7 @@ Codex CLI の枠が戻っていれば、`~/.claude/skills/tamashiro-product-arti
 - alt文言: `商工会の相談室で、悩める社長が困りごとを話し、玉城祐輔がうなずきながらメモを取っているイラスト。机の上に録音機が置かれている`（参考。ヒーローは本文に alt を書かず、フロントマターの `heroImage` に指定する）
 - 添付する正本シート: `tamashiro-yusuke-character-sheet-v5.png`、`worried-business-owner-character-sheet-v1.png`、`2026-09-19_style-unified/tl-four-character-style-master-v2.png`
 - アスペクト比: 3:2（1536x1024）。切らずにそのまま使う
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Two characters appear in one image. Keep each character's face, hair, outfit, palette, accessories and proportions identical to their own attached sheet; do not blend faces or exchange clothing. Use one consistent outline weight and flat shading for both, matching tl-four-character-style-master-v2.png.
@@ -53,7 +55,7 @@ Aspect ratio: 3:2 (1536x1024)
 - alt文言: `玉城祐輔が夕方の事務所でノートパソコンの報告書の表を見ていて、横でRiraが文字起こしの入ったタブレットを差し出しているイラスト。机の上には3つの項目にチェックの付いた確認表がある`（本文のプレースホルダーと同じ）
 - 添付する正本シート: `tamashiro-yusuke-character-sheet-v5.png`、`rira-character-sheet-v3.png`、`2026-09-19_style-unified/tl-four-character-style-master-v2.png`
 - アスペクト比: 3:2（1536x1024）。切らずにそのまま使う
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Two characters appear in one image. Keep each character's face, hair, outfit, palette, accessories and proportions identical to their own attached sheet; do not blend faces or exchange clothing. Use one consistent outline weight and flat shading for both, matching tl-four-character-style-master-v2.png.
