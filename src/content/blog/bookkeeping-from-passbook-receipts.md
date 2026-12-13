@@ -4,11 +4,11 @@ description: '通帳や領収書を受け箱に置くと、AIが仕訳と収支�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/bookkeeping-from-passbook-receipts/hero-worried-business-owner-rira-inbox.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 通帳と領収書の束を受け箱に入れる社長と、そばで手を振るRira🌸
-     生成後の保存先: src/assets/blog/bookkeeping-from-passbook-receipts/hero-worried-business-owner-rira-inbox.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/bookkeeping-from-passbook-receipts/hero-worried-business-owner-rira-inbox.webp' を足す -->
+<!-- product-article-character-sheets: worried-business-owner-character-sheet-v1.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 確定申告の時期が近づいてから、通帳と領収書の束を抱えて、帳簿づけを始める。
 
@@ -76,10 +76,7 @@ AIが決めきれない取引は、要確認のリストにまとめます。理
 
 「借方」「税区分」のような言葉は、質問に出しません。冒頭には「わかる範囲で構いません」と書き、1問を1行で聞きます。LINEでも送れる長さにしています。
 
-<!-- 画像プレースホルダー: 質問票にスマホで答える社長
-     生成後の保存先: src/assets/blog/bookkeeping-from-passbook-receipts/worried-business-owner-answer-question.webp
-     alt: 悩める社長が椅子に座り、スマホに届いた短い質問に、ほっとした顔でボタンを押して答えているイラスト
-     → 画像設置後、この行を画像の記法に置き換える（alt は上、パスは保存先） -->
+![悩める社長が椅子に座り、スマホに届いた短い質問に、ほっとした顔でボタンを押して答えているイラスト](../../assets/blog/bookkeeping-from-passbook-receipts/worried-business-owner-answer-question.webp)
 
 残高が合わない行は、事業者には聞きません。原本を見て、私の側で解きます。
 
