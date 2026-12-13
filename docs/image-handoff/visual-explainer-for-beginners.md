@@ -1,5 +1,7 @@
 # 画像の引き継ぎ：「〇〇を図解して」で、初めての人に分かる資料ができる
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 > ChatGPTで GPT Image 2 を選び、記載の正本シートを画像添付のうえ、下記プロンプトをそのまま貼り付けて生成してください。
 > 生成後は `CHARACTER_GUIDE.md` の「生成後の確認項目」で崩れがないか確認し、`.webp` に変換して指定パスへ保存し、チェックを入れてください。
 
@@ -9,7 +11,7 @@ PC の Claude Code なら「イラスト含め、仕上げたい」と言えば�
 
 ## 1. ヒーロー（フロントマターの heroImage）
 
-- [ ] 生成・目視確認・設置
+- [x] 生成・目視確認・設置
 - 保存先：`src/assets/blog/visual-explainer-for-beginners/hero-tamashiro-yusuke-worried-business-owner-explainer.webp`
 - alt：玉城祐輔が図解のボードを指さして説明し、悩める社長があごに手を当てて納得しているイラスト
 - 添付する正本シート：tamashiro-yusuke-character-sheet-v5.png、worried-business-owner-character-sheet-v1.png、tl-four-character-style-master-v2.png
@@ -29,7 +31,7 @@ Aspect ratio: 3:2
 
 ## 2. 本文「変わったこと」
 
-- [ ] 生成・目視確認・設置
+- [x] 生成・目視確認・設置
 - 保存先：`src/assets/blog/visual-explainer-for-beginners/accounting-staff-reading-explainer.webp`
 - alt：総務・経理担当者が机でスマホを持ち、カードとアイコンが並んだ縦長の図解のページを読んでほっとしているイラスト。横には分厚い紙の資料が置いてある
 - 添付する正本シート：accounting-staff-character-sheet-v1.png、tl-four-character-style-master-v2.png

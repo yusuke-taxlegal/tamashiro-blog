@@ -4,11 +4,11 @@ description: '「〇〇を図解して」と頼むだけで、初めての人に
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/visual-explainer-for-beginners/hero-tamashiro-yusuke-worried-business-owner-explainer.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 玉城祐輔が図解のボードを指さして説明し、悩める社長があごに手を当てて納得している場面
-     生成後の保存先: src/assets/blog/visual-explainer-for-beginners/hero-tamashiro-yusuke-worried-business-owner-explainer.webp
-     → 画像設置後、このコメントを消し、フロントマターに heroImage を足す。引き継ぎは docs/image-handoff/visual-explainer-for-beginners.md -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, worried-business-owner-character-sheet-v1.png, tl-four-character-style-master-v2.png, accounting-staff-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 新しい制度や道具の話を、スタッフやお客様に説明する場面は多いものです。
 
@@ -80,10 +80,7 @@ LINE やメールで送れば、相手はスマホで開くだけで読めます
 
 ## 変わったこと
 
-<!-- 画像プレースホルダー: スマホで図解のページを読んでほっとしている総務・経理担当者
-     生成後の保存先: src/assets/blog/visual-explainer-for-beginners/accounting-staff-reading-explainer.webp
-     alt: 総務・経理担当者が机でスマホを持ち、カードとアイコンが並んだ縦長の図解のページを読んでほっとしているイラスト。横には分厚い紙の資料が置いてある
-     → 画像設置後、この行を ![alt](../../assets/blog/visual-explainer-for-beginners/accounting-staff-reading-explainer.webp) に置き換える -->
+![総務・経理担当者が机でスマホを持ち、カードとアイコンが並んだ縦長の図解のページを読んでほっとしているイラスト。横には分厚い紙の資料が置いてある](../../assets/blog/visual-explainer-for-beginners/accounting-staff-reading-explainer.webp)
 
 説明が必要だと思ったら、その場で図解を頼めるようになりました。
 
