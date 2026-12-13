@@ -1,5 +1,7 @@
 # 画像の引き継ぎ：training-attendance-watched-check
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 2026-12-12 に Codex CLI で生成しようとしましたが、ChatGPT の利用枠切れ（「Your workspace is out of credits」）で1枚も作れませんでした。記事の本文と図（diagram- / screen-）は設置済みです。
 
 > ChatGPTで GPT Image 2 を選び、記載の正本シートを画像添付のうえ、下記プロンプトをそのまま貼り付けて生成してください。
@@ -16,7 +18,7 @@ PC の Claude Code で仕上げるときは「イラスト含め、仕上げた�
 
 ## 1. ヒーロー（記事の先頭）
 
-- [ ] 生成・目視確認・設置
+- [x] 生成・目視確認・設置
 - 保存先：`src/assets/blog/training-attendance-watched-check/hero-tamashiro-yusuke-accounting-staff-watched.webp`
 - 用途：ヒーロー（記事の先頭）
 - alt：ノートパソコンで研修の動画を見終えた総務・経理担当者が「見ました」のボタンを押し、横で玉城祐輔がうなずいているイラスト
@@ -42,7 +44,7 @@ Do not draw any readable letters, words, numbers, or logos anywhere in the image
 
 ## 2. 本文「動画は、配るだけでは見てもらいにくい」
 
-- [ ] 生成・目視確認・設置
+- [x] 生成・目視確認・設置
 - 保存先：`src/assets/blog/training-attendance-watched-check/rira-accounting-staff-reminder.webp`
 - 用途：本文「動画は、配るだけでは見てもらいにくい」
 - alt：Rira🌸がチャットで「来週の勉強会」のカードを届け、総務・経理担当者がスマホを見て研修の動画を思い出しているイラスト

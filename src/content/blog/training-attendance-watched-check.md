@@ -4,12 +4,11 @@ description: '研修の動画は、配るだけでは見てもらえないこと
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/training-attendance-watched-check/hero-tamashiro-yusuke-accounting-staff-watched.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（ノートパソコンで研修動画を見終えて「見ました」を押す場面）
-     生成後の保存先: src/assets/blog/training-attendance-watched-check/hero-tamashiro-yusuke-accounting-staff-watched.webp
-     alt: ノートパソコンで研修の動画を見終えた総務・経理担当者が「見ました」のボタンを押し、横で玉城祐輔がうなずいているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/training-attendance-watched-check/hero-tamashiro-yusuke-accounting-staff-watched.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, accounting-staff-character-sheet-v1.png, tl-four-character-style-master-v2.png, rira-character-sheet-v3.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 「研修の動画、みんな見てくれたかな」と気になったことはありませんか。
 
@@ -25,10 +24,7 @@ accent: 'ink'
 
 「時間ができたら見よう」と思っているうちに、次の動画が届く。私は、そうした流れは珍しくないと考えています。
 
-<!-- 画像プレースホルダー: 声かけのカードが届き、研修の動画を思い出す場面
-     生成後の保存先: src/assets/blog/training-attendance-watched-check/rira-accounting-staff-reminder.webp
-     alt: Rira🌸がチャットで「来週の勉強会」のカードを届け、総務・経理担当者がスマホを見て研修の動画を思い出しているイラスト
-     → 画像設置後、このコメントを ![Rira🌸がチャットで「来週の勉強会」のカードを届け、総務・経理担当者がスマホを見て研修の動画を思い出しているイラスト](../../assets/blog/training-attendance-watched-check/rira-accounting-staff-reminder.webp) に置き換える -->
+![Rira🌸がチャットで「来週の勉強会」のカードを届け、総務・経理担当者がスマホを見て研修の動画を思い出しているイラスト](../../assets/blog/training-attendance-watched-check/rira-accounting-staff-reminder.webp)
 
 この勉強会でも、始める前は案内のページと Google フォームを別々に用意していました。欠席した人は別の学習サービスで動画を見れば出席にする、という扱いも考えていました。
 
