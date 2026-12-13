@@ -4,12 +4,11 @@ description: 'ある一般社団法人の年会費の請求・入金確認・年
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/annual-fee-billing-automation/hero-tamashiro-yusuke-rira-annual-fee.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（年会費の事務が静かに回っている朝の事務所）
-     生成後の保存先: src/assets/blog/annual-fee-billing-automation/hero-tamashiro-yusuke-rira-annual-fee.webp
-     alt: Rira🌸がチェックマークが並んだタブレットを見せ、玉城祐輔がコーヒーを置いた机の横で笑っている朝の事務所のイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/annual-fee-billing-automation/hero-tamashiro-yusuke-rira-annual-fee.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, accounting-staff-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 会費の請求書を送ったあと、通帳と名簿を並べて「この振込は誰の分か」を一件ずつ確かめていませんか。
 
@@ -25,10 +24,7 @@ accent: 'olive'
 
 入会のフォーム、継続のフォーム、退会のフォームが別々で、届いた答えはそれぞれ別の表にたまります。
 
-<!-- 画像プレースホルダー: 会費の事務に追われる担当者
-     生成後の保存先: src/assets/blog/annual-fee-billing-automation/accounting-staff-many-forms.webp
-     alt: 総務・経理担当者のミキさんが、紙の申込書と3つの表、通帳に囲まれて、入金を手で照らし合わせて疲れているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/annual-fee-billing-automation/accounting-staff-many-forms.webp) に置き換える -->
+![総務・経理担当者のミキさんが、紙の申込書と3つの表、通帳に囲まれて、入金を手で照らし合わせて疲れているイラスト](../../assets/blog/annual-fee-billing-automation/accounting-staff-many-forms.webp)
 
 請求書は会計ソフトで作り、入金は通帳を見て確かめ、名簿の「入金済」の欄を手で埋めます。
 
