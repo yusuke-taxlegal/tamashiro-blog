@@ -4,11 +4,11 @@ description: '受付・案件・予定・年休がシートや別のサービス
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/office-work-one-portal/hero-tamashiro-yusuke-accounting-staff-one-screen.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 玉城祐輔が大きな1つの画面を指さし、総務・経理担当者が受付・案件・予定が1か所に並んだ画面を見てうなずいている場面
-     生成後の保存先: src/assets/blog/office-work-one-portal/hero-tamashiro-yusuke-accounting-staff-one-screen.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/office-work-one-portal/hero-tamashiro-yusuke-accounting-staff-one-screen.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, accounting-staff-character-sheet-v1.png, tl-four-character-style-master-v2.png, worried-business-owner-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 受付はこのシート、案件はあのシート、年休は別のサービス。
 
@@ -26,10 +26,7 @@ accent: 'ink'
 
 案件の一覧は、担当者ごとに8つのタブに分かれていて、進行中の案件が126件、完了のタブに241件ありました。
 
-<!-- 画像プレースホルダー: 悩める社長がたくさんの窓や表計算のシートに囲まれ、どれを見ればいいか分からず困っている場面
-     生成後の保存先: src/assets/blog/office-work-one-portal/worried-business-owner-scattered-tools.webp
-     alt: 悩める社長が、パソコンの画面にいくつも開いた窓や表計算のシートに囲まれ、どれを見ればいいか分からず困っているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/office-work-one-portal/worried-business-owner-scattered-tools.webp) に置き換える -->
+![悩める社長が、パソコンの画面にいくつも開いた窓や表計算のシートに囲まれ、どれを見ればいいか分からず困っているイラスト](../../assets/blog/office-work-one-portal/worried-business-owner-scattered-tools.webp)
 
 ほかにも、予定は予定の道具、年休の申請はクラウドの勤怠のサービス、と道具ごとに見る場所が分かれていました。
 
