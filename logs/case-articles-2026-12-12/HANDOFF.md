@@ -88,3 +88,11 @@
 - 下書き10本（tl-ai-academy 06_cases）：事実を確かめる材料にだけ使う
 - 1-A1（代表メールとFAX）と1-A2（グループの連絡）は、比べる1本（shared-inbox-mail-fax-chat）にまとめた
 - チェックの意味の「印」を、本文・alt・引き継ぎ・図2枚（paper-circular-digital-read-check）から外した
+
+## 2026-12-14 追記：挿絵がすべてそろった
+
+- 56本すべてに挿絵を置き、claude/case-articles に push した。残りは公開（記事ごとに玉城さんの OK → git-main-release）だけ
+- 残りの63枚は Gemini API の Nano Banana 2（gemini-3.1-flash-image）で作った。道具は ~/Cursor/_worktrees/ysk-case-articles-work/gen_gemini.py、鍵は 1Password の YSK_BLOG_GEMINI_API_KEY（個人のアカウント）
+- 作り直しを含めて生成は145回（gemini-log.csv）。崩れやすいのは、Rira のイヤーピースの左右、指示文の英単語（invoice・receipt・bank）が絵の文字になること、スタイル見本を渡すと人物が増えること
+- 対策：スタイル見本を外す（NO_MASTER=1）、Rira を絵の右側に立たせる、指示文から英単語を言い換える。shared-inbox のヒーローは丸ごと左右逆だったので反転して使った
+- まだ聞いていること（7つの質問）、incoming-documents の「INBOX」の文字、会社の Google Cloud のプロジェクトの片づけは、前の項目のまま
