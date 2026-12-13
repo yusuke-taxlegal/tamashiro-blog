@@ -4,12 +4,11 @@ description: '宜野湾JCはLINE WORKS、私の会社はGoogleチャットに、
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/shared-inbox-mail-fax-chat/hero-tamashiro-yusuke-rira-shared-inbox.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（Rira🌸がメールとFAXの知らせを仕分け、玉城祐輔とみんなのスマホに同じカードが届く場面）
-     生成後の保存先: src/assets/blog/shared-inbox-mail-fax-chat/hero-tamashiro-yusuke-rira-shared-inbox.webp
-     alt: Rira🌸がメールとFAXの知らせを仕分け、玉城祐輔と何台ものスマホに同じ知らせが届くイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/shared-inbox-mail-fax-chat/hero-tamashiro-yusuke-rira-shared-inbox.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, worried-business-owner-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 代表メールに届いた案内を、だれが見て、だれが返したのか。
 
@@ -31,10 +30,7 @@ FAXの紙が届いていたことを、あとから知る。
 
 その人が見て、必要な人に転送したり、口で伝えたりします。
 
-<!-- 画像プレースホルダー: 未読の代表メールとFAXの紙を前に、悩める社長がだれが見たか分からず困っている場面
-     生成後の保存先: src/assets/blog/shared-inbox-mail-fax-chat/worried-business-owner-unread-inbox.webp
-     alt: 悩める社長が、たまった代表メールと床まで伸びたFAXの紙を前に、だれが見たのか分からず頭をかいているイラスト
-     → 画像設置後、このコメントを上の alt と保存先を使った画像の行に置き換える -->
+![悩める社長が、たまった代表メールと床まで伸びたFAXの紙を前に、だれが見たのか分からず頭をかいているイラスト](../../assets/blog/shared-inbox-mail-fax-chat/worried-business-owner-unread-inbox.webp)
 
 この形だと、担当の人が休んだ日や忙しい週に、連絡が止まります。
 
