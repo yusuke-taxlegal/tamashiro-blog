@@ -4,11 +4,11 @@ description: '業務の仕組みを作るたびに、ログインや守りを一
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/app-template-fast-start/hero-riku-tamashiro-yusuke-template-copies.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: Rikuがノートパソコンで作業し、ひな形の箱が3つのアプリの窓に写されていくのを玉城祐輔が手で示している場面
-     生成後の保存先: src/assets/blog/app-template-fast-start/hero-riku-tamashiro-yusuke-template-copies.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/app-template-fast-start/hero-riku-tamashiro-yusuke-template-copies.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: riku-character-sheet-v3.png, tamashiro-yusuke-character-sheet-v5.png, tl-four-character-style-master-v2.png, worried-business-owner-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 新しいことを始めるたびに、毎回ゼロから準備していませんか。
 
@@ -89,10 +89,7 @@ accent: 'olive'
 
 ひな形を作った10月8日から11月末までに、ひな形から始めたアプリは12本になりました。名簿、紹介の受付、代表メールの転送、AIとつなぐ窓口など、中身はさまざまです。
 
-<!-- 画像プレースホルダー: 玉城祐輔が、鍵・盾・データのマークの付いた土台のブロックの上に、新しい画面のブロックを載せ、悩める社長があごに手を当てて見ている場面
-     生成後の保存先: src/assets/blog/app-template-fast-start/tamashiro-yusuke-worried-business-owner-foundation-blocks.webp
-     alt: 玉城祐輔が、鍵・盾・データのマークが付いた土台のブロックの上に、画面のマークの付いた新しいブロックを載せている。悩める社長があごに手を当てて、うなずきながら見ている
-     → 画像設置後、このコメントを、上の alt と保存先（../../assets/blog/app-template-fast-start/tamashiro-yusuke-worried-business-owner-foundation-blocks.webp）の画像の行に置き換える -->
+![玉城祐輔が、鍵・盾・データのマークが付いた土台のブロックの上に、画面のマークの付いた新しいブロックを載せている。悩める社長があごに手を当てて、うなずきながら見ている](../../assets/blog/app-template-fast-start/tamashiro-yusuke-worried-business-owner-foundation-blocks.webp)
 
 早くなったのは、ログインや守りを毎回作らなくてよくなったからです。考える時間を、そのアプリだけの仕事に回せます。
 

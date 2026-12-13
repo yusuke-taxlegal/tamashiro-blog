@@ -1,5 +1,7 @@
 # 画像引き継ぎ｜新しい仕組みを、ひな形から作る
 
+- 状態：設置済み（2026-12-13 Codex CLI で生成・正本と目視で照合）
+
 対象記事: `src/content/blog/app-template-fast-start.md`
 作成日: 2026-12-12
 
@@ -43,7 +45,7 @@ ChatGPTで GPT Image 2 を選び（または Codex CLI の `generate_character_i
 - alt文言: 記事本文には書かず、フロントマターの `heroImage` に指定する
 - 添付する正本シート: `riku-character-sheet-v3.png`、`tamashiro-yusuke-character-sheet-v5.png`、`2026-09-19_style-unified/tl-four-character-style-master-v2.png`
 - アスペクト比: 3:2（1536x1024）
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Render the following characters together in one illustration. Use each attached individual character sheet as that character's identity and outfit reference, and tl-four-character-style-master-v2.png as the shared drawing-style reference. Keep each face, hair, outfit, palette, accessories and approximately 2.0-head chibi proportions identical to its sheet. Do not blend features or exchange clothing.
@@ -70,7 +72,7 @@ Aspect ratio: 3:2
 - alt文言: 玉城祐輔が、鍵・盾・データのマークが付いた土台のブロックの上に、画面のマークの付いた新しいブロックを載せている。悩める社長があごに手を当てて、うなずきながら見ている
 - 添付する正本シート: `tamashiro-yusuke-character-sheet-v5.png`、`worried-business-owner-character-sheet-v1.png`、`2026-09-19_style-unified/tl-four-character-style-master-v2.png`
 - アスペクト比: 3:2（1536x1024）
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Render the following characters together in one illustration. Use each attached individual character sheet as that character's identity and outfit reference, and tl-four-character-style-master-v2.png as the shared drawing-style reference. Keep each face, hair, outfit, palette, accessories and approximately 2.0-head chibi proportions identical to its sheet. Do not blend features or exchange clothing.
