@@ -4,12 +4,11 @@ description: '案件を並行して抱えると、止まった1件に気づき�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/stalled-case-morning-alert/hero-rira-tamashiro-yusuke-morning-alert.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 朝9時の事務所で、Rira🌸が止まっている案件のカードを見せ、玉城祐輔が1枚を指さしている場面
-     生成後の保存先: src/assets/blog/stalled-case-morning-alert/hero-rira-tamashiro-yusuke-morning-alert.webp
-     alt: 朝9時の事務所で、Rira🌸がチャットに届いた止まっている案件のカードを見せ、玉城祐輔がその1枚を指さしているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/stalled-case-morning-alert/hero-rira-tamashiro-yusuke-morning-alert.webp' を足す -->
+<!-- product-article-character-sheets: rira-character-sheet-v3.png, tamashiro-yusuke-character-sheet-v5.png, tl-four-character-style-master-v2.png, worried-business-owner-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 気づいたら、ある案件が何週間も止まっていた。
 
@@ -23,10 +22,7 @@ accent: 'olive'
 
 ## 案件が止まっていても、誰も気づかない
 
-<!-- 画像プレースホルダー: 書類の山に埋もれた案件の束から、悩める社長がほこりをかぶった1冊を見つける場面
-     生成後の保存先: src/assets/blog/stalled-case-morning-alert/worried-business-owner-buried-case.webp
-     alt: 悩める社長が、机に積み上がった案件のファイルの中から、長く手つかずだったほこりをかぶった1冊を見つけて困っているイラスト
-     → 画像設置後、このコメントを上の alt と保存先（../../assets/blog/stalled-case-morning-alert/worried-business-owner-buried-case.webp）の Markdown の画像に置き換える -->
+![悩める社長が、机に積み上がった案件のファイルの中から、長く手つかずだったほこりをかぶった1冊を見つけて困っているイラスト](../../assets/blog/stalled-case-morning-alert/worried-business-owner-buried-case.webp)
 
 司法書士事務所の案件には、すぐ終わるものもあれば、書類がそろうまで何か月も待つものもあります。
 

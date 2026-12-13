@@ -1,5 +1,7 @@
 # 画像ハンドオフ：stalled-case-morning-alert
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 2026-12-12、記事を書いたときに Codex CLI の利用枠が切れていた（「workspace is out of credits」）ため、キャラクター挿絵2枚を引き継ぎます。図（screen-・diagram-）は作って置いてあります。
 
 > ChatGPTで GPT Image 2 を選び、記載の正本シートを画像添付のうえ、下記プロンプトをそのまま貼り付けて生成してください。
@@ -15,7 +17,7 @@
 - 用途: ヒーロー
 - alt: 朝9時の事務所で、Rira🌸がチャットに届いた止まっている案件のカードを見せ、玉城祐輔がその1枚を指さしているイラスト
 - 添付する正本シート: rira-character-sheet-v3.png、tamashiro-yusuke-character-sheet-v5.png、tl-four-character-style-master-v2.png
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached rira-character-sheet-v3.png as the canonical identity reference.
@@ -37,7 +39,7 @@ Aspect ratio: 3:2
 - 用途: 本文「案件が止まっていても、誰も気づかない」
 - alt: 悩める社長が、机に積み上がった案件のファイルの中から、長く手つかずだったほこりをかぶった1冊を見つけて困っているイラスト
 - 添付する正本シート: worried-business-owner-character-sheet-v1.png
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached worried-business-owner-character-sheet-v1.png as the canonical identity and outfit reference.
