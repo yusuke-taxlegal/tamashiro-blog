@@ -4,12 +4,11 @@ description: '会議の文字起こしを、AIが議案ごと・指摘ごとに�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/review-meeting-transcript-sorting/hero-tamashiro-yusuke-rira-transcript-sorting.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 会議のあと、長い文字起こしの紙をRira🌸が短く切って色の違うトレーに仕分け、玉城祐輔が1枚を確かめている場面
-     生成後の保存先: src/assets/blog/review-meeting-transcript-sorting/hero-tamashiro-yusuke-rira-transcript-sorting.webp
-     alt: 会議のあと、Rira🌸が長い文字起こしの紙を短く切って色の違うトレーに仕分け、玉城祐輔がその1枚を手に取って確かめているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/review-meeting-transcript-sorting/hero-tamashiro-yusuke-rira-transcript-sorting.webp' を足す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 会議は録音して、文字起こしもある。
 
@@ -21,10 +20,7 @@ accent: 'coral'
 
 ## 会議のあと、長い文字起こしが残る
 
-<!-- 画像プレースホルダー: 夜の会議室で、床まで垂れた長い文字起こしの紙を持った玉城祐輔が、どの発言がどの議案のものか考えて頭をかいている場面
-     生成後の保存先: src/assets/blog/review-meeting-transcript-sorting/tamashiro-yusuke-long-transcript.webp
-     alt: 夜の会議室で、玉城祐輔が床まで垂れた長い文字起こしの紙を持ち、どの発言がどの議案のものかを考えて頭をかいているイラスト
-     → 画像設置後、このコメントを上の alt と保存先（../../assets/blog/review-meeting-transcript-sorting/tamashiro-yusuke-long-transcript.webp）の Markdown の画像に置き換える -->
+![夜の会議室で、玉城祐輔が床まで垂れた長い文字起こしの紙を持ち、どの発言がどの議案のものかを考えて頭をかいているイラスト](../../assets/blog/review-meeting-transcript-sorting/tamashiro-yusuke-long-transcript.webp)
 
 規則財政審査は、議案が JC の規則やお金の決まりに合っているかを、会議の前に確かめる審査です。
 

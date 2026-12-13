@@ -1,5 +1,7 @@
 # 画像ハンドオフ：review-meeting-transcript-sorting
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 2026-12-12、記事を書いたときに Codex CLI の利用枠が切れていた（「workspace is out of credits」）ため、キャラクター挿絵2枚を引き継ぎます。図（screen-・diagram-）は作って置いてあります。
 
 > ChatGPTで GPT Image 2 を選び、記載の正本シートを画像添付のうえ、下記プロンプトをそのまま貼り付けて生成してください。
@@ -15,7 +17,7 @@
 - 用途: ヒーロー
 - alt: 会議のあと、Rira🌸が長い文字起こしの紙を短く切って色の違うトレーに仕分け、玉城祐輔がその1枚を手に取って確かめているイラスト
 - 添付する正本シート: tamashiro-yusuke-character-sheet-v5.png、rira-character-sheet-v3.png、tl-four-character-style-master-v2.png
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached tamashiro-yusuke-character-sheet-v5.png as the canonical illustration identity reference. Do not use a portrait photo to regenerate his face.
@@ -37,7 +39,7 @@ Aspect ratio: 3:2
 - 用途: 本文「会議のあと、長い文字起こしが残る」
 - alt: 夜の会議室で、玉城祐輔が床まで垂れた長い文字起こしの紙を持ち、どの発言がどの議案のものかを考えて頭をかいているイラスト
 - 添付する正本シート: tamashiro-yusuke-character-sheet-v5.png、tl-four-character-style-master-v2.png
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached tamashiro-yusuke-character-sheet-v5.png as the canonical illustration identity reference. Do not use a portrait photo to regenerate his face.
