@@ -4,12 +4,11 @@ description: '紹介したお客様が相手の事務所でどうなったかを
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/referral-tracking-between-offices/hero-tamashiro-yusuke-rira-referral-thread.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（記事の先頭・共有したときの画像）
-     生成後の保存先: src/assets/blog/referral-tracking-between-offices/hero-tamashiro-yusuke-rira-referral-thread.webp
-     alt: 2つの事務所を結ぶ道の上で、Rira🌸が紹介のカードを渡し、玉城祐輔が受け取る側で親指を立てているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/referral-tracking-between-offices/hero-tamashiro-yusuke-rira-referral-thread.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, worried-business-owner-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 「あのとき紹介したお客様、どうなりましたか？」
 
@@ -27,10 +26,7 @@ accent: 'olive'
 
 そんなとき、司法書士事務所のスタッフは「税理士なら、あちらに相談してみては」と案内していました。
 
-<!-- 画像プレースホルダー: 本文のキャラクター挿絵
-     生成後の保存先: src/assets/blog/referral-tracking-between-offices/worried-business-owner-referral-phone.webp
-     alt: 悩める社長が電話の受話器を持ち、紹介したお客様がどうなったか分からず首をかしげているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/referral-tracking-between-offices/worried-business-owner-referral-phone.webp) に置き換える -->
+![悩める社長が電話の受話器を持ち、紹介したお客様がどうなったか分からず首をかしげているイラスト](../../assets/blog/referral-tracking-between-offices/worried-business-owner-referral-phone.webp)
 
 ただ、お客様の情報も、こちらの担当の名前も、相手には渡っていません。
 
