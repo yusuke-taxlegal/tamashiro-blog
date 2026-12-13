@@ -1,0 +1,42 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.stage{width:360px;padding:18px 16px 18px}
+.phone{background:#fff;border:4px solid var(--ink);border-radius:26px;padding:22px 12px 14px;position:relative}
+.phone:before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:44px;height:6px;border-radius:3px;background:var(--ink)}
+.room{font-size:13px;color:var(--sub);font-weight:700;border-bottom:1px solid var(--line);padding:0 2px 8px;margin-bottom:10px}
+.msg{display:flex;gap:8px}
+.av{width:30px;height:30px;border-radius:50%;background:var(--olive-l);color:var(--olive);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.body{flex:1;min-width:0}
+.who{font-size:13px;font-weight:800}
+.who span{font-weight:500;color:var(--mute);margin-left:6px}
+.t{font-size:15px;line-height:1.55;margin-top:2px;word-break:auto-phrase}
+.t b{font-weight:800}
+.card{border:1px solid var(--line);border-radius:12px;margin-top:8px;overflow:hidden}
+.sec{padding:9px 10px;border-bottom:1px solid var(--line)}
+.sec h4{font-size:14px;font-weight:800;margin-bottom:4px}
+.row{font-size:14px;line-height:1.55;margin-top:3px;word-break:auto-phrase}
+.row a{color:var(--blue);text-decoration:underline}
+.row b{color:var(--coral)}
+.row small{display:block;font-size:12px;color:var(--sub)}
+.btn{margin:10px;display:block;text-align:center;border:1px solid var(--blue);color:var(--blue);border-radius:999px;font-size:14px;font-weight:800;padding:6px}
+.note{font-size:12px;line-height:1.6;margin-top:10px;color:var(--sub)}
+</style></head><body><div class="stage">
+<div class="phone">
+<div class="room">ポータルのお知らせ（チャットのスペース）</div>
+<div class="msg"><div class="av">P</div><div class="body">
+<div class="who">業務ポータル<span>9:00</span></div>
+<div class="t"><b>【毎朝のまとめ】2026-12-14</b><br>止まっている案件 2件・営業の疑いで保留 1件</div>
+<div class="card">
+ <div class="sec"><h4>止まっている案件（2件）</h4>
+  <div class="row"><a>10521 見本商事 役員変更</a>　<b>予定を3日過ぎ</b>　担当 一郎</div>
+  <div class="row"><a>10530 見本家 相続登記</a>　<b>予定を1日過ぎ</b>　担当 二美</div>
+ </div>
+ <div class="sec"><h4>営業メールの疑いで保留（1件）</h4>
+  <div class="row"><a>WEB-0123</a>　お問い合わせ　<b>営業の疑い</b><small>お客様からなら、ポータルで［お客様からの問い合わせだった］を押す</small></div>
+ </div>
+ <span class="btn">ポータルで開く</span>
+</div>
+</div></div>
+</div>
+<div class="note">※ 見本の名前と値で組んだ画面の例です</div>
+</div></body></html>

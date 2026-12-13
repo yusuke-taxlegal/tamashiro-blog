@@ -1,0 +1,41 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.stage{width:360px;padding:22px 18px 20px}
+.phone{border:6px solid var(--ink);border-radius:30px;background:#fff;overflow:hidden;position:relative}
+.phone:before{content:"";display:block;height:22px;background:var(--ink);width:110px;margin:0 auto;border-radius:0 0 12px 12px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);font-size:14px}
+.top b{font-size:16px}
+.in{padding:14px}
+h4{font-size:18px;margin-bottom:10px}
+.t{border:1px solid var(--line);border-left:6px solid #CBD5E1;border-radius:12px;padding:10px 12px;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.t.late{border-left-color:#C2410C;background:#FFF4ED}.t.soon{border-left-color:#CA8A04;background:#FEFBEA}
+.t .tx{flex:1;font-size:16px;font-weight:700;line-height:1.45;word-break:auto-phrase}
+.t .tx small{display:block;font-size:14px;font-weight:600}
+.late small{color:#C2410C}.soon small{color:#92400E}
+.b{flex:none;background:#1a1a1a;color:#fff;font-weight:800;font-size:15px;border-radius:10px;padding:9px 14px}
+.done{font-size:14px;color:var(--mute);margin-top:6px;line-height:1.7}
+.cap2{font-size:15px;color:var(--sub);line-height:1.6;margin-top:12px;word-break:auto-phrase}
+.warn{background:#FEFBEA;border:1px solid #F3D98B;border-radius:10px;padding:8px 10px;font-size:14px;font-weight:700;color:#92400E;margin-bottom:12px}
+.lb{font-size:14px;color:var(--sub);font-weight:700;margin:10px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1.5px solid #CBD5E1;border-radius:999px;padding:5px 12px;font-size:15px;font-weight:700}
+.chip.on{background:#1a1a1a;color:#fff;border-color:#1a1a1a}
+.inp{border:1.5px solid #CBD5E1;border-radius:10px;padding:8px 10px;font-size:14px;color:var(--mute);line-height:1.5}
+.chk{display:flex;gap:8px;align-items:center;font-size:15px;font-weight:700;margin-top:12px}
+.chk i{width:20px;height:20px;border-radius:5px;background:#1a1a1a;color:#fff;font-style:normal;font-size:14px;display:flex;align-items:center;justify-content:center}
+.send{margin-top:12px;background:#1a1a1a;color:#fff;text-align:center;font-weight:800;font-size:17px;border-radius:12px;padding:12px}
+.note{font-size:12px;line-height:1.6;margin-top:10px;color:var(--sub)}
+</style></head><body><div class="stage">
+<div class="phone">
+<div class="top"><b>← 10月の症例メモ</b><span>A院・見本さん</span></div>
+<div class="in">
+<div class="warn">⚠ 名前は書かない・顔は写さない</div>
+<div class="lb">症状</div><div class="chips"><span class="chip on">肩こり</span><span class="chip">腰痛</span><span class="chip">自律神経</span><span class="chip">その他</span></div>
+<div class="lb">年代</div><div class="chips"><span class="chip">30代</span><span class="chip on">40代</span><span class="chip">50代</span><span class="chip">60代〜</span></div>
+<div class="lb">性別</div><div class="chips"><span class="chip on">女性</span><span class="chip">男性</span><span class="chip">答えない</span></div>
+<div class="lb">来たときのお悩み・したこと・変化</div><div class="inp">デスクワークで首から肩が重い。3回目で…</div>
+<div class="chk"><i>✓</i>患者さんに掲載の了承をもらった</div>
+<div class="send">送る</div>
+</div></div>
+<div class="cap2">院・担当・何月のメモかは自動で入ります。送ると「やること」も済みになります</div>
+<div class="note">※ 中身はすべて見本です</div>
+</div></body></html>

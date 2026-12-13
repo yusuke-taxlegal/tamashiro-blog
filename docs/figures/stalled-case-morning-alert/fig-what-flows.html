@@ -1,0 +1,33 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+/* スマホで読める縦長の図。幅360px・本文15px以上 */
+.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.src{background:#fff;border-radius:14px;border:2px dashed #CBD5E1;padding:12px 14px;text-align:center;font-size:16px;font-weight:800;line-height:1.5}
+.src small{display:block;font-size:13px;font-weight:500;color:var(--sub)}
+.down{text-align:center;font-size:24px;color:#94A3B8;font-weight:800;line-height:1;margin:8px 0 6px}
+.down span{display:block;font-size:13px;color:var(--sub);font-weight:700;margin-top:2px}
+.picks{display:flex;flex-direction:column;gap:6px}
+.p{background:#fff;border-radius:12px;padding:9px 12px;font-size:15px;font-weight:700;line-height:1.5;word-break:auto-phrase;border-left:6px solid var(--coral)}
+.p.y{border-left-color:#E0A526}
+.p.g{border-left-color:#94A3B8}
+.p small{display:block;font-size:13px;font-weight:500;color:var(--sub)}
+.chat{background:var(--olive);color:#fff;border-radius:16px;padding:14px 16px;font-size:16px;font-weight:800;line-height:1.5;text-align:center}
+.chat small{display:block;font-size:13px;font-weight:500;opacity:.9}
+.note{font-size:12px;line-height:1.6;margin-top:10px;color:var(--sub)}
+</style></head><body><div class="stage">
+<div class="cap">毎朝9時、止まっている分だけ流す<small>台帳の全部ではなく、手が要るものだけを拾います</small></div>
+<div class="src">案件と受付の台帳<small>動いているものも、止まっているものも全部</small></div>
+<div class="down">▼<span>毎朝9時に拾う</span></div>
+<div class="picks">
+ <div class="p">次の予定の日を過ぎた案件<small>人が決めた日を基準にする</small></div>
+ <div class="p">長く動きのない案件・受付<small>日数の目安を決めるまで止めている</small></div>
+ <div class="p y">営業メールの疑いで止めた問い合わせ</div>
+ <div class="p y">AIが読んだ内容の、人の確かめ待ち</div>
+ <div class="p g">送れなかった通知</div>
+</div>
+<div class="down">▼</div>
+<div class="chat">チャットに1通だけ届く<small>件名・担当・開くボタンつき</small></div>
+<div class="note">※ どれも0件の日は送りません。同じ日に2通は送りません</div>
+</div></body></html>

@@ -1,0 +1,23 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.step{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:14px;box-shadow:0 4px 14px rgba(30,40,60,.07);padding:12px 14px}
+.no{flex:none;width:30px;height:30px;border-radius:50%;background:var(--shu);color:#fff;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.t{font-size:16px;font-weight:800;line-height:1.5}
+.d{font-size:15px;line-height:1.6;color:var(--sub);margin-top:2px}
+.who{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 9px;margin-bottom:4px}
+.who.send{background:var(--coral-l);color:#8A2E1C}
+.who.read{background:var(--blue-l);color:#1E3A8A}
+.who.auto{background:#E5E7EB;color:var(--sub)}
+.who.adm{background:var(--olive-l);color:#3F4A1F}
+</style></head><body><div class="stage">
+<div class="cap">回覧が回って、記録が残るまで<small>回す人・読む人・アプリが、それぞれやること</small></div>
+<div class="step"><div class="no">1</div><div><span class="who send">回す人</span><div class="t">書類を上げる</div><div class="d">AI が件名の案と、3行までの要約を入れる。回す人が直せる</div></div></div>
+<div class="down">▼</div>
+<div class="step"><div class="no">2</div><div><span class="who auto">アプリ</span><div class="t">スマホに通知が届く</div><div class="d">ホーム画面に追加したアプリへ届く</div></div></div>
+<div class="down">▼</div>
+<div class="step"><div class="no">3</div><div><span class="who read">読む人</span><div class="t">読んで「確認しました」</div><div class="d">自分の欄に、名前と日時が残る</div></div></div>
+<div class="down">▼</div>
+<div class="step"><div class="no">4</div><div><span class="who auto">アプリ</span><div class="t">平日の朝8時半、まだの人にだけお知らせ</div><div class="d">期限の翌日は、回した人に「まだの人」を知らせる</div></div></div>
+<div class="down">▼</div>
+<div class="step"><div class="no">5</div><div><span class="who adm">管理者</span><div class="t">確認の記録を残す</div><div class="d">回覧ごとに PDF、月ごとに CSV（表のファイル）</div></div></div>
+</div></body></html>

@@ -1,0 +1,34 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.phone{margin:0 auto;width:300px;border:6px solid var(--ink);border-radius:30px;background:#fff;padding:22px 14px 14px;position:relative}
+.phone:before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:54px;height:6px;border-radius:3px;background:var(--ink)}
+.next{background:var(--amber-l);border:2px solid #FCD34D;border-radius:12px;padding:8px 10px;font-size:14px;line-height:1.5}
+.next b{display:block;font-size:12px;color:var(--amber)}
+.title{font-size:17px;font-weight:800;line-height:1.5;color:#1f3a5f;margin-top:10px}
+.video{margin-top:8px;height:140px;border-radius:12px;background:#1E2230;display:flex;align-items:center;justify-content:center;position:relative}
+.play{width:0;height:0;border-left:30px solid #fff;border-top:18px solid transparent;border-bottom:18px solid transparent;margin-left:8px}
+.bar{position:absolute;left:12px;right:12px;bottom:12px;height:5px;border-radius:3px;background:#475069}
+.bar i{display:block;width:60%;height:100%;border-radius:3px;background:#60A5FA}
+.tabs{display:grid;grid-template-columns:1fr 1fr;margin-top:10px;border:2px solid #1f3a5f;border-radius:10px;overflow:hidden}
+.tabs div{text-align:center;font-size:14px;font-weight:700;padding:7px 0;color:#1f3a5f}
+.tabs .on{background:#1f3a5f;color:#fff}
+.art{margin-top:8px;font-size:14px;line-height:1.6;color:var(--sub);background:var(--soft);border-radius:10px;padding:8px 10px}
+.btn{margin-top:12px;background:#1f3a5f;color:#fff;border-radius:12px;text-align:center;font-size:17px;font-weight:800;padding:12px 0}
+.tag{display:inline-block;font-size:11px;font-weight:700;background:#E5E7EB;color:var(--sub);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.facts{display:flex;flex-direction:column;gap:6px;margin-top:12px}
+.f{background:#fff;border:2px solid #CBD5E1;border-radius:12px;padding:8px 12px;font-size:15px;font-weight:700;line-height:1.5}
+</style></head><body><div class="stage">
+<div class="cap">職員が見る教材のページ<small>次にやることが1つだけ出ます</small></div>
+<div class="phone">
+ <div class="next"><b>次にやること</b>○月の動画を見る（○月○日まで）</div>
+ <div class="title">○月 ③ メールの探し方<span class="tag">見本</span></div>
+ <div class="video"><div class="play"></div><div class="bar"><i></i></div></div>
+ <div class="tabs"><div class="on">図解で読む</div><div>質問</div></div>
+ <div class="art">動画と同じ中身を、図と文で読めます</div>
+ <div class="btn">見ました・読みました</div>
+</div>
+<div class="facts">
+ <div class="f">● 済みになるのは、本人が押したとき</div>
+ <div class="f">● 動画をどこまで見たかは、参考として記録</div>
+</div>
+</div></body></html>

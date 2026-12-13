@@ -1,0 +1,19 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.step{display:flex;gap:12px;align-items:flex-start}
+.who{flex:none;width:58px;text-align:center;font-size:12px;font-weight:800;border-radius:10px;padding:5px 0;margin-top:2px}
+.p{background:var(--gray-l);color:var(--sub)}
+.a{background:#EDE4FA;color:#5B3A86}
+.s{background:var(--olive-l);color:#3F4A1F}
+.c{background:var(--blue-l);color:#1E3A8A}
+.down{margin:6px 0}
+</style></head><body><div class="stage">
+<div class="cap">人がするのは、スキャンだけ<small>紙の受付表が、台帳の1行とチャットの知らせになるまで</small></div>
+<div class="card step"><div class="who p">職員</div><div><div class="t">複合機でスキャンする</div><div class="d">AIに読ませる専用のフォルダに入る</div></div></div>
+<div class="down">▼</div>
+<div class="card step"><div class="who a">AI</div><div><div class="t">15分おきに、新しいPDFを読む</div><div class="d">受付表かどうか、来所の受付か見積の依頼かを読み分ける</div></div></div>
+<div class="down">▼</div>
+<div class="card step"><div class="who s">台帳</div><div><div class="t">1行足して、受付番号を振る</div><div class="d">フォームから入れた受付と同じ台帳に入る</div></div></div>
+<div class="down">▼</div>
+<div class="card step"><div class="who c">チャット</div><div><div class="t">担当のスペースに知らせる</div><div class="d">来所の受付と見積の依頼で、届くスペースが分かれる</div></div></div>
+</div></body></html>

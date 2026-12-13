@@ -1,0 +1,25 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.phone{border:5px solid var(--ink);border-radius:30px;background:#fff;padding:26px 14px 16px;position:relative}
+.phone:before{content:"";position:absolute;top:9px;left:50%;transform:translateX(-50%);width:54px;height:6px;border-radius:3px;background:var(--ink)}
+.t1{font-size:12px;color:var(--mute)}.t2{font-size:19px;font-weight:800;margin:2px 0 10px}
+.kpi{display:flex;gap:8px;margin-bottom:10px}.kpi div{flex:1;background:var(--soft);border-radius:10px;padding:8px 10px;font-size:12px;color:var(--mute)}.kpi b{display:block;font-size:17px;color:var(--ink)}
+.r{border-top:1px solid var(--line);padding:9px 2px;font-size:15px;line-height:1.45}
+.r .top{display:flex;justify-content:space-between;font-weight:700}
+.r .sub{display:flex;justify-content:space-between;font-size:13px;color:var(--sub);margin-top:2px}
+.st{font-size:12px;font-weight:800;border-radius:999px;padding:1px 8px}
+.st.inv{background:var(--amber-l);color:#7C3E06}.st.cash{background:var(--olive-l);color:#3F4A1F}.st.ok{background:var(--blue-l);color:#1E3A8A}
+.btn{margin-top:10px;background:var(--olive);color:#fff;text-align:center;border-radius:10px;padding:9px;font-size:15px;font-weight:800}
+</style></head><body><div class="stage">
+<div class="cap">台帳は「申込1件が1行」<small>領収書を出し直しても、合計の金額は変わりません</small></div>
+<div class="phone">
+ <div class="t1">台帳　夏のイベント（見本）／一口 10,000円</div>
+ <div class="t2">申込1件が1行</div>
+ <div class="kpi"><div>件数<b>3件</b></div><div>金額合計<b>40,000円</b></div></div>
+ <div class="r"><div class="top"><span>見本商店A</span><span>10,000円</span></div><div class="sub"><span>振込・請求書1枚</span><span class="st inv">請求済み</span></div></div>
+ <div class="r"><div class="top"><span>見本食堂B</span><span>10,000円</span></div><div class="sub"><span>現金・領収書1枚</span><span class="st cash">現金受領</span></div></div>
+ <div class="r"><div class="top"><span>見本工務店C</span><span>20,000円</span></div><div class="sub"><span>振込・書類3枚</span><span class="st ok">入金確認</span></div></div>
+ <div class="btn">代理入力</div>
+</div>
+<div class="note">※ 試作の台帳の画面をもとにした見本です。名前と金額は架空です</div>
+</div></body></html>

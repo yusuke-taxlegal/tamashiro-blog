@@ -1,0 +1,35 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.tag{display:inline-block;font-size:14px;font-weight:800;border-radius:999px;padding:3px 14px;margin-bottom:8px}
+.tag.before{background:#E5E7EB;color:var(--sub)}
+.tag.after{background:var(--ink);color:#fff}
+.old{background:#fff;border-radius:14px;border:2px solid #CBD5E1;padding:10px 14px;font-size:15px;line-height:1.7;color:var(--sub);word-break:auto-phrase}
+.big{text-align:center;font-size:26px;color:#94A3B8;font-weight:800;line-height:1;margin:10px 0 8px}
+.step{background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:10px 14px;display:flex;gap:10px;align-items:center}
+.step.hu{border:2px solid var(--coral)}
+.no{flex:none;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center}
+.hu .no{background:var(--coral)}
+.t{font-size:16px;font-weight:800;line-height:1.45;word-break:auto-phrase}
+.t small{display:block;font-size:13px;font-weight:500;color:var(--sub)}
+.down{text-align:center;font-size:16px;color:#94A3B8;line-height:1;margin:4px 0}
+.note{font-size:12px;line-height:1.6;margin-top:10px;color:var(--sub)}
+</style></head><body><div class="stage">
+<div class="cap">仕訳の案ができるまで<small>登録の前に、必ず所長が確かめる</small></div>
+<span class="tag before">これまで</span>
+<div class="old">紙の領収書をスキャン → 読み取りの結果を目で確かめる → 1件ずつ手で仕訳</div>
+<div class="big">▼</div>
+<span class="tag after">試していること</span>
+<div class="step"><div class="no">1</div><div class="t">証憑をAIが読む<small>読み取りが空欄・誤読のものも読み直す</small></div></div>
+<div class="down">▼</div>
+<div class="step"><div class="no">2</div><div class="t">未処理の明細と照らし合わせる</div></div>
+<div class="down">▼</div>
+<div class="step"><div class="no">3</div><div class="t">仕訳の案と「確かめてほしい点」を一覧に</div></div>
+<div class="down">▼</div>
+<div class="step hu"><div class="no">4</div><div class="t">所長が確かめて登録<small>確かめるまでは登録しない</small></div></div>
+<div class="down">▼</div>
+<div class="step"><div class="no">5</div><div class="t">月ごとのレポートを作る</div></div>
+<div class="note">※ 仕組みの流れを簡単にした図です</div>
+</div></body></html>

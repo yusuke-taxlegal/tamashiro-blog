@@ -1,0 +1,21 @@
+/* 事例記事の図。スマホで読める縦長（幅360px・本文15px以上） */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1f2a37;--sub:#4a5563;--mute:#6b7280;--line:#E2E8F0;--soft:#F8FAFC;--olive:#5B6B2E;--olive-l:#EEF2DF;--coral:#C2563B;--coral-l:#FBE7E0;--blue:#2563EB;--blue-l:#DBEAFE;--amber:#B45309;--amber-l:#FEF3C7}
+html,body{background:#F4F1EA}
+body{font-family:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.stage{width:360px;padding:22px 18px 20px;background:#F4F1EA}
+.cap{font-size:21px;font-weight:800;line-height:1.45;margin-bottom:14px;word-break:auto-phrase}
+.cap small{display:block;font-size:14px;font-weight:500;color:var(--sub);line-height:1.6;margin-top:6px;word-break:auto-phrase}
+.step{background:#fff;border-radius:14px;box-shadow:0 4px 14px rgba(30,40,60,.08);padding:12px 14px;font-size:15px;line-height:1.55;word-break:auto-phrase;position:relative}
+.step b{display:block;font-size:16px;margin-bottom:2px}
+.who{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:2px 10px;margin-bottom:6px}
+.who.auto{background:var(--olive-l);color:#3F4A1F}
+.who.person{background:var(--coral-l);color:#8A3A25}
+.who.member{background:var(--blue-l);color:#1E3A8A}
+.down{text-align:center;font-size:20px;color:#94A3B8;font-weight:800;line-height:1;margin:6px 0}
+.note{font-size:12px;line-height:1.6;margin-top:12px;color:var(--sub);word-break:auto-phrase}
+.row{display:flex;gap:10px}
+.row>.step{flex:1}
+.tag{display:inline-block;font-size:14px;font-weight:800;border-radius:999px;padding:3px 14px;margin-bottom:8px}
+.tag.before{background:#E5E7EB;color:var(--sub)}
+.tag.after{background:var(--olive);color:#fff}

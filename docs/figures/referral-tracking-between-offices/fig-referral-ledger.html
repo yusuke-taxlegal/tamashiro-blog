@@ -1,0 +1,56 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.stage{width:1010px;padding:24px 28px 26px}
+.win{background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(30,40,60,.1);overflow:hidden;border:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;padding:12px 18px;border-bottom:1px solid var(--line);font-size:15px}
+.bar .app{font-weight:800;font-size:17px}.bar .srch{flex:1;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:6px 12px;color:var(--mute)}
+.bar .btn{background:#1a1a1a;color:#fff;border-radius:8px;padding:6px 14px;font-weight:700}
+.cols{display:grid;grid-template-columns:200px 260px 1fr}
+.c{padding:14px;border-right:1px solid var(--line);min-height:420px}
+.c:last-child{border-right:none}
+.g{font-size:12px;color:var(--mute);margin:10px 0 4px;font-weight:700}
+.f{display:flex;justify-content:space-between;font-size:15px;padding:6px 8px;border-radius:8px}
+.f.on{background:#1a1a1a;color:#fff;font-weight:700}
+.row{border-radius:10px;padding:10px;margin-bottom:8px;border:1px solid var(--line);font-size:15px;line-height:1.5}
+.row.on{border:2px solid #1a1a1a}
+.row small{display:block;color:var(--mute);font-size:13px}
+.bd{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 8px;background:#E5E7EB;color:var(--sub);margin-left:4px}
+h3{font-size:20px;margin-bottom:4px}.meta{font-size:14px;color:var(--mute);margin-bottom:14px}
+.steps{display:flex;align-items:center;gap:6px;margin-bottom:16px}
+.sp{flex:1;text-align:center;font-size:14px;font-weight:700;padding:8px 4px;border-radius:8px;background:#ECFDF3;color:var(--green);border:1px solid #A7E3BD}
+.sp.no{background:var(--soft);color:var(--mute);border:1px dashed #CBD5E1}
+.ln{color:#94A3B8;font-weight:800}
+.box{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:15px;line-height:1.7}
+.box b{font-size:16px}
+dl{display:grid;grid-template-columns:120px 1fr;gap:6px 10px;font-size:15px;margin-top:14px}
+dt{color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+</style></head><body><div class="stage">
+<div class="win">
+<div class="bar"><span class="app">紹介連携</span><span class="srch">名前・番号で探す</span><span class="btn">＋ 紹介する</span><span>見本 次郎</span></div>
+<div class="cols">
+<div class="c">
+<div class="f"><span>あなたの番</span><span>1</span></div>
+<div class="g">受けた紹介</div>
+<div class="f"><span>担当待ち</span><span>0</span></div>
+<div class="f"><span>対応中</span><span>2</span></div>
+<div class="g">送った紹介</div>
+<div class="f on"><span>相手が対応中</span><span>2</span></div>
+<div class="f"><span>結果が届いた</span><span>1</span></div>
+<div class="g">ほか</div>
+<div class="f"><span>終わった</span><span>6</span></div>
+</div>
+<div class="c">
+<div class="row on">見本 花子 様<span class="bd">対応中</span><small>相続税・10/21 紹介</small></div>
+<div class="row">株式会社見本商事<span class="bd">担当決定</span><small>設立後の顧問・10/20 紹介</small></div>
+</div>
+<div class="c">
+<h3>見本 花子 様</h3>
+<div class="meta">R-2026-0003　司法書士事務所 → 税理士事務所</div>
+<div class="steps"><div class="sp">届いた ✓</div><span class="ln">―</span><div class="sp">担当 ✓</div><span class="ln">―</span><div class="sp">最初の連絡 ✓</div><span class="ln">―</span><div class="sp no">結果</div></div>
+<div class="box"><b>相手の事務所の見本 一郎さんが担当しています。</b><br>最初の連絡 10/22。結果が届くと、ここに出ます。</div>
+<dl><dt>相談の種類</dt><dd>相続税</dd><dt>段取り</dt><dd>相手から連絡してほしい</dd><dt>お客様の了承</dt><dd>口頭でもらった（10/21）</dd><dt>紹介した人</dt><dd>見本 次郎</dd></dl>
+</div>
+</div></div>
+<div class="note">※ 名前と番号はすべて見本です</div>
+</div></body></html>

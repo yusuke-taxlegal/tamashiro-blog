@@ -1,0 +1,46 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+/* 試作の画面を、見本の値で縦に組み直した図（実物はパソコンの3区画の画面） */
+.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.win{background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(30,40,60,.1);overflow:hidden;border:1px solid var(--line)}
+.bar{background:var(--ink);color:#fff;font-size:14px;font-weight:700;padding:9px 12px;line-height:1.5}
+.bar b{color:#FDE68A}
+.tabs{display:flex;gap:6px;padding:8px 10px;border-bottom:1px solid var(--line)}
+.tabs span{font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px;background:#F1F5F9;color:var(--sub)}
+.tabs span.on{background:var(--ink);color:#fff}
+.r{display:flex;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}
+.r .st{flex:none;width:28px;font-size:12px;font-weight:800;text-align:center;border-radius:6px;padding:2px 0}
+.r .dt{flex:none;width:38px;color:var(--sub);font-size:14px}
+.r .ds{flex:1;font-weight:700}
+.r .am{flex:none;font-size:14px}
+.y{background:#FEF9C3}.y .st{background:#FDE047;color:#713F12}
+.e{background:#FEE2E2}.e .st{background:#F87171;color:#fff}
+.k .st{background:#E5E7EB;color:var(--sub)}
+.sel{outline:3px solid var(--blue);outline-offset:-3px}
+.msg{font-size:13px;color:#991B1B;padding:0 10px 8px 46px;background:#FEE2E2;line-height:1.5;border-bottom:1px solid var(--line)}
+.panel{margin-top:12px;background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:12px 14px}
+.panel h4{font-size:15px;margin-bottom:6px}
+.panel p{font-size:14px;color:var(--sub);line-height:1.6;margin-bottom:8px}
+.cands{display:flex;gap:8px;flex-wrap:wrap}
+.cands span{border:2px solid var(--ink);border-radius:999px;font-size:15px;font-weight:700;padding:3px 12px}
+.chk{font-size:14px;margin-top:10px}
+.note{font-size:12px;line-height:1.6;margin-top:10px;color:var(--sub)}
+</style></head><body><div class="stage">
+<div class="cap">直す行にだけ、色が付く<small>黄は人が決める行、赤はこのままでははじかれる行</small></div>
+<div class="win">
+ <div class="bar">次にやること：<b>黄色の2行の科目を選ぶ</b></div>
+ <div class="tabs"><span class="on">すべて 12</span><span>要確認 2</span><span>誤り 1</span></div>
+ <div class="r k"><span class="st">済</span><span class="dt">3/02</span><span class="ds">電気代</span><span class="am">8,120</span></div>
+ <div class="r y sel"><span class="st">黄</span><span class="dt">3/05</span><span class="ds">ホームセンター</span><span class="am">2,480</span></div>
+ <div class="r e"><span class="st">赤</span><span class="dt">4/01</span><span class="ds">ガソリン代</span><span class="am">5,200</span></div>
+ <div class="msg">日付が会計期間の外です</div>
+ <div class="r y"><span class="st">黄</span><span class="dt">3/09</span><span class="ds">文具店</span><span class="am">660</span></div>
+ <div class="r k"><span class="st">済</span><span class="dt">3/10</span><span class="ds">売上（現金）</span><span class="am">32,000</span></div>
+</div>
+<div class="panel"><h4>選んだ行：3/05 ホームセンター 2,480円</h4><p>科目を選んでください</p>
+ <div class="cands"><span>消耗品費</span><span>修繕費</span></div>
+ <div class="chk">☑ 次から同じ内容は、この科目にする</div></div>
+<div class="note">※ 試作の画面を、架空の値でスマホ向けに組み直した見本です</div>
+</div></body></html>

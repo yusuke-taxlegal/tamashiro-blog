@@ -1,0 +1,36 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+/* スマホで読める縦長の図。幅360px・本文15px以上 */
+.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.step{background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:12px 14px;display:flex;gap:12px;align-items:flex-start}
+.no{flex:none;width:30px;height:30px;border-radius:50%;background:var(--olive);color:#fff;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.body{flex:1}
+.who{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:1px 10px;margin-bottom:4px}
+.who.owner{background:var(--coral-l);color:var(--coral)}
+.who.sys{background:var(--olive-l);color:var(--olive)}
+.who.human{background:var(--blue-l);color:#1E3A8A}
+.t{font-size:16px;font-weight:800;line-height:1.5;word-break:auto-phrase}
+.d{font-size:14px;color:var(--sub);line-height:1.6;margin-top:2px;word-break:auto-phrase}
+.btns{display:flex;flex-direction:column;gap:5px;margin-top:8px}
+.btns span{display:block;border:2px solid var(--olive);color:var(--olive);border-radius:999px;font-size:14px;font-weight:700;text-align:center;padding:3px 8px}
+.down{text-align:center;font-size:20px;color:#94A3B8;font-weight:800;line-height:1;margin:6px 0}
+.step.off{background:#F1F5F9;box-shadow:none;border:2px dashed #CBD5E1}
+.step.off .no{background:#94A3B8}
+.note{font-size:12px;line-height:1.6;margin-top:12px;color:var(--sub)}
+</style></head><body><div class="stage">
+<div class="cap">領収書がLINEから会計ソフトへ進むまで<small>社長がするのは、送ることとボタンを1回押すことだけ</small></div>
+
+<div class="step"><div class="no">1</div><div class="body"><span class="who owner">社長</span><div class="t">LINEに写真やPDFを送る</div></div></div>
+<div class="down">▼</div>
+<div class="step"><div class="no">2</div><div class="body"><span class="who sys">仕組み</span><div class="t">届いたその場で原本を保存</div><div class="d">会社ごとのフォルダに置く</div></div></div>
+<div class="down">▼</div>
+<div class="step"><div class="no">3</div><div class="body"><span class="who owner">社長</span><div class="t">支払い方法を3つから選ぶ</div>
+ <div class="btns"><span>代表立替</span><span>事業用カード</span><span>口座振替</span></div></div></div>
+<div class="down">▼</div>
+<div class="step"><div class="no">4</div><div class="body"><span class="who human">人が確かめる</span><div class="t">仕訳の案をチャットで1件ずつ承認</div><div class="d">承認・差し戻しをボタンで選ぶ</div></div></div>
+<div class="down">▼</div>
+<div class="step off"><div class="no">5</div><div class="body"><span class="who sys">仕組み</span><div class="t">承認したものだけ会計ソフトへ</div><div class="d">いまは試しの段階なので止めてある</div></div></div>
+<div class="note">※ 仕組みの流れを簡単にした図です</div>
+</div></body></html>

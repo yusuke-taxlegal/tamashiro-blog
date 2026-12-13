@@ -1,0 +1,28 @@
+/* 縦長の図（幅360px・本文15px以上）の共通部品 */
+.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.step{background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:12px 14px;display:flex;gap:12px;align-items:flex-start}
+.no{flex:none;width:30px;height:30px;border-radius:50%;background:var(--olive);color:#fff;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.body{flex:1}
+.who{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:1px 10px;margin-bottom:4px}
+.who.me{background:var(--coral-l);color:var(--coral)}
+.who.ai{background:var(--olive-l);color:var(--olive)}
+.t{font-size:16px;font-weight:800;line-height:1.5;word-break:auto-phrase}
+.d{font-size:14px;color:var(--sub);line-height:1.6;margin-top:2px;word-break:auto-phrase}
+.down{text-align:center;font-size:20px;color:#94A3B8;font-weight:800;line-height:1;margin:6px 0}
+.step.ai{background:#F7F9EF}
+.note{font-size:12px;line-height:1.6;margin-top:12px;color:var(--sub);word-break:auto-phrase}
+.row{background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:12px 14px;margin-bottom:8px}
+.row .k{font-size:14px;color:var(--sub);font-weight:700;word-break:auto-phrase}
+.row .v{font-size:18px;font-weight:800;line-height:1.4;margin-top:2px;word-break:auto-phrase}
+.row .v.free{color:var(--olive)}
+.row .v.pay{color:var(--coral)}
+.row .s{font-size:13px;color:var(--mute);line-height:1.55;margin-top:3px;word-break:auto-phrase}
+.pair{margin-bottom:12px}
+.bad{background:var(--coral-l);border-radius:12px;padding:10px 12px;font-size:15px;font-weight:700;line-height:1.5;word-break:auto-phrase}
+.bad b,.good b{display:block;font-size:12px;margin-bottom:2px}
+.bad b{color:var(--coral)}
+.good{background:#fff;border:2px solid var(--olive);border-radius:12px;padding:10px 12px;font-size:15px;font-weight:700;line-height:1.5;word-break:auto-phrase}
+.good b{color:var(--olive)}
+.pair .down{margin:4px 0}

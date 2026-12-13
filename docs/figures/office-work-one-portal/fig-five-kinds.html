@@ -1,0 +1,18 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:none}
+.k{font-size:16px;font-weight:800;word-break:auto-phrase}
+.k small{display:block;font-size:13px;font-weight:500;color:var(--mute);margin-top:2px}
+.id{flex:none;font-family:ui-monospace,Menlo,monospace;font-size:14px;font-weight:700;background:var(--olive-l);color:#3F4A1F;border-radius:8px;padding:3px 8px}
+</style></head><body><div class="stage">
+<div class="cap">届くものは5種類<small>番号の頭を見れば、何の受付か分かる</small></div>
+<div class="card">
+ <div class="row"><div class="k">来所の受付<small>窓口に来られた方</small></div><span class="id">RECEPT-</span></div>
+ <div class="row"><div class="k">見積の依頼<small>銀行・不動産会社などから</small></div><span class="id">RECEPT-</span></div>
+ <div class="row"><div class="k">Webからの申込<small>ホームページのフォーム</small></div><span class="id">WEB-</span></div>
+ <div class="row"><div class="k">登記の相談<small>登記についての相談</small></div><span class="id">SOUDAN-</span></div>
+ <div class="row"><div class="k">書類の受取証<small>預かった書類の記録</small></div><span class="id">UKE-</span></div>
+</div>
+<div class="note">※ 来所と見積は、前の台帳と同じ番号を続けて使う。番号は年ごとに 0001 から。同じお客様の記録は名前や電話番号から引き寄せる</div>
+</div></body></html>

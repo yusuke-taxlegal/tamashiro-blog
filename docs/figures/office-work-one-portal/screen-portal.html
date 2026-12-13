@@ -1,0 +1,44 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.stage{background:#EEF1F5}
+.app{background:#fff;border-radius:14px;overflow:hidden;border:1px solid #D7DCE3}
+.bar{background:#0a6b37;color:#fff;padding:9px 12px;font-size:14px;font-weight:800}
+.tabs{display:flex;flex-wrap:wrap;gap:4px;padding:8px 10px;border-bottom:1px solid #E5E7EB}
+.tb{font-size:13px;padding:3px 9px;border-radius:8px;color:var(--sub);font-weight:700}
+.tb.on{background:#E3F1E8;color:#0a6b37}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:10px 10px 4px}
+.ch{font-size:13px;border:1px solid #D7DCE3;border-radius:999px;padding:3px 10px;font-weight:700}
+.ch b{color:#0a6b37;margin-left:4px}
+.ch.on{border-color:#0a6b37;background:#E3F1E8}
+.list{padding:6px 10px}
+.it{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 6px;border-bottom:1px solid #EEF0F3;font-size:14.5px;line-height:1.4}
+.it.sel{background:#F3FAF5;border-radius:8px}
+.it small{display:block;font-size:12px;color:var(--mute)}
+.pill{flex:none;font-size:12px;font-weight:800;border-radius:999px;padding:2px 9px}
+.turn{background:var(--amber-l);color:var(--amber)}
+.idle{background:var(--gray-l);color:var(--sub)}
+.done{background:var(--green-l);color:var(--green)}
+.det{margin:8px 10px 12px;border:1px solid #D7DCE3;border-radius:12px;padding:10px 12px}
+.det .t{font-size:15px}
+.log{font-size:13px;color:var(--sub);line-height:1.7;margin-top:6px}
+.btns{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.btn{font-size:13px;font-weight:800;border-radius:8px;padding:5px 10px;border:1px solid #0a6b37;color:#0a6b37}
+.btn.p{background:#0a6b37;color:#fff}
+</style></head><body><div class="stage">
+<div class="cap" style="font-size:19px">受付の部屋（見本）<small>種類と件数、一覧、1件の中身が1画面に並びます。名前はすべて見本です</small></div>
+<div class="app">
+ <div class="bar">事務所ポータル</div>
+ <div class="tabs"><span class="tb">カレンダー</span><span class="tb on">受付</span><span class="tb">案件</span><span class="tb">書類</span><span class="tb">お客様</span><span class="tb">休み</span><span class="tb">業務マニュアル</span></div>
+ <div class="chips"><span class="ch on">要対応<b>3</b></span><span class="ch">来所受付<b>2</b></span><span class="ch">見積対応<b>1</b></span><span class="ch">Web申込<b>1</b></span></div>
+ <div class="list">
+  <div class="it sel"><div>見本 花子 様<small>来所受付・相続・遺言</small></div><span class="pill turn">担当なし</span></div>
+  <div class="it"><div>見本不動産<small>見積対応・所有権移転</small></div><span class="pill idle">見積を作成中</span></div>
+  <div class="it"><div>見本 太郎 様<small>Web申込・会社の登記</small></div><span class="pill done">来所受付にした</span></div>
+ </div>
+ <div class="det">
+  <div class="t">見本 花子 様（来所受付）</div>
+  <div class="log">12/01 10:30 受付（山田）<br>12/01 10:31 チャットに知らせた</div>
+  <div class="btns"><span class="btn p">自分が対応する</span><span class="btn">担当を決める</span></div>
+ </div>
+</div>
+</div></body></html>

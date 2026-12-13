@@ -1,0 +1,30 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.tag.before{background:var(--gray-l);color:var(--sub)}
+.tag.after{background:var(--olive);color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tool{background:#fff;border:2px dashed #CBD5E1;border-radius:12px;padding:9px 10px;font-size:15px;font-weight:700;line-height:1.45;word-break:auto-phrase}
+.tool small{display:block;font-size:13px;font-weight:500;color:var(--mute)}
+.portal{background:#fff;border:3px solid var(--olive);border-radius:16px;padding:12px}
+.ph{font-size:16px;font-weight:800;margin-bottom:8px}
+.rooms{display:flex;flex-wrap:wrap;gap:6px}
+.room{background:var(--olive-l);color:#3F4A1F;border-radius:999px;padding:4px 11px;font-size:15px;font-weight:700}
+.chat{word-break:auto-phrase;margin-top:10px;background:var(--blue-l);color:#1E3A8A;border-radius:12px;padding:8px 12px;font-size:15px;font-weight:700;line-height:1.5}
+</style></head><body><div class="stage">
+<div class="cap">ばらばらの道具を、1つの画面へ</div>
+<span class="tag before">これまで</span>
+<div class="grid">
+ <div class="tool">受付の台帳<small>表計算のシート</small></div>
+ <div class="tool">案件の一覧<small>担当者ごとのタブ</small></div>
+ <div class="tool">予定と年休<small>クラウドのサービス</small></div>
+ <div class="tool">案件の管理<small>前に作った別のアプリ</small></div>
+</div>
+<div class="down">▼</div>
+<span class="tag after">いま</span>
+<div class="portal">
+ <div class="ph">事務所のポータル（1つの住所）</div>
+ <div class="rooms"><span class="room">カレンダー</span><span class="room">受付</span><span class="room">案件</span><span class="room">書類</span><span class="room">お客様</span><span class="room">休み</span><span class="room">業務マニュアル</span></div>
+ <div class="chat">届いたものは、担当のチャットへ</div>
+</div>
+<div class="note">※ 受付の切り替えは並行期間中。年休はポータルで使い始める準備ができた段階です</div>
+</div></body></html>

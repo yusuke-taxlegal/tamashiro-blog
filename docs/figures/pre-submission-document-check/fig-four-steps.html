@@ -1,0 +1,24 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.cap small{font-size:14px;line-height:1.6;word-break:auto-phrase}
+.down{text-align:center;font-size:24px;color:#94A3B8;font-weight:800;line-height:1;margin:6px 0}
+.note{font-size:12px;line-height:1.6;margin-top:10px;color:var(--sub)}
+.st{background:#fff;border-radius:14px;padding:11px 14px;display:flex;gap:12px;align-items:flex-start;box-shadow:0 4px 12px rgba(30,40,60,.06)}
+.n{flex:none;width:30px;height:30px;border-radius:50%;color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center}
+.ai .n{background:#64748B}.pg .n{background:var(--blue)}.hu .n{background:var(--olive)}
+.tx{font-size:16px;font-weight:800;line-height:1.45;word-break:auto-phrase}
+.tx small{display:block;font-size:14px;font-weight:500;color:var(--sub);line-height:1.55;margin-top:2px}
+.who{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:1px 8px;margin-bottom:3px}
+.ai .who{background:#E2E8F0;color:#334155}.pg .who{background:var(--blue-l);color:#1E3A8A}.hu .who{background:var(--olive-l);color:#3F4A1F}
+</style></head><body><div class="stage">
+<div class="cap">AIは指摘まで。決めるのは人<small>案件に上げたPDFを、4つの段で点検します</small></div>
+<div class="st ai"><div class="n">1</div><div class="tx"><span class="who">AI</span><br>書類を読んで、項目を抜き出す<small>日付・氏名・住所・金額など。判断はしない</small></div></div>
+<div class="down">▼</div>
+<div class="st pg"><div class="n">2</div><div class="tx"><span class="who">プログラム</span><br>事務所の決まりに当てる<small>日付の前後・住所の食い違い・書類がそろっているか</small></div></div>
+<div class="down">▼</div>
+<div class="st ai"><div class="n">3</div><div class="tx"><span class="who">AI</span><br>文の意味だけを「はい・いいえ」で聞く<small>名前や住所を伏せた段落だけを渡す</small></div></div>
+<div class="down">▼</div>
+<div class="st hu"><div class="n">4</div><div class="tx"><span class="who">人</span><br>職員が1件ずつ決め、司法書士が確かめる<small>［直した］か［このままでよい］を選ぶ</small></div></div>
+<div class="note">※ いまは架空の書類で試している段階です</div>
+</div></body></html>

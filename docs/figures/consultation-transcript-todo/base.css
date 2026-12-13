@@ -1,0 +1,27 @@
+/* 縦長の図の共通の見た目（iphone16-dual-sim-nihontsushin から写した） */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1f2a37;--sub:#4a5563;--mute:#6b7280;--line:#E2E8F0;--soft:#F8FAFC;--olive:#5B6B2E;--olive-l:#EEF2DF;--coral:#C2563B;--coral-l:#FBE7E0;--blue:#2563EB;--blue-l:#DBEAFE;--amber:#B45309;--amber-l:#FEF3C7}
+html,body{background:#F4F1EA}
+body{font-family:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.stage{width:360px;padding:22px 18px 20px;background:#F4F1EA}
+.cap{font-size:21px;font-weight:800;line-height:1.45;margin-bottom:14px;letter-spacing:.02em;word-break:auto-phrase}
+.cap small{display:block;font-size:14px;font-weight:500;line-height:1.6;color:var(--sub);margin-top:6px;word-break:auto-phrase}
+.tag{display:inline-block;font-size:14px;font-weight:800;border-radius:999px;padding:3px 14px;margin-bottom:8px}
+.tag.gray{background:#E5E7EB;color:var(--sub)}
+.tag.olive{background:var(--olive);color:#fff}
+.tag.coral{background:var(--coral);color:#fff}
+.card{background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:14px 16px;margin-bottom:10px}
+.card h3{font-size:17px;font-weight:800;line-height:1.45;margin-bottom:4px;word-break:auto-phrase}
+.card p,.card li{font-size:15px;line-height:1.6;word-break:auto-phrase}
+.card ul{list-style:none}
+.card li{padding-left:1.1em;text-indent:-1.1em;margin-top:3px}
+.card li:before{content:"● ";color:var(--olive);font-size:12px}
+.card.ng li:before{content:"✕ ";color:var(--coral);font-size:14px;font-weight:800}
+.card.ok li:before{content:"○ ";color:var(--olive);font-size:14px;font-weight:800}
+.num{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--olive);color:#fff;font-size:15px;font-weight:800;margin-right:8px;flex:none}
+.row{display:flex;align-items:flex-start}
+.down{text-align:center;font-size:24px;color:#94A3B8;font-weight:800;line-height:1;margin:2px 0 8px}
+.pair{display:flex;gap:10px}
+.pair .card{flex:1;margin-bottom:0}
+.note{font-size:12px;line-height:1.6;margin-top:10px;color:var(--sub);word-break:auto-phrase}
+.hl{background:linear-gradient(transparent 60%,#FDE68A 60%)}
