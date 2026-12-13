@@ -1,5 +1,7 @@
 # 画像引き継ぎ｜スマホの一問一答で経営革新計画の材料をそろえる
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 対象記事: `src/content/blog/keiei-kakushin-plan-qa.md`
 作成日: 2026-12-12
 
@@ -8,15 +10,7 @@
 
 ## 状態
 
-記事と図（diagram-）は設置済みです。キャラクター挿絵2枚（ヒーロー1・本文1）は、2026-12-12 の作業時に Codex CLI の画像生成が利用枠切れ（workspace is out of credits）で使えなかったため、未生成です。
-記事のフロントマターに `heroImage` は書いていません。本文には HTML コメントのプレースホルダーを置いています。
-
-正本シートの場所（Obsidian Vault側）:
-`00_Obsidian/01_T&L_収益化プロジェクト/brand-assets/tl-support/character-sheets/`
-
-画像がそろったら、AGENTS.md の「画像がそろった後の手順」に沿って、`heroImage` の追記、プレースホルダーの置き換え、証跡コメントの追加、`check_product_article.py`、`npm run build` を行ってください。
-
----
+設置済み。2026-12-14 に Gemini API の Nano Banana 2 で生成し、正本シートと見比べてから記事に置きました。
 
 ## 1. ヒーロー画像（ヒーロー（店の前でスマホの1問に答える場面））
 
@@ -45,9 +39,9 @@ Background: front of a small local shop on a sunny day in Okinawa-like town, sim
 Aspect ratio: 3:2
 ```
 
-- [ ] 生成した
-- [ ] 正本シートと並べて目視で確かめた（顔・髪・衣装・靴・約2頭身・手指・余分な文字やロゴ）
-- [ ] `.webp` にして保存先パスへ置いた
+- [x] 生成した
+- [x] 正本シートと並べて目視で確かめた（顔・髪・衣装・靴・約2頭身・手指・余分な文字やロゴ）
+- [x] `.webp` にして保存先パスへ置いた
 
 ---
 
@@ -73,7 +67,7 @@ Background: tidy workspace, desk lamp, plant, evening light
 Aspect ratio: 16:9
 ```
 
-- [ ] 生成した
-- [ ] 正本シートと並べて目視で確かめた（顔・髪・衣装・靴・約2頭身・手指・余分な文字やロゴ）
-- [ ] `.webp` にして保存先パスへ置いた
+- [x] 生成した
+- [x] 正本シートと並べて目視で確かめた（顔・髪・衣装・靴・約2頭身・手指・余分な文字やロゴ）
+- [x] `.webp` にして保存先パスへ置いた
 

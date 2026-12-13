@@ -4,12 +4,11 @@ description: 'やりたいことはあるのに、計画の言葉と数字にな
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/keiei-kakushin-plan-qa/hero-tamashiro-yusuke-worried-business-owner-smartphone.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（店の前でスマホの1問に答える場面）
-     生成後の保存先: src/assets/blog/keiei-kakushin-plan-qa/hero-tamashiro-yusuke-worried-business-owner-smartphone.webp
-     alt: 悩める社長が自分の店の前でスマートフォンの大きな答えのボタンを押し、となりで玉城祐輔が小さなノートを持ってうなずいているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/keiei-kakushin-plan-qa/hero-tamashiro-yusuke-worried-business-owner-smartphone.webp' を足し、この行を消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, worried-business-owner-character-sheet-v1.png, tl-four-character-style-master-v2.png, riku-character-sheet-v3.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 新しい商品を作りたい、売り方を変えたい。やりたいことはあるのに、計画書の言葉と数字にならない。
 
@@ -85,10 +84,7 @@ accent: 'olive'
 
 正直に書くと、この仕組みはまだ作り込み中です。事業者に使ってもらう本番の画面は、まだ出していません。
 
-<!-- 画像プレースホルダー: 本文挿絵（作り込み中の場面）
-     生成後の保存先: src/assets/blog/keiei-kakushin-plan-qa/riku-building-app.webp
-     alt: Riku⚡️がノートパソコンと大きな画面の前で、緑のチェックが付いた部分と黄色の工事中のコーンが置かれた部分が並ぶアプリの画面を、集中して組み立てているイラスト
-     → 画像設置後、この行を、上の alt と保存先を使った画像の行（../../assets/blog/ から始まるパス）に置き換える -->
+![Riku⚡️がノートパソコンと大きな画面の前で、緑のチェックが付いた部分と黄色の工事中のコーンが置かれた部分が並ぶアプリの画面を、集中して組み立てているイラスト](../../assets/blog/keiei-kakushin-plan-qa/riku-building-app.webp)
 
 いまあるのは、見本のデータで画面を試せる体験版です。12月の初めの時点で、予定している画面のうち半分ほどを作ったところです。
 
