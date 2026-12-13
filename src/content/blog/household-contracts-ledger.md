@@ -4,11 +4,11 @@ description: '保険の満期や車の点検など、家の期限を台帳1つ�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/household-contracts-ledger/hero-tamashiro-yusuke-rira-home-ledger.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 散らばった紙の書類から、ノートパソコンの1つの一覧へまとめる場面
-     生成後の保存先: src/assets/blog/household-contracts-ledger/hero-tamashiro-yusuke-rira-home-ledger.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/household-contracts-ledger/hero-tamashiro-yusuke-rira-home-ledger.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, tamashiro-yusuke-business-casual-character-sheet-v3.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 会社の仕組みはいくつも作ってきたのに、家のことは頭の中で覚えたままでした。
 
@@ -66,10 +66,7 @@ accent: 'coral'
 
 メーターの写真を撮れば AI が数字を読む仕組みも作りましたが、まだ使えるようにしていません。いまは数字を手で入れています。
 
-<!-- 画像プレースホルダー: ガソリンスタンドで車の点検をスマホに記録する場面
-     生成後の保存先: src/assets/blog/household-contracts-ledger/tamashiro-yusuke-car-five-minute-check.webp
-     alt: ガソリンスタンドで、ビジネスカジュアルの玉城祐輔が車の横に立ち、スマホの点検の画面を押しているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/household-contracts-ledger/tamashiro-yusuke-car-five-minute-check.webp) に置き換える -->
+![ガソリンスタンドで、ビジネスカジュアルの玉城祐輔が車の横に立ち、スマホの点検の画面を押しているイラスト](../../assets/blog/household-contracts-ledger/tamashiro-yusuke-car-five-minute-check.webp)
 
 カードの明細も、まとめて取り込めます。明細のファイル（CSV という表の形）を入れると、2か月以上同じくらいの額で続く支払いを探して、「これは毎月の支払いでは？」と出してくれます。
 

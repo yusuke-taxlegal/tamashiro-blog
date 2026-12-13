@@ -1,13 +1,13 @@
 # 画像引き継ぎ｜家の契約や期限を台帳1つにまとめる
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 対象記事: `src/content/blog/household-contracts-ledger.md`
 作成日: 2026-12-12
 
 ## 状態
 
-図・画面の見本（`diagram-*`・`screen-*`）は HTML で組んで撮影し、設置済みです。道具は `docs/figures/household-contracts-ledger/`。
-
-キャラクターの挿絵2枚（ヒーロー1枚＋本文1枚）は**未生成**です。2026-12-12 に Codex CLI で生成しようとしましたが、ChatGPT の利用枠切れ（out of credits）で1枚も作れませんでした。記事の該当箇所は HTML コメントのプレースホルダーにしてあり、`heroImage` はフロントマターから外してあります。
+設置済み。2026-12-14 に Gemini API の Nano Banana 2 で生成し、正本シートと見比べてから記事に置きました。
 
 ## 使い方
 
@@ -41,9 +41,9 @@ PC の Codex CLI で作るときは、`tamashiro-product-article` の `scripts/g
 - 用途: 記事のヒーロー画像（フロントマターの heroImage）
 - alt: （ヒーローは alt 不要）
 - 添付する正本シート: tamashiro-yusuke-character-sheet-v5.png、tl-four-character-style-master-v2.png（2026-09-19_style-unified/）、tamashiro-yusuke-business-casual-character-sheet-v3.png、rira-character-sheet-v3.png
-- [ ] 生成した
-- [ ] 正本と見比べた
-- [ ] WebP にして設置した
+- [x] 生成した
+- [x] 正本と見比べた
+- [x] WebP にして設置した
 
 ```text
 Use tamashiro-yusuke-character-sheet-v5.png and tl-four-character-style-master-v2.png as the current identity and style references. Use the old tamashiro-yusuke-business-casual-character-sheet-v3.png ONLY for the casual clothing design, overriding its brown shoes with BLACK lace-up leather shoes. Do not use a portrait photo to regenerate his face.
@@ -64,9 +64,9 @@ Aspect ratio: 3:2
 - 用途: 本文「車の点検は、ガソリンスタンドで5分」
 - alt: `ガソリンスタンドで、ビジネスカジュアルの玉城祐輔が車の横に立ち、スマホの点検の画面を押しているイラスト`
 - 添付する正本シート: tamashiro-yusuke-character-sheet-v5.png、tl-four-character-style-master-v2.png（2026-09-19_style-unified/）、tamashiro-yusuke-business-casual-character-sheet-v3.png
-- [ ] 生成した
-- [ ] 正本と見比べた
-- [ ] WebP にして設置した
+- [x] 生成した
+- [x] 正本と見比べた
+- [x] WebP にして設置した
 
 ```text
 Use tamashiro-yusuke-character-sheet-v5.png and tl-four-character-style-master-v2.png as the current identity and style references. Use the old tamashiro-yusuke-business-casual-character-sheet-v3.png ONLY for the casual clothing design, overriding its brown shoes with BLACK lace-up leather shoes. Do not use a portrait photo to regenerate his face.
