@@ -4,11 +4,11 @@ description: '「20秒くらいの所」を探す手間をなくすため、お�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/video-feedback-by-voice/hero-worried-business-owner-tamashiro-yusuke-voice-comment.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 悩める社長がスマホで動画を止めて話し、玉城祐輔が横で笑っている場面
-     生成後の保存先: src/assets/blog/video-feedback-by-voice/hero-worried-business-owner-tamashiro-yusuke-voice-comment.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/video-feedback-by-voice/hero-worried-business-owner-tamashiro-yusuke-voice-comment.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: worried-business-owner-character-sheet-v1.png, tamashiro-yusuke-character-sheet-v5.png, tl-four-character-style-master-v2.png, rira-character-sheet-v3.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 「20秒くらいの所の文字を、もう少し大きくしてください」。
 
@@ -60,10 +60,7 @@ accent: 'coral'
 
 AIは、コメントと一緒に、止めた画面の画像を1枚ずつ見ます。「ここの文字」がどの文字かは、画像を見ないと分からないからです。
 
-<!-- 画像プレースホルダー: Rira🌸が、止めた画面の画像と時刻の付いたコメントを玉城祐輔に見せている場面
-     生成後の保存先: src/assets/blog/video-feedback-by-voice/rira-tamashiro-yusuke-comment-cards.webp
-     alt: Rira🌸がノートパソコンの画面を指さし、止めた画面の小さな画像と時計のマークが付いたコメントの一覧を玉城祐輔に見せている。玉城祐輔は机で画面を見ている
-     → 画像設置後、このコメントを、上の alt と保存先（../../assets/blog/video-feedback-by-voice/rira-tamashiro-yusuke-comment-cards.webp）の画像の行に置き換える -->
+![Rira🌸がノートパソコンの画面を指さし、止めた画面の小さな画像と時計のマークが付いたコメントの一覧を玉城祐輔に見せている。玉城祐輔は机で画面を見ている](../../assets/blog/video-feedback-by-voice/rira-tamashiro-yusuke-comment-cards.webp)
 
 そのうえで、1件ずつ次の3つに分け、お返事の案を付けます。
 
