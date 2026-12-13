@@ -1,5 +1,7 @@
 # 画像の引き継ぎ：freee-ai-journal-suggestions
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 > ChatGPTで GPT Image 2 を選び、記載の正本シートを画像添付のうえ、下記プロンプトをそのまま貼り付けて生成してください。
 > 生成後は `CHARACTER_GUIDE.md` の「生成後の確認項目」で崩れがないか確認し、`.webp` に変換して指定パスへ保存し、チェックを入れてください。
 
@@ -9,7 +11,7 @@
 
 ## 1. ヒーロー（フロントマターの heroImage）
 
-- [ ] 生成・確認・保存した
+- [x] 生成・確認・保存した
 
 - 保存先：`src/assets/blog/freee-ai-journal-suggestions/hero-accounting-staff-rira-suggestions.webp`
 - 用途：ヒーロー（フロントマターの heroImage）
@@ -36,7 +38,7 @@ Aspect ratio: 3:2 (1536x1024)
 
 ## 2. 本文「試験の中で分かったこと」
 
-- [ ] 生成・確認・保存した
+- [x] 生成・確認・保存した
 
 - 保存先：`src/assets/blog/freee-ai-journal-suggestions/tamashiro-yusuke-two-trays.webp`
 - 用途：本文「試験の中で分かったこと」

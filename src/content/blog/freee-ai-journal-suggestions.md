@@ -4,11 +4,11 @@ description: '一緒に仕事をしている税理士事務所で、AIが仕訳�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/freee-ai-journal-suggestions/hero-accounting-staff-rira-suggestions.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: スキャナーの横で、Rira🌸から仕訳の案の一覧を受け取る総務・経理担当者
-     生成後の保存先: src/assets/blog/freee-ai-journal-suggestions/hero-accounting-staff-rira-suggestions.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/freee-ai-journal-suggestions/hero-accounting-staff-rira-suggestions.webp' を足す -->
+<!-- product-article-character-sheets: accounting-staff-character-sheet-v1.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, tamashiro-yusuke-character-sheet-v5.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 紙の領収書をスキャンする。読み取りの結果を目で確かめる。そして、1件ずつ手で仕訳を打つ。
 
@@ -76,10 +76,7 @@ AIに任せるのは、案を作るところまでです。会計ソフトへの
 
 試してみて、いくつかつまずきました。
 
-<!-- 画像プレースホルダー: AIの案と人が決める明細を分けて説明する場面
-     生成後の保存先: src/assets/blog/freee-ai-journal-suggestions/tamashiro-yusuke-two-trays.webp
-     alt: 玉城祐輔が、確かめ済みのカードが入った箱と、人が決める付箋付きのカードが入った箱の間に立って説明しているイラスト
-     → 画像設置後、この行を画像の記法に置き換える（alt は上、パスは保存先） -->
+![玉城祐輔が、確かめ済みのカードが入った箱と、人が決める付箋付きのカードが入った箱の間に立って説明しているイラスト](../../assets/blog/freee-ai-journal-suggestions/tamashiro-yusuke-two-trays.webp)
 
 1つ目は、会計ソフトの画面にある登録の操作と同じことが、外からつなぐ窓口（API）ではできなかったことです。無理に別の方法で登録すると、二重に登録してしまうおそれがあります。
 
