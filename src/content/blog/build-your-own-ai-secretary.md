@@ -4,11 +4,11 @@ description: 'AIの質問に答えるだけで、自分の仕事を分かったA
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/build-your-own-ai-secretary/hero-rira-worried-business-owner-answering-questions.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 小さな作業場で悩める社長がスマホで答えを打ち、横で Rira🌸 がクリップボードを持って1つずつ質問している
-     生成後の保存先: src/assets/blog/build-your-own-ai-secretary/hero-rira-worried-business-owner-answering-questions.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/build-your-own-ai-secretary/hero-rira-worried-business-owner-answering-questions.webp' を足し、正本の証跡コメントを置く。手順は docs/image-handoff/build-your-own-ai-secretary.md -->
+<!-- product-article-character-sheets: rira-character-sheet-v3.png, worried-business-owner-character-sheet-v1.png, tl-four-character-style-master-v2.png, tamashiro-yusuke-character-sheet-v5.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 AIに文章を頼むたびに、「うちは〇〇の店で、お客様は〇〇で」と説明から始めていませんか。
 
@@ -67,10 +67,7 @@ ChatGPT のようなAIは、頭はいいけれど、あなたの会社のこと�
 
 設定は、ChatGPT の「プロジェクト」に保存します。プロジェクトは、決まった指示や資料を覚えさせておける、仕事ごとの部屋のような機能です。
 
-<!-- 画像プレースホルダー: セミナーで社長が完成したAI秘書をスマホで見せる場面
-     生成後の保存先: src/assets/blog/build-your-own-ai-secretary/tamashiro-yusuke-worried-business-owner-seminar-result.webp
-     alt: セミナーの会場で、席に座った悩める社長がスマホの画面を掲げて、できあがったAI秘書の設定を見せている。横に立つ玉城祐輔がのぞき込んで、親指を立てているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/build-your-own-ai-secretary/tamashiro-yusuke-worried-business-owner-seminar-result.webp) に置き換える -->
+![セミナーの会場で、席に座った悩める社長がスマホの画面を掲げて、できあがったAI秘書の設定を見せている。横に立つ玉城祐輔がのぞき込んで、親指を立てているイラスト](../../assets/blog/build-your-own-ai-secretary/tamashiro-yusuke-worried-business-owner-seminar-result.webp)
 
 保存したら、そのプロジェクトの中で「私の屋号・会社名と、いま手伝えることを教えて」と聞いてもらいます。自分の会社のことを答えてくれれば、保存はうまくいっています。
 
