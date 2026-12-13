@@ -4,11 +4,11 @@ description: '相談しながら話を文字にし、決まったことをToDo�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/consultation-transcript-todo/hero-tamashiro-yusuke-worried-business-owner-live-transcript.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 経営相談の机で、話す悩める社長と、うなずいて聞く玉城祐輔。間のタブレットに文字が流れていく
-     生成後の保存先: src/assets/blog/consultation-transcript-todo/hero-tamashiro-yusuke-worried-business-owner-live-transcript.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/consultation-transcript-todo/hero-tamashiro-yusuke-worried-business-owner-live-transcript.webp' を足し、正本の証跡コメントを置く。手順は docs/image-handoff/consultation-transcript-todo.md -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, worried-business-owner-character-sheet-v1.png, tl-four-character-style-master-v2.png, accounting-staff-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 相談が終わったあと、手元のメモを見ながら「何と言っていたかな」と思い出して、記録を書いていませんか。
 
@@ -66,10 +66,7 @@ ToDoと要約は、Google の Gemini に頼んでいます。録音している�
 
 すると、会話の中の細かい手順や、まだ決まっていない提案まで、どんどんToDoになりました。長い相談ほど、項目が増え続けます。
 
-<!-- 画像プレースホルダー: ToDoがあふれる場面
-     生成後の保存先: src/assets/blog/consultation-transcript-todo/accounting-staff-too-many-todos.webp
-     alt: 総務・経理担当者が机のノートパソコンの前に座り、画面から白紙のToDoカードが次々にあふれて机に積み上がっていく様子に驚いているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/consultation-transcript-todo/accounting-staff-too-many-todos.webp) に置き換える -->
+![総務・経理担当者が机のノートパソコンの前に座り、画面から白紙のToDoカードが次々にあふれて机に積み上がっていく様子に驚いているイラスト](../../assets/blog/consultation-transcript-todo/accounting-staff-too-many-todos.webp)
 
 そこで、考え方を逆にしました。漏れを減らすことより、まちがったToDoを作らないことを先にしたのです。
 

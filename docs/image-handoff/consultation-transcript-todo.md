@@ -1,5 +1,7 @@
 # 画像引き継ぎ｜経営相談をその場で文字起こしし、ToDoにする
 
+- 状態：設置済み（2026-12-13 Codex CLI で生成・正本と目視で照合）
+
 対象記事: `src/content/blog/consultation-transcript-todo.md`
 作成日: 2026-12-12
 
@@ -24,7 +26,7 @@ Codex CLI が使えるときは、`ysk-sashie-shiage` スキルの手順で `gen
 - alt: （ヒーロー画像。alt は不要。フロントマターの heroImage に指定する）
 - 添付する正本シート: tamashiro-yusuke-character-sheet-v5.png, worried-business-owner-character-sheet-v1.png, tl-four-character-style-master-v2.png
 - 比率: 横長 3:2（1536x1024）。切って比率を合わせない
-- [ ] 生成・目視確認・設置済み
+- [x] 生成・目視確認・設置済み
 
 ### 生成プロンプト
 
@@ -51,7 +53,7 @@ Aspect ratio: 3:2
 - alt: 総務・経理担当者が机のノートパソコンの前に座り、画面から白紙のToDoカードが次々にあふれて机に積み上がっていく様子に驚いているイラスト
 - 添付する正本シート: accounting-staff-character-sheet-v1.png, tl-four-character-style-master-v2.png
 - 比率: 横長 3:2（1536x1024）。切って比率を合わせない
-- [ ] 生成・目視確認・設置済み
+- [x] 生成・目視確認・設置済み
 
 ### 生成プロンプト
 
