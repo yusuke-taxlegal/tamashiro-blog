@@ -4,12 +4,11 @@ description: '依頼書を渡して「承諾書作って」と言うだけで、
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/lecture-acceptance-letter-auto/hero-tamashiro-yusuke-rira-acceptance-letter.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（承諾書が出来上がった場面）
-     生成後の保存先: src/assets/blog/lecture-acceptance-letter-auto/hero-tamashiro-yusuke-rira-acceptance-letter.webp
-     alt: 玉城祐輔が机のノートパソコンの前で出来上がった承諾書を見ていて、横でRiraが確認表を持って承諾書を指さしているイラスト
-     → 画像設置後、フロントマターに heroImage として書く -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 講師や専門家の依頼が届くたびに、前回の承諾書のWordを開いて、日付と番号を打ち直していませんか。
 
@@ -86,10 +85,7 @@ Wordを直接動かしてPDFに保存しようとしたら、エラーで動か�
 
 AIに任せているのは、承諾書を作るところまでです。
 
-<!-- 画像プレースホルダー: 送る前に承諾書と依頼書を見比べる場面
-     生成後の保存先: src/assets/blog/lecture-acceptance-letter-auto/tamashiro-yusuke-check-before-send.webp
-     alt: 玉城祐輔が、印刷した承諾書と依頼書を両手に持ち、日付と番号の欄を見比べているイラスト。後ろの机のノートパソコンには、同じ承諾書の下書きが映っている
-     → 画像設置後、この行を ![alt](../../assets/blog/lecture-acceptance-letter-auto/tamashiro-yusuke-check-before-send.webp) に置き換える -->
+![玉城祐輔が、印刷した承諾書と依頼書を両手に持ち、日付と番号の欄を見比べているイラスト。後ろの机のノートパソコンには、同じ承諾書の下書きが映っている](../../assets/blog/lecture-acceptance-letter-auto/tamashiro-yusuke-check-before-send.webp)
 
 作ったあとは、読み取った日付・文書番号・依頼の種類をAIが一覧で示します。私はそれを依頼書と見比べてから送ります。
 

@@ -1,11 +1,13 @@
 # 画像引き継ぎ｜講師依頼の承諾書を、依頼書から自動で作る
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 対象記事: `src/content/blog/lecture-acceptance-letter-auto.md`  
 作成日: 2026-12-12
 
 ## 状態
 
-記事と図（diagram-）は設置済みです。キャラクターの挿絵2枚（ヒーロー1枚・本文1枚）は、Codex CLI の画像生成が ChatGPT の利用枠切れ（workspace is out of credits）で止まったため、まだ作っていません。記事ではヒーローを省き、挿絵の場所はHTMLコメントのプレースホルダーにしています。
+設置済み。2026-12-14 に Gemini API の Nano Banana 2 で生成し、正本シートと見比べてから記事に置きました。
 
 ## 使い方
 
@@ -27,7 +29,7 @@ Codex CLI の枠が戻っていれば、`~/.claude/skills/tamashiro-product-arti
 - alt文言: `玉城祐輔が机のノートパソコンの前で出来上がった承諾書を見ていて、横でRiraが確認表を持って承諾書を指さしているイラスト`（参考。ヒーローは本文に alt を書かず、フロントマターの `heroImage` に指定する）
 - 添付する正本シート: `tamashiro-yusuke-character-sheet-v5.png`、`rira-character-sheet-v3.png`、`2026-09-19_style-unified/tl-four-character-style-master-v2.png`
 - アスペクト比: 3:2（1536x1024）。切らずにそのまま使う
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Two characters appear in one image. Keep each character's face, hair, outfit, palette, accessories and proportions identical to their own attached sheet; do not blend faces or exchange clothing. Use one consistent outline weight and flat shading for both, matching tl-four-character-style-master-v2.png.
@@ -53,7 +55,7 @@ Aspect ratio: 3:2 (1536x1024)
 - alt文言: `玉城祐輔が、印刷した承諾書と依頼書を両手に持ち、日付と番号の欄を見比べているイラスト。後ろの机のノートパソコンには、同じ承諾書の下書きが映っている`（本文のプレースホルダーと同じ）
 - 添付する正本シート: `tamashiro-yusuke-character-sheet-v5.png`、`2026-09-19_style-unified/tl-four-character-style-master-v2.png`
 - アスペクト比: 3:2（1536x1024）。切らずにそのまま使う
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached tamashiro-yusuke-character-sheet-v5.png as the canonical illustration identity reference, together with tl-four-character-style-master-v2.png as the shared rendering-style reference. Do not use a portrait photo to regenerate his face.
