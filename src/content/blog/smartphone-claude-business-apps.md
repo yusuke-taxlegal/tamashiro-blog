@@ -4,11 +4,11 @@ description: 'いくつもの業務アプリを、スマホの Claude から確�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/smartphone-claude-business-apps/hero-tamashiro-yusuke-phone-apps.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 外出先のベンチで、スマホの Claude に話しかけて業務アプリを確かめる場面
-     生成後の保存先: src/assets/blog/smartphone-claude-business-apps/hero-tamashiro-yusuke-phone-apps.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/smartphone-claude-business-apps/hero-tamashiro-yusuke-phone-apps.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, tl-four-character-style-master-v2.png, rira-character-sheet-v3.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 外出先で「あの請求、入金されたかな」と気になっても、確かめるにはパソコンを開いて、アプリにログインして、画面をたどる必要があります。
 
@@ -83,10 +83,7 @@ AI につなぐときに私がいちばん気にしたのは、AI が勝手に�
 
 2回に分けているのは、口座振替の金額の確定、部活の全員に通知が届くお知らせ、登録料がかかる集まりの出欠、ログインできる人の追加などです。
 
-<!-- 画像プレースホルダー: 書き込みを2回に分けて確かめる場面
-     生成後の保存先: src/assets/blog/smartphone-claude-business-apps/tamashiro-yusuke-rira-two-step-check.webp
-     alt: 玉城祐輔がスマホの確認の画面を読み、緑のボタンを押そうとしている。となりで Rira🌸 が鍵の付いた青い盾を掲げているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/smartphone-claude-business-apps/tamashiro-yusuke-rira-two-step-check.webp) に置き換える -->
+![玉城祐輔がスマホの確認の画面を読み、緑のボタンを押そうとしている。となりで Rira🌸 が鍵の付いた青い盾を掲げているイラスト](../../assets/blog/smartphone-claude-business-apps/tamashiro-yusuke-rira-two-step-check.webp)
 
 ## AI に渡さない情報と、あとから追えるようにすること
 

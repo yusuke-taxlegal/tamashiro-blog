@@ -1,13 +1,13 @@
 # 画像引き継ぎ｜スマホの Claude から業務アプリを確かめる
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 対象記事: `src/content/blog/smartphone-claude-business-apps.md`
 作成日: 2026-12-12
 
 ## 状態
 
-図・画面の見本（`diagram-*`・`screen-*`）は HTML で組んで撮影し、設置済みです。道具は `docs/figures/smartphone-claude-business-apps/`。
-
-キャラクターの挿絵2枚（ヒーロー1枚＋本文1枚）は**未生成**です。2026-12-12 に Codex CLI で生成しようとしましたが、ChatGPT の利用枠切れ（out of credits）で1枚も作れませんでした。記事の該当箇所は HTML コメントのプレースホルダーにしてあり、`heroImage` はフロントマターから外してあります。
+設置済み。2026-12-14 に Gemini API の Nano Banana 2 で生成し、正本シートと見比べてから記事に置きました。
 
 ## 使い方
 
@@ -40,9 +40,9 @@ PC の Codex CLI で作るときは、`tamashiro-product-article` の `scripts/g
 - 用途: 記事のヒーロー画像（フロントマターの heroImage）
 - alt: （ヒーローは alt 不要）
 - 添付する正本シート: tamashiro-yusuke-character-sheet-v5.png
-- [ ] 生成した
-- [ ] 正本と見比べた
-- [ ] WebP にして設置した
+- [x] 生成した
+- [x] 正本と見比べた
+- [x] WebP にして設置した
 
 ```text
 Use the attached tamashiro-yusuke-character-sheet-v5.png as the canonical illustration identity reference. Do not use a portrait photo to regenerate his face.
@@ -60,9 +60,9 @@ Aspect ratio: 3:2
 - 用途: 本文「間違って書き換えないための工夫」
 - alt: `玉城祐輔がスマホの確認の画面を読み、緑のボタンを押そうとしている。となりで Rira🌸 が鍵の付いた青い盾を掲げているイラスト`
 - 添付する正本シート: tamashiro-yusuke-character-sheet-v5.png、rira-character-sheet-v3.png
-- [ ] 生成した
-- [ ] 正本と見比べた
-- [ ] WebP にして設置した
+- [x] 生成した
+- [x] 正本と見比べた
+- [x] WebP にして設置した
 
 ```text
 Use the attached tamashiro-yusuke-character-sheet-v5.png as the canonical illustration identity reference. Do not use a portrait photo to regenerate his face.
