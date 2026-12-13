@@ -4,11 +4,11 @@ description: '会費の振込を、通帳と名簿を見比べて確かめてい
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/member-payment-bank-csv-match/hero-accounting-staff-rira-bank-match.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（総務・経理担当者がノートパソコンの前でほっとし、画面から緑のチェックが並び、封筒が自動で飛んでいく。横にRiraが説明している）
-     生成後の保存先: src/assets/blog/member-payment-bank-csv-match/hero-accounting-staff-rira-bank-match.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/member-payment-bank-csv-match/hero-accounting-staff-rira-bank-match.webp' を足す -->
+<!-- product-article-character-sheets: accounting-staff-character-sheet-v1.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, worried-business-owner-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 会費を払ったか、払っていないか。
 
@@ -27,10 +27,7 @@ accent: 'olive'
 
 ネットバンクの画面を開き、名義を読み、名簿の中から同じ人を探して、丸を付ける。
 
-<!-- 画像プレースホルダー: 夜の事務所で、悩める社長が通帳と印刷した名簿を見比べて困っている。机には請求書、ふせん、電卓
-     生成後の保存先: src/assets/blog/member-payment-bank-csv-match/worried-business-owner-passbook-check.webp
-     alt: 悩める社長が、通帳と名簿を見比べて首をかしげている
-     → 画像設置後、この行を ![悩める社長が、通帳と名簿を見比べて首をかしげている](../../assets/blog/member-payment-bank-csv-match/worried-business-owner-passbook-check.webp) に置き換える -->
+![悩める社長が、通帳と名簿を見比べて首をかしげている](../../assets/blog/member-payment-bank-csv-match/worried-business-owner-passbook-check.webp)
 
 困るのは、手間よりも「抜け」と「ずれ」です。
 
