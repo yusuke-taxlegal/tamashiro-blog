@@ -4,12 +4,11 @@ description: 'LINE のグループだと、大事な連絡が流れて誰が読�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/club-notice-family-read-check/hero-tamashiro-yusuke-rira-family-check.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（家の食卓で、スマホのお知らせの「確認しました」を押す場面）
-     生成後の保存先: src/assets/blog/club-notice-family-read-check/hero-tamashiro-yusuke-rira-family-check.webp
-     alt: 家の食卓でスマホの部活のお知らせを開き、「確認しました」を押す玉城祐輔と、横で案内するRira🌸のイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/club-notice-family-read-check/hero-tamashiro-yusuke-rira-family-check.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, worried-business-owner-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 「週末の集合時間、ちゃんと全員に伝わっているかな」と気になったことはありませんか。
 
@@ -25,10 +24,7 @@ LINE のグループに連絡を流すと、既読の数は出ます。
 
 ただ、誰が読んだかまでは分かりません。1つの家庭で父と母の両方が入っていると、数を見ても、何家庭に届いたのか分かりにくくなります。
 
-<!-- 画像プレースホルダー: グループの連絡が流れて困る保護者
-     生成後の保存先: src/assets/blog/club-notice-family-read-check/worried-business-owner-chat-flood.webp
-     alt: 次々と流れてくる吹き出しのあいだで、大事な連絡を見失ってスマホを見つめて困っている悩める社長（保護者の役）のイラスト
-     → 画像設置後、このコメントを ![次々と流れてくる吹き出しのあいだで、大事な連絡を見失ってスマホを見つめて困っている悩める社長（保護者の役）のイラスト](../../assets/blog/club-notice-family-read-check/worried-business-owner-chat-flood.webp) に置き換える -->
+![次々と流れてくる吹き出しのあいだで、大事な連絡を見失ってスマホを見つめて困っている悩める社長（保護者の役）のイラスト](../../assets/blog/club-notice-family-read-check/worried-business-owner-chat-flood.webp)
 
 雑談や返事のスタンプが続くと、大事な連絡は上へ流れていきます。後から入った保護者は、前の連絡を探すのにも苦労するはずです。
 

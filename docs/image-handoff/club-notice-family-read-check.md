@@ -1,5 +1,7 @@
 # 画像の引き継ぎ：club-notice-family-read-check
 
+- 状態：設置済み（2026-12-13 Codex CLI で生成・正本と目視で照合）
+
 2026-12-12 に Codex CLI で生成しようとしましたが、ChatGPT の利用枠切れ（「Your workspace is out of credits」）で1枚も作れませんでした。記事の本文と図（diagram- / screen-）は設置済みです。
 
 > ChatGPTで GPT Image 2 を選び、記載の正本シートを画像添付のうえ、下記プロンプトをそのまま貼り付けて生成してください。
@@ -16,7 +18,7 @@ PC の Claude Code で仕上げるときは「イラスト含め、仕上げた�
 
 ## 1. ヒーロー（記事の先頭）
 
-- [ ] 生成・目視確認・設置
+- [x] 生成・目視確認・設置
 - 保存先：`src/assets/blog/club-notice-family-read-check/hero-tamashiro-yusuke-rira-family-check.webp`
 - 用途：ヒーロー（記事の先頭）
 - alt：家の食卓でスマホの部活のお知らせを開き、「確認しました」を押す玉城祐輔と、横で案内するRira🌸のイラスト
@@ -42,7 +44,7 @@ Do not draw any readable letters, words, numbers, or logos anywhere in the image
 
 ## 2. 本文「グループの連絡は、読んだ人が分からない」
 
-- [ ] 生成・目視確認・設置
+- [x] 生成・目視確認・設置
 - 保存先：`src/assets/blog/club-notice-family-read-check/worried-business-owner-chat-flood.webp`
 - 用途：本文「グループの連絡は、読んだ人が分からない」
 - alt：次々と流れてくる吹き出しのあいだで、大事な連絡を見失ってスマホを見つめて困っている悩める社長（保護者の役）のイラスト
