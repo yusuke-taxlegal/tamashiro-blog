@@ -4,12 +4,11 @@ description: '申請書と添付書類の日付や住所の食い違いを、AI�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/pre-submission-document-check/hero-accounting-staff-rira-document-check.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 総務・経理担当者が並べた書類を見比べ、Rira🌸が付箋の貼られた2か所を指さしている場面
-     生成後の保存先: src/assets/blog/pre-submission-document-check/hero-accounting-staff-rira-document-check.webp
-     alt: 総務・経理担当者が机に並べた書類を見比べ、Rira🌸が付箋を貼った2か所を指さして確かめるよう伝えているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/pre-submission-document-check/hero-accounting-staff-rira-document-check.webp' を足す -->
+<!-- product-article-character-sheets: accounting-staff-character-sheet-v1.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, tamashiro-yusuke-character-sheet-v5.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 申請書、議事録、承諾書、印鑑証明書。
 
@@ -96,10 +95,7 @@ AI に渡すのは、その案件に上げた PDF だけです。書類を読む
 
 ## いまは所長の了承待ち。架空の書類で試している
 
-<!-- 画像プレースホルダー: 玉城祐輔が、書類→AIの付箋→人のチェックの3つの絵を並べたボードの前で、人のチェックを指さして説明している場面
-     生成後の保存先: src/assets/blog/pre-submission-document-check/tamashiro-yusuke-human-decides.webp
-     alt: 玉城祐輔が、書類とAIの付箋と人のチェックを並べたボードの前で、最後に決めるのは人だと人のチェックの絵を指さして説明しているイラスト
-     → 画像設置後、このコメントを上の alt と保存先（../../assets/blog/pre-submission-document-check/tamashiro-yusuke-human-decides.webp）の Markdown の画像に置き換える -->
+![玉城祐輔が、書類とAIの付箋と人のチェックを並べたボードの前で、最後に決めるのは人だと人のチェックの絵を指さして説明しているイラスト](../../assets/blog/pre-submission-document-check/tamashiro-yusuke-human-decides.webp)
 
 この点検は、本番の業務ポータルでは、所長の了承が出るまで画面に出さない設定にしています。業務ポータルは、私が事務所のために作った Web の道具です。
 

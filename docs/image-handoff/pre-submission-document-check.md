@@ -1,5 +1,7 @@
 # 画像ハンドオフ：pre-submission-document-check
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 2026-12-12、記事を書いたときに Codex CLI の利用枠が切れていた（「workspace is out of credits」）ため、キャラクター挿絵2枚を引き継ぎます。図（screen-・diagram-）は作って置いてあります。
 
 > ChatGPTで GPT Image 2 を選び、記載の正本シートを画像添付のうえ、下記プロンプトをそのまま貼り付けて生成してください。
@@ -15,7 +17,7 @@
 - 用途: ヒーロー
 - alt: 総務・経理担当者が机に並べた書類を見比べ、Rira🌸が付箋を貼った2か所を指さして確かめるよう伝えているイラスト
 - 添付する正本シート: accounting-staff-character-sheet-v1.png、rira-character-sheet-v3.png
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached accounting-staff-character-sheet-v1.png as the canonical identity and outfit reference.
@@ -37,7 +39,7 @@ Aspect ratio: 3:2
 - 用途: 本文「いまは所長の了承待ち。架空の書類で試している」
 - alt: 玉城祐輔が、書類とAIの付箋と人のチェックを並べたボードの前で、最後に決めるのは人だと人のチェックの絵を指さして説明しているイラスト
 - 添付する正本シート: tamashiro-yusuke-character-sheet-v5.png、tl-four-character-style-master-v2.png
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached tamashiro-yusuke-character-sheet-v5.png as the canonical illustration identity reference. Do not use a portrait photo to regenerate his face.
