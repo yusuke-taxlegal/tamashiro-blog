@@ -4,11 +4,11 @@ description: '告知や使い方の動画を、日本語で頼むだけで作る
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/video-from-japanese-request/hero-tamashiro-yusuke-rira-video-request.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 玉城祐輔がノートパソコンに頼みごとを打ち込み、横でRira🌸が組み上がっていく動画のコマを指している場面
-     生成後の保存先: src/assets/blog/video-from-japanese-request/hero-tamashiro-yusuke-rira-video-request.webp
-     → 画像設置後、このコメントを消し、フロントマターに heroImage を足す。引き継ぎは docs/image-handoff/video-from-japanese-request.md -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, worried-business-owner-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 セミナーの告知も、新しい仕組みの使い方も、動画にすれば伝わりやすい。
 
@@ -20,10 +20,7 @@ accent: 'coral'
 
 ## 動画を作りたいのに、手が止まっていませんか
 
-<!-- 画像プレースホルダー: 動画を作りたいのに手が止まっている社長
-     生成後の保存先: src/assets/blog/video-from-japanese-request/worried-business-owner-video-stuck.webp
-     alt: 悩める社長が閉店後のお店のカウンターでスマホを持ち、何もない動画編集の画面を見て頭をかいているイラスト。横には組み立てていない三脚と書類の山がある
-     → 画像設置後、この行を ![alt](../../assets/blog/video-from-japanese-request/worried-business-owner-video-stuck.webp) に置き換える -->
+![悩める社長が閉店後のお店のカウンターでスマホを持ち、何もない動画編集の画面を見て頭をかいているイラスト。横には組み立てていない三脚と書類の山がある](../../assets/blog/video-from-japanese-request/worried-business-owner-video-stuck.webp)
 
 動画づくりで止まるところは、だいたい決まっています。
 

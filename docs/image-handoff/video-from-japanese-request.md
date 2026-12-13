@@ -1,5 +1,7 @@
 # 画像の引き継ぎ：日本語で頼むだけで動画ができる。ナレーションは1分約2円
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 > ChatGPTで GPT Image 2 を選び、記載の正本シートを画像添付のうえ、下記プロンプトをそのまま貼り付けて生成してください。
 > 生成後は `CHARACTER_GUIDE.md` の「生成後の確認項目」で崩れがないか確認し、`.webp` に変換して指定パスへ保存し、チェックを入れてください。
 
@@ -9,7 +11,7 @@ PC の Claude Code なら「イラスト含め、仕上げたい」と言えば�
 
 ## 1. ヒーロー（フロントマターの heroImage）
 
-- [ ] 生成・目視確認・設置
+- [x] 生成・目視確認・設置
 - 保存先：`src/assets/blog/video-from-japanese-request/hero-tamashiro-yusuke-rira-video-request.webp`
 - alt：玉城祐輔がノートパソコンに頼みごとを打ち込み、横でRira🌸が組み上がっていく動画のコマを指しているイラスト
 - 添付する正本シート：tamashiro-yusuke-character-sheet-v5.png、rira-character-sheet-v3.png、tl-four-character-style-master-v2.png
@@ -29,7 +31,7 @@ Aspect ratio: 3:2
 
 ## 2. 本文「動画を作りたいのに、手が止まっていませんか」
 
-- [ ] 生成・目視確認・設置
+- [x] 生成・目視確認・設置
 - 保存先：`src/assets/blog/video-from-japanese-request/worried-business-owner-video-stuck.webp`
 - alt：悩める社長が閉店後のお店のカウンターでスマホを持ち、何もない動画編集の画面を見て頭をかいているイラスト。横には組み立てていない三脚と書類の山がある
 - 添付する正本シート：worried-business-owner-character-sheet-v1.png、tl-four-character-style-master-v2.png
