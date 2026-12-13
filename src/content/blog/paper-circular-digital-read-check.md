@@ -4,12 +4,11 @@ description: '紙の回覧は、誰が見たかを後から追いにくいもの
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/paper-circular-digital-read-check/hero-tamashiro-yusuke-accounting-staff-phone-stamp.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（スマホで「確認しました」を押す総務・経理担当者と、横で見守る玉城祐輔）
-     生成後の保存先: src/assets/blog/paper-circular-digital-read-check/hero-tamashiro-yusuke-accounting-staff-phone-stamp.webp
-     alt: 事務所の机でスマホの「確認しました」を押す総務・経理担当者と、横でほほえむ玉城祐輔。机の端には、もう使わない紙の回覧のクリップボードが置いてあるイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/paper-circular-digital-read-check/hero-tamashiro-yusuke-accounting-staff-phone-stamp.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, accounting-staff-character-sheet-v1.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 「あの書類、もう全員見ましたか？」と聞かれて、すぐに答えられるでしょうか。
 
@@ -25,10 +24,7 @@ accent: 'coral'
 
 それを印刷してクリップボードに挟み、職員の机を回して、見た人が判子を押す。私も以前は商工会の職員だったので、この流れには覚えがあります。
 
-<!-- 画像プレースホルダー: 紙の回覧で、誰が見たか分からず困る場面
-     生成後の保存先: src/assets/blog/paper-circular-digital-read-check/accounting-staff-paper-circular-worried.webp
-     alt: 書類を挟んだクリップボードを持った総務・経理担当者が、空いた机を振り返り、まだ見ていない人は誰かと困っているイラスト
-     → 画像設置後、このコメントを ![書類を挟んだクリップボードを持った総務・経理担当者が、空いた机を振り返り、まだ見ていない人は誰かと困っているイラスト](../../assets/blog/paper-circular-digital-read-check/accounting-staff-paper-circular-worried.webp) に置き換える -->
+![書類を挟んだクリップボードを持った総務・経理担当者が、空いた机を振り返り、まだ見ていない人は誰かと困っているイラスト](../../assets/blog/paper-circular-digital-read-check/accounting-staff-paper-circular-worried.webp)
 
 紙の回覧には、次のような手間がつきものです。
 
