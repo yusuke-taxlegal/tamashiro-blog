@@ -4,7 +4,11 @@ description: '試算表を入れると、予実表と所見の下書き、面談
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/monthly-finance-meeting-prep/hero-tamashiro-yusuke-worried-business-owner-monthly-meeting.webp'
 ---
+
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, worried-business-owner-character-sheet-v1.png, tl-four-character-style-master-v2.png, rira-character-sheet-v3.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 毎月の面談の前の晩に、表計算ソフトとにらめっこしている。
 
@@ -74,10 +78,7 @@ AIは Workers AI を使っています。Cloudflare という会社のサーバ�
 
 AIの下書きは、そのままお客様に出しません。担当者が読み、直してから面談資料にします。
 
-<!-- 画像プレースホルダー: AIの下書きを人が確かめる場面
-     生成後の保存先: src/assets/blog/monthly-finance-meeting-prep/tamashiro-yusuke-rira-checking-draft.webp
-     alt: 玉城祐輔が黄色い付せんの付いた下書きを確かめ、隣でRiraが見守っているイメージイラスト
-     → 画像設置後、この行を ![玉城祐輔が黄色い付せんの付いた下書きを確かめ、隣でRiraが見守っているイメージイラスト](../../assets/blog/monthly-finance-meeting-prep/tamashiro-yusuke-rira-checking-draft.webp) に置き換える -->
+![玉城祐輔が黄色い付せんの付いた下書きを確かめ、隣でRiraが見守っているイメージイラスト](../../assets/blog/monthly-finance-meeting-prep/tamashiro-yusuke-rira-checking-draft.webp)
 
 設計では、所見を「事実」「まだ確かめていない仮説」「お客様に聞く質問」「条件付きの助言」に分けます。
 
