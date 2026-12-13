@@ -4,12 +4,11 @@ description: 'グループLINEで「まとめて」と送ると、決まった�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/group-line-minutes-bot/hero-rira-accounting-staff-chat-memo.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（Rira🌸がたくさんの吹き出しを「決まったこと」「まだ決まっていないこと」の2つのメモに仕分け、総務・経理担当者がうなずいている場面）
-     生成後の保存先: src/assets/blog/group-line-minutes-bot/hero-rira-accounting-staff-chat-memo.webp
-     alt: Rira🌸がチャットの吹き出しを「決まったこと」と「まだ決まっていないこと」の2つのメモに仕分け、総務・経理担当者がうなずいているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/group-line-minutes-bot/hero-rira-accounting-staff-chat-memo.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: rira-character-sheet-v3.png, accounting-staff-character-sheet-v1.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 グループLINEで話がまとまったはずなのに、あとで「結局どうなったんだっけ？」となる。
 
@@ -29,10 +28,7 @@ accent: 'ink'
 
 スタンプや「了解です」の返事が続くと、決まった一言はすぐに画面の外へ流れていきます。
 
-<!-- 画像プレースホルダー: 総務・経理担当者が、終わりの見えないグループLINEの画面をスクロールしながら困っている場面
-     生成後の保存先: src/assets/blog/group-line-minutes-bot/accounting-staff-endless-chat.webp
-     alt: 総務・経理担当者が、どこまでも続くグループLINEの吹き出しをスクロールしながら、決まったことを探して困っているイラスト
-     → 画像設置後、このコメントを上の alt と保存先を使った画像の行に置き換える -->
+![総務・経理担当者が、どこまでも続くグループLINEの吹き出しをスクロールしながら、決まったことを探して困っているイラスト](../../assets/blog/group-line-minutes-bot/accounting-staff-endless-chat.webp)
 
 あとから入った人や、しばらく読めなかった人は、何が決まったのかを追えません。
 
