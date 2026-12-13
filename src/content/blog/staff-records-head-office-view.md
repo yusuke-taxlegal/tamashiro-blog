@@ -4,12 +4,11 @@ description: 'スタッフはスマホで数タップ記録し、社長は本部
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/staff-records-head-office-view/hero-tamashiro-yusuke-rira-staff-phone-dashboard.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（記事の先頭・共有したときの画像）
-     生成後の保存先: src/assets/blog/staff-records-head-office-view/hero-tamashiro-yusuke-rira-staff-phone-dashboard.webp
-     alt: Rira🌸がスマホでやることを済ませ、玉城祐輔がパソコンの本部の画面を指さしているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/staff-records-head-office-view/hero-tamashiro-yusuke-rira-staff-phone-dashboard.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, worried-business-owner-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 「あれ、どうなった？」
 
@@ -65,10 +64,7 @@ accent: 'ink'
 
 左から右へ、全体から細かいところへ進む4つの区画に分けました。左が「遅れ」「届いた症例メモ」などの段階、その右が一覧、さらに右が中身と次にやることです。
 
-<!-- 画像プレースホルダー: 本文のキャラクター挿絵
-     生成後の保存先: src/assets/blog/staff-records-head-office-view/worried-business-owner-head-office-view.webp
-     alt: 悩める社長が、パソコンの本部の画面を見ながら、マグカップを持って安心した表情をしているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/staff-records-head-office-view/worried-business-owner-head-office-view.webp) に置き換える -->
+![悩める社長が、パソコンの本部の画面を見ながら、マグカップを持って安心した表情をしているイラスト](../../assets/blog/staff-records-head-office-view/worried-business-owner-head-office-view.webp)
 
 開いた瞬間に、遅れているやることの先頭が選ばれています。何もクリックしなくても、誰の何が遅れているかが分かります。
 

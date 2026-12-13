@@ -1,5 +1,7 @@
 # 画像の引き継ぎ：staff-records-head-office-view
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 > ChatGPTで GPT Image 2 を選び、記載の正本シートを画像添付のうえ、下記プロンプトをそのまま貼り付けて生成してください。
 > 生成後は `CHARACTER_GUIDE.md` の「生成後の確認項目」で崩れがないか確認し、`.webp` に変換して指定パスへ保存し、チェックを入れてください。
 
@@ -15,7 +17,7 @@
 - alt：Rira🌸がスマホでやることを済ませ、玉城祐輔がパソコンの本部の画面を指さしているイラスト
 - 添付する正本シート：tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png
 - 比率：3:2（1536x1024）。切って比率を合わせない
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached tamashiro-yusuke-character-sheet-v5.png as the canonical illustration identity reference. Do not use a portrait photo to regenerate his face.
@@ -40,7 +42,7 @@ No readable text, letters, numbers, logos, or real company names anywhere in the
 - alt：悩める社長が、パソコンの本部の画面を見ながら、マグカップを持って安心した表情をしているイラスト
 - 添付する正本シート：worried-business-owner-character-sheet-v1.png
 - 比率：3:2（1536x1024）。切って比率を合わせない
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached worried-business-owner-character-sheet-v1.png as the canonical identity and outfit reference.
