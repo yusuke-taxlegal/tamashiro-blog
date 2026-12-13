@@ -4,12 +4,11 @@ description: '事務局のやることと行事を、毎朝メールで知らせ
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/office-morning-task-mail/hero-rira-worried-business-owner-morning-mail.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（朝のお知らせで、忘れかけていた仕事を思い出す）
-     生成後の保存先: src/assets/blog/office-morning-task-mail/hero-rira-worried-business-owner-morning-mail.webp
-     alt: 朝の事務所で、Rira🌸がパソコンから出てきた封筒を悩める社長のマサさんに手渡し、マサさんがほっとしているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/office-morning-task-mail/hero-rira-worried-business-owner-morning-mail.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: rira-character-sheet-v3.png, worried-business-owner-character-sheet-v1.png, tl-four-character-style-master-v2.png, tamashiro-yusuke-character-sheet-v5.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 「あ、あの報告、今月まだ出していなかった」。
 
@@ -85,10 +84,7 @@ accent: 'coral'
 
 3つめは、動く時刻です。朝9時3分に動く設定ですが、記録を見ると、動いているのはたいてい午後でした。
 
-<!-- 画像プレースホルダー: 「成功」なのに届いていないことに気づく場面
-     生成後の保存先: src/assets/blog/office-morning-task-mail/tamashiro-yusuke-success-but-no-mail.webp
-     alt: 夕方の机で、玉城祐輔がチェックマークが並ぶ画面と空っぽの受信箱を見比べて、首をかしげているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/office-morning-task-mail/tamashiro-yusuke-success-but-no-mail.webp) に置き換える -->
+![夕方の机で、玉城祐輔がチェックマークが並ぶ画面と空っぽの受信箱を見比べて、首をかしげているイラスト](../../assets/blog/office-morning-task-mail/tamashiro-yusuke-success-but-no-mail.webp)
 
 どれも、エラーの知らせは来ません。メールが来ないだけです。
 
