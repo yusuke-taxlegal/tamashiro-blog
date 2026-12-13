@@ -4,7 +4,11 @@ description: '資料の催促、予実表、請求、日程調整。ばらばら
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/daily-todo-company-portal/hero-tamashiro-yusuke-rira-morning-todo.webp'
 ---
+
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, accounting-staff-character-sheet-v1.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 「あのお客様の資料、そろそろ催促しないと」。
 
@@ -28,10 +32,7 @@ accent: 'olive'
 
 相談の日程調整には、外の予約サービスを使っていました。仕事ごとに開く場所が違い、全体を見るには担当者の頭の中を見るしかありませんでした。
 
-<!-- 画像プレースホルダー: ばらばらの道具に追われる担当者
-     生成後の保存先: src/assets/blog/daily-todo-company-portal/accounting-staff-scattered-tools.webp
-     alt: 総務・経理担当者が、メール・表計算・請求書・予定表の画面に囲まれて困っているイメージイラスト
-     → 画像設置後、この行を ![総務・経理担当者が、メール・表計算・請求書・予定表の画面に囲まれて困っているイメージイラスト](../../assets/blog/daily-todo-company-portal/accounting-staff-scattered-tools.webp) に置き換える -->
+![総務・経理担当者が、メール・表計算・請求書・予定表の画面に囲まれて困っているイメージイラスト](../../assets/blog/daily-todo-company-portal/accounting-staff-scattered-tools.webp)
 
 ## 仕事ごとに「部屋」を分けて、1つのポータルに
 
