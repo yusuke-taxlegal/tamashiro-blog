@@ -4,12 +4,11 @@ description: '毎月の請求書を先月分から写して出す仕組みと、
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/monthly-invoices-and-reimbursements/hero-tamashiro-yusuke-accounting-staff-month-end.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（月末の請求書づくり）
-     生成後の保存先: src/assets/blog/monthly-invoices-and-reimbursements/hero-tamashiro-yusuke-accounting-staff-month-end.webp
-     alt: 月末の事務所で、総務・経理担当者がノートパソコンの請求書の一覧を指さし、玉城祐輔が出来上がった請求書を手に持っているイラスト
-     → 画像設置後、フロントマターに heroImage として書く -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, accounting-staff-character-sheet-v1.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 月末になるたびに、先月の請求書を探して、月だけ変えて出し直していませんか。
 
@@ -77,10 +76,7 @@ Claude Code は、パソコンの中でAIに作業をさせる道具です。「
 
 8月には、グループの別の事業の立替にも使えるように広げました。
 
-<!-- 画像プレースホルダー: 立替の領収書を確かめる場面
-     生成後の保存先: src/assets/blog/monthly-invoices-and-reimbursements/accounting-staff-receipt-check.webp
-     alt: 総務・経理担当者が机で紙の領収書をトレーに分けながら、1枚を手に取って見直しているイラスト。ノートパソコンには仕訳の表が映っている
-     → 画像設置後、この行を ![alt](../../assets/blog/monthly-invoices-and-reimbursements/accounting-staff-receipt-check.webp) に置き換える -->
+![総務・経理担当者が机で紙の領収書をトレーに分けながら、1枚を手に取って見直しているイラスト。ノートパソコンには仕訳の表が映っている](../../assets/blog/monthly-invoices-and-reimbursements/accounting-staff-receipt-check.webp)
 
 誰が立て替えたかは、どんなに見慣れた領収書でも毎回確かめます。立て替えた人を間違えると、返すお金の相手がずれるからです。
 

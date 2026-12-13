@@ -1,11 +1,13 @@
 # 画像引き継ぎ｜月次の請求書と立替の仕訳
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 対象記事: `src/content/blog/monthly-invoices-and-reimbursements.md`  
 作成日: 2026-12-12
 
 ## 状態
 
-記事と図（diagram-）は設置済みです。キャラクターの挿絵2枚（ヒーロー1枚・本文1枚）は、Codex CLI の画像生成が ChatGPT の利用枠切れ（workspace is out of credits）で止まったため、まだ作っていません。記事ではヒーローを省き、挿絵の場所はHTMLコメントのプレースホルダーにしています。
+設置済み。2026-12-14 に Gemini API の Nano Banana 2 で生成し、正本シートと見比べてから記事に置きました。
 
 ## 使い方
 
@@ -27,7 +29,7 @@ Codex CLI の枠が戻っていれば、`~/.claude/skills/tamashiro-product-arti
 - alt文言: `月末の事務所で、総務・経理担当者がノートパソコンの請求書の一覧を指さし、玉城祐輔が出来上がった請求書を手に持っているイラスト`（参考。ヒーローは本文に alt を書かず、フロントマターの `heroImage` に指定する）
 - 添付する正本シート: `tamashiro-yusuke-character-sheet-v5.png`、`accounting-staff-character-sheet-v1.png`、`2026-09-19_style-unified/tl-four-character-style-master-v2.png`
 - アスペクト比: 3:2（1536x1024）。切らずにそのまま使う
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Two characters appear in one image. Keep each character's face, hair, outfit, palette, accessories and proportions identical to their own attached sheet; do not blend faces or exchange clothing. Use one consistent outline weight and flat shading for both, matching tl-four-character-style-master-v2.png.
@@ -53,7 +55,7 @@ Aspect ratio: 3:2 (1536x1024)
 - alt文言: `総務・経理担当者が机で紙の領収書をトレーに分けながら、1枚を手に取って見直しているイラスト。ノートパソコンには仕訳の表が映っている`（本文のプレースホルダーと同じ）
 - 添付する正本シート: `accounting-staff-character-sheet-v1.png`、`2026-09-19_style-unified/tl-four-character-style-master-v2.png`
 - アスペクト比: 3:2（1536x1024）。切らずにそのまま使う
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached accounting-staff-character-sheet-v1.png as the canonical identity and outfit reference.
