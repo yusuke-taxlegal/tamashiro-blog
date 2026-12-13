@@ -1,5 +1,7 @@
 # 画像の引き継ぎ：sponsorship-paperless
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 > ChatGPTで GPT Image 2 を選び、記載の正本シートを画像添付のうえ、下記プロンプトをそのまま貼り付けて生成してください。
 > 生成後は `CHARACTER_GUIDE.md` の「生成後の確認項目」で崩れがないか確認し、`.webp` に変換して指定パスへ保存し、チェックを入れてください。
 
@@ -14,7 +16,7 @@
 - alt: ちょうちんが下がる夏の夕方の商店街で、Riku⚡️が見せるスマホの台帳を、玉城祐輔が指さして説明しているイラスト
 - 添付する正本シート: `tamashiro-yusuke-character-sheet-v5.png`、`riku-character-sheet-v3.png`、`2026-09-19_style-unified/tl-four-character-style-master-v2.png`
 - 比率: 3:2（1536x1024）
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached tamashiro-yusuke-character-sheet-v5.png as the canonical illustration identity reference. Do not use a portrait photo to regenerate his face.
@@ -38,7 +40,7 @@ Aspect ratio: 3:2 (1536x1024)
 - alt: お店のカウンターで、悩める社長のマサさんが紙の領収書の束とスマホのフォームを持ち、空の現金封筒を前に戸惑っているイラスト
 - 添付する正本シート: `worried-business-owner-character-sheet-v1.png`
 - 比率: 3:2（1536x1024）
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached worried-business-owner-character-sheet-v1.png as the canonical identity and outfit reference.

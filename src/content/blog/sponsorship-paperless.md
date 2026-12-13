@@ -4,12 +4,11 @@ description: '地域のお祭りの協賛金を、紙なしで集める仕組み
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/sponsorship-paperless/hero-tamashiro-yusuke-riku-sponsorship.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（お祭り前の通りで、協賛の台帳をスマホで見る）
-     生成後の保存先: src/assets/blog/sponsorship-paperless/hero-tamashiro-yusuke-riku-sponsorship.webp
-     alt: ちょうちんが下がる夏の夕方の商店街で、Riku⚡️が見せるスマホの台帳を、玉城祐輔が指さして説明しているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/sponsorship-paperless/hero-tamashiro-yusuke-riku-sponsorship.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, riku-character-sheet-v3.png, tl-four-character-style-master-v2.png, worried-business-owner-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 お祭りの協賛金を集めるとき、役員が申込書と領収書の束を持って、お店を一軒ずつ回っていませんか。
 
@@ -25,10 +24,7 @@ accent: 'ink'
 
 申込書を書いてもらい、現金ならその場で領収書を書き、振込なら請求書を渡します。誰がいくら協賛してくれたかは、あとで表にまとめます。
 
-<!-- 画像プレースホルダー: 領収書と現金のずれに戸惑う役員
-     生成後の保存先: src/assets/blog/sponsorship-paperless/worried-business-owner-receipt-confusion.webp
-     alt: お店のカウンターで、悩める社長のマサさんが紙の領収書の束とスマホのフォームを持ち、空の現金封筒を前に戸惑っているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/sponsorship-paperless/worried-business-owner-receipt-confusion.webp) に置き換える -->
+![お店のカウンターで、悩める社長のマサさんが紙の領収書の束とスマホのフォームを持ち、空の現金封筒を前に戸惑っているイラスト](../../assets/blog/sponsorship-paperless/worried-business-owner-receipt-confusion.webp)
 
 その通り会では、役員が紙を持たずに回れるように、ホームページに申込のフォームを置いていました。
 
