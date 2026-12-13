@@ -4,12 +4,11 @@ description: '電話と紙の受付はそのままに、注文票を撮るだけ
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/paper-order-slip-photo-reminder/hero-tamashiro-yusuke-rira-order-slip-photo.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（記事の先頭・共有したときの画像）
-     生成後の保存先: src/assets/blog/paper-order-slip-photo-reminder/hero-tamashiro-yusuke-rira-order-slip-photo.webp
-     alt: 和菓子店の店先で、Rira🌸が紙の注文票をタブレットで撮り、玉城祐輔が画面を指さしているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/paper-order-slip-photo-reminder/hero-tamashiro-yusuke-rira-order-slip-photo.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, accounting-staff-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 予約を電話で受けて、紙に書いて、壁に貼る。
 
@@ -39,10 +38,7 @@ accent: 'coral'
 
 撮った写真はAIが読み取り、注文の下書きを作ります。名前・番号・日付・品物と数が、入力欄に入った状態で並びます。
 
-<!-- 画像プレースホルダー: 本文のキャラクター挿絵
-     生成後の保存先: src/assets/blog/paper-order-slip-photo-reminder/accounting-staff-check-ai-draft.webp
-     alt: 総務・経理担当者が、手書きの注文票とタブレットの下書きを見比べ、黄色く示された数字を確かめているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/paper-order-slip-photo-reminder/accounting-staff-check-ai-draft.webp) に置き換える -->
+![総務・経理担当者が、手書きの注文票とタブレットの下書きを見比べ、黄色く示された数字を確かめているイラスト](../../assets/blog/paper-order-slip-photo-reminder/accounting-staff-check-ai-draft.webp)
 
 読み取った下書きは、必ず「確認待ち」になります。手書きの数字は、読み間違えることがあるからです。
 
