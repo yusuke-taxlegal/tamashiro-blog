@@ -4,7 +4,11 @@ description: '会議のあと、AIが Google Meet のメモから議事録の下
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/meeting-minutes-auto-draft/hero-tamashiro-yusuke-rira-minutes-draft.webp'
 ---
+
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, accounting-staff-character-sheet-v1.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 会議が終わると、すぐ次の予定が来る。
 
@@ -24,10 +28,7 @@ accent: 'coral'
 
 一方で、「何が決まったか」「誰が何をするか」を確かめるのは、会議に出た人にしかできません。そこで、形を整えるのはAI、中身を確かめるのは人、と分けることにしました。
 
-<!-- 画像プレースホルダー: 夜にひとりで議事録を書く担当者
-     生成後の保存先: src/assets/blog/meeting-minutes-auto-draft/accounting-staff-late-minutes.webp
-     alt: 総務・経理担当者が、夜の事務所でひとり議事録を書いて疲れているイメージイラスト
-     → 画像設置後、この行を ![総務・経理担当者が、夜の事務所でひとり議事録を書いて疲れているイメージイラスト](../../assets/blog/meeting-minutes-auto-draft/accounting-staff-late-minutes.webp) に置き換える -->
+![総務・経理担当者が、夜の事務所でひとり議事録を書いて疲れているイメージイラスト](../../assets/blog/meeting-minutes-auto-draft/accounting-staff-late-minutes.webp)
 
 ## 会議が終わると、ポータルがメモを探しに行く
 

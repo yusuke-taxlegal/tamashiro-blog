@@ -1,11 +1,13 @@
 # 画像引き継ぎ｜会議が終わると、議事録の下書きができている。一から書くのをやめた話
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 対象記事: `src/content/blog/meeting-minutes-auto-draft.md`
 作成日: 2026-12-12
 
 ## 状態
 
-2枚とも未生成です。2026-12-12 に Codex CLI で生成しようとしたところ「Your workspace is out of credits」で止まったため、記事と図（HTMLから作った diagram-*.webp・screen-*.webp）だけを先に仕上げました。
+設置済み。2026-12-14 に Gemini API の Nano Banana 2 で生成し、正本シートと見比べてから記事に置きました。
 
 ## 使い方
 
@@ -27,7 +29,7 @@ Codex CLI が使えるようになったら、`~/.claude/skills/tamashiro-produc
 - alt文言: ヒーローのため本文に書かない（heroImage に指定）
 - 添付する正本シート: `tamashiro-yusuke-character-sheet-v5.png`、`rira-character-sheet-v3.png`
 - アスペクト比: 3:2（1536x1024）。切って比率を合わせない
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Two characters appear together. Keep each character identical to his or her own reference sheet; do not blend faces or exchange clothing.
@@ -58,7 +60,7 @@ Aspect ratio: 3:2 landscape (1536x1024)
 - alt文言: 総務・経理担当者が、夜の事務所でひとり議事録を書いて疲れているイメージイラスト
 - 添付する正本シート: `accounting-staff-character-sheet-v1.png`
 - アスペクト比: 3:2（1536x1024）。切って比率を合わせない
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 One character appears.
