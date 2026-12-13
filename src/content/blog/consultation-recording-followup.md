@@ -4,11 +4,11 @@ description: '相談の録音を置くと、AI秘書が次にやることと期�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/consultation-recording-followup/hero-tamashiro-yusuke-rira-recording-to-tasks.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 相談を終えた玉城祐輔がスマホを掲げ、そこから流れた光を Rira🌸 が受け取って、ToDoのカードと日付に丸の付いたカレンダーに変えている
-     生成後の保存先: src/assets/blog/consultation-recording-followup/hero-tamashiro-yusuke-rira-recording-to-tasks.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/consultation-recording-followup/hero-tamashiro-yusuke-rira-recording-to-tasks.webp' を足し、正本の証跡コメントを置く。手順は docs/image-handoff/consultation-recording-followup.md -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 「では、来週までに資料を送りますね」。
 
@@ -71,10 +71,7 @@ AI秘書は、決まった時刻にフォルダを見に行きます。新しい
 
 回数は、最初から絞りました。毎朝1回、今日が期日のこと、期日を過ぎたこと、新しく記録したことをまとめて送ります。あとは、期日の当日だけです。
 
-<!-- 画像プレースホルダー: 朝、たくさんの知らせが届くスマホを見て苦笑いする玉城祐輔と、ベルを押さえて静かにする Rira🌸
-     生成後の保存先: src/assets/blog/consultation-recording-followup/tamashiro-yusuke-rira-too-many-notifications.webp
-     alt: 早朝の机で、玉城祐輔がたくさんの知らせの吹き出しとベルに囲まれたスマホを見て苦笑いしている。横で Rira🌸 が大きなベルを手で押さえて静かにし、もう片方の手に1枚のカードを持っているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/consultation-recording-followup/tamashiro-yusuke-rira-too-many-notifications.webp) に置き換える -->
+![早朝の机で、玉城祐輔がたくさんの知らせの吹き出しとベルに囲まれたスマホを見て苦笑いしている。横で Rira🌸 が大きなベルを手で押さえて静かにし、もう片方の手に1枚のカードを持っているイラスト](../../assets/blog/consultation-recording-followup/tamashiro-yusuke-rira-too-many-notifications.webp)
 
 ただ、知らせを出していたのは、この相談の係だけではありませんでした。
 
