@@ -1,12 +1,13 @@
 # 画像引き継ぎ｜職員が指示をコピーするだけで試せるAI体験サイト
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 対象記事: `src/content/blog/staff-ai-prompt-trial-site.md`
 作成日: 2026-12-12
 
 ## 状態
 
-キャラクター挿絵2枚（ヒーロー1枚・本文1枚）が未生成です。2026-12-12 に Codex CLI で生成を始めましたが、「Your workspace is out of credits」（利用枠切れ）で8枚とも止まりました。
-記事本文と図（diagram-）は完成済みです。ヒーローは heroImage を省き、本文の挿絵はHTMLコメントのプレースホルダーにしてあります。
+設置済み。2026-12-14 に Gemini API の Nano Banana 2 で生成し、正本シートと見比べてから記事に置きました。
 
 ## 使い方
 
@@ -24,7 +25,7 @@ Codex CLI が使えるときは、`ysk-sashie-shiage` スキルの手順で `gen
 - alt: （ヒーロー画像。alt は不要。フロントマターの heroImage に指定する）
 - 添付する正本シート: tamashiro-yusuke-character-sheet-v5.png, accounting-staff-character-sheet-v1.png, tl-four-character-style-master-v2.png
 - 比率: 横長 3:2（1536x1024）。切って比率を合わせない
-- [ ] 生成・目視確認・設置済み
+- [x] 生成・目視確認・設置済み
 
 ### 生成プロンプト
 
@@ -51,7 +52,7 @@ Aspect ratio: 3:2
 - alt: いつもの仕事の日に、総務・経理担当者が自分の机でノートパソコンを開き、星の付いたカードを選んでいる。横で Rira🌸 が手帳を持ち、親指を立てて応援しているイラスト
 - 添付する正本シート: rira-character-sheet-v3.png, accounting-staff-character-sheet-v1.png, tl-four-character-style-master-v2.png
 - 比率: 横長 3:2（1536x1024）。切って比率を合わせない
-- [ ] 生成・目視確認・設置済み
+- [x] 生成・目視確認・設置済み
 
 ### 生成プロンプト
 

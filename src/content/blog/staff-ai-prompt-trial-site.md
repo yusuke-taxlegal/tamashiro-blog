@@ -4,11 +4,11 @@ description: '職員がAIへの指示をコピーして貼るだけで試せる�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/staff-ai-prompt-trial-site/hero-tamashiro-yusuke-accounting-staff-copy-and-try.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 事務所の小さな体験会で、総務・経理担当者がノートパソコンのコピーのボタンを押し、横で玉城祐輔が画面を指して説明している
-     生成後の保存先: src/assets/blog/staff-ai-prompt-trial-site/hero-tamashiro-yusuke-accounting-staff-copy-and-try.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/staff-ai-prompt-trial-site/hero-tamashiro-yusuke-accounting-staff-copy-and-try.webp' を足し、正本の証跡コメントを置く。手順は docs/image-handoff/staff-ai-prompt-trial-site.md -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, accounting-staff-character-sheet-v1.png, tl-four-character-style-master-v2.png, rira-character-sheet-v3.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 職員向けにAIの体験会を開いたら、その場は「便利ですね」と盛り上がった。
 
@@ -82,10 +82,7 @@ NotebookLM のページでは、制度の資料を入れて要点を整理する
 
 前は、体験したページを閉じたら、それで終わりでした。司法書士事務所向けの画面では、体験のページから「活用ナビに戻る」で、仕事の場面で指示を探す画面へ進めるようにしています。
 
-<!-- 画像プレースホルダー: 体験会のあと、自分の席で保存した指示を開く場面
-     生成後の保存先: src/assets/blog/staff-ai-prompt-trial-site/rira-accounting-staff-saved-prompts.webp
-     alt: いつもの仕事の日に、総務・経理担当者が自分の机でノートパソコンを開き、星の付いたカードを選んでいる。横で Rira🌸 が手帳を持ち、親指を立てて応援しているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/staff-ai-prompt-trial-site/rira-accounting-staff-saved-prompts.webp) に置き換える -->
+![いつもの仕事の日に、総務・経理担当者が自分の机でノートパソコンを開き、星の付いたカードを選んでいる。横で Rira🌸 が手帳を持ち、親指を立てて応援しているイラスト](../../assets/blog/staff-ai-prompt-trial-site/rira-accounting-staff-saved-prompts.webp)
 
 体験は入口で、本当に見たいのは、職員が自分の席に戻ってからも開くかどうかです。
 
