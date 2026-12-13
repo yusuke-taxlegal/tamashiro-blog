@@ -4,11 +4,11 @@ description: 'セミナーの講師を頼まれたとき、事前に聞きたい
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/lecture-request-hearing-page/hero-accounting-staff-tamashiro-yusuke-hearing-form.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 総務・経理担当者がスマホで入力ページに答え、玉城祐輔がセミナーの資料を前に笑っている場面
-     生成後の保存先: src/assets/blog/lecture-request-hearing-page/hero-accounting-staff-tamashiro-yusuke-hearing-form.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/lecture-request-hearing-page/hero-accounting-staff-tamashiro-yusuke-hearing-form.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: accounting-staff-character-sheet-v1.png, tamashiro-yusuke-character-sheet-v5.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 セミナーの講師を頼まれると、本番の前に聞いておきたいことがたくさんあります。
 
@@ -63,10 +63,7 @@ accent: 'olive'
 
 聞かなくてよいことは聞かない。答える方の手間を減らすために、私が大事にしていることです。
 
-<!-- 画像プレースホルダー: 玉城祐輔が、届いた答えを見ながらセミナーの組み立てをメモしている場面
-     生成後の保存先: src/assets/blog/lecture-request-hearing-page/tamashiro-yusuke-plan-from-answers.webp
-     alt: 玉城祐輔が机のノートパソコンで、まとまりごとに並んだ答えを見ながら、ノートにセミナーの組み立てを書いている。頭の上に電球のマークがある
-     → 画像設置後、このコメントを、上の alt と保存先（../../assets/blog/lecture-request-hearing-page/tamashiro-yusuke-plan-from-answers.webp）の画像の行に置き換える -->
+![玉城祐輔が机のノートパソコンで、まとまりごとに並んだ答えを見ながら、ノートにセミナーの組み立てを書いている。頭の上に電球のマークがある](../../assets/blog/lecture-request-hearing-page/tamashiro-yusuke-plan-from-answers.webp)
 
 ## 答えは、私のところにメールで届く
 
