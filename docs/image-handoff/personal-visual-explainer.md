@@ -1,5 +1,7 @@
 # 画像の引き継ぎ：相談のあと、お客様に「パーソナル図解」を渡す
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 > ChatGPTで GPT Image 2 を選び、記載の正本シートを画像添付のうえ、下記プロンプトをそのまま貼り付けて生成してください。
 > 生成後は `CHARACTER_GUIDE.md` の「生成後の確認項目」で崩れがないか確認し、`.webp` に変換して指定パスへ保存し、チェックを入れてください。
 
@@ -9,7 +11,7 @@ PC の Claude Code なら「イラスト含め、仕上げたい」と言えば�
 
 ## 1. ヒーロー（フロントマターの heroImage）
 
-- [ ] 生成・目視確認・設置
+- [x] 生成・目視確認・設置
 - 保存先：`src/assets/blog/personal-visual-explainer/hero-tamashiro-yusuke-worried-business-owner-consultation.webp`
 - alt：相談の机で玉城祐輔と悩める社長が向き合って話し、机の上に小さな録音機があるイラスト
 - 添付する正本シート：tamashiro-yusuke-character-sheet-v5.png、worried-business-owner-character-sheet-v1.png、tl-four-character-style-master-v2.png
@@ -29,7 +31,7 @@ Aspect ratio: 3:2
 
 ## 2. 本文「変わったこと」
 
-- [ ] 生成・目視確認・設置
+- [x] 生成・目視確認・設置
 - 保存先：`src/assets/blog/personal-visual-explainer/worried-business-owner-reading-at-home.webp`
 - alt：仕事のあと、悩める社長が家のソファでスマホを持ち、吹き出しの会話と3つのチェックが並んだページを落ち着いて読み返しているイラスト
 - 添付する正本シート：worried-business-owner-character-sheet-v1.png、tl-four-character-style-master-v2.png

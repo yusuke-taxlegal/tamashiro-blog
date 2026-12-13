@@ -4,11 +4,11 @@ description: '相談で話したことを、会話の形の図解にしてお客
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/personal-visual-explainer/hero-tamashiro-yusuke-worried-business-owner-consultation.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 相談の机で玉城祐輔と悩める社長が向き合って話し、机の上に小さな録音機がある場面
-     生成後の保存先: src/assets/blog/personal-visual-explainer/hero-tamashiro-yusuke-worried-business-owner-consultation.webp
-     → 画像設置後、このコメントを消し、フロントマターに heroImage を足す。引き継ぎは docs/image-handoff/personal-visual-explainer.md -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, worried-business-owner-character-sheet-v1.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 相談では、たくさんのことを話します。
 
@@ -94,10 +94,7 @@ URLは、日付と番号だけの形です。お客様の名前や会社名は�
 
 ## 変わったこと
 
-<!-- 画像プレースホルダー: 夜、家でスマホのパーソナル図解を読み返す社長
-     生成後の保存先: src/assets/blog/personal-visual-explainer/worried-business-owner-reading-at-home.webp
-     alt: 仕事のあと、悩める社長が家のソファでスマホを持ち、吹き出しの会話と3つのチェックが並んだページを落ち着いて読み返しているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/personal-visual-explainer/worried-business-owner-reading-at-home.webp) に置き換える -->
+![仕事のあと、悩める社長が家のソファでスマホを持ち、吹き出しの会話と3つのチェックが並んだページを落ち着いて読み返しているイラスト](../../assets/blog/personal-visual-explainer/worried-business-owner-reading-at-home.webp)
 
 2026年3月に始めてから、パーソナル図解は27件になりました。
 
