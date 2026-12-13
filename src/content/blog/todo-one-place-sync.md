@@ -4,12 +4,11 @@ description: 'ToDoは1か所で入れれば、もう一方にもそろう。正�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/todo-one-place-sync/hero-tamashiro-yusuke-rira-todo-sync.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（スマホとパソコンのToDoがそろう場面）
-     生成後の保存先: src/assets/blog/todo-one-place-sync/hero-tamashiro-yusuke-rira-todo-sync.webp
-     alt: 玉城祐輔がスマホを持ち、机のパソコンと同じToDoの一覧が並んでいるのを、Rira🌸が2つをつなぐ矢印で示しているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/todo-one-place-sync/hero-tamashiro-yusuke-rira-todo-sync.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, tamashiro-yusuke-business-casual-character-sheet-v3.png, rira-character-sheet-v3.png, worried-business-owner-character-sheet-v1.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 会社のパソコンのToDoと、スマホのToDoアプリ。
 
@@ -33,10 +32,7 @@ accent: 'coral'
 
 外で思いついたことは、ポケットのスマホにすぐ入れたくなります。
 
-<!-- 画像プレースホルダー: 2つのToDoが食い違って迷う社長
-     生成後の保存先: src/assets/blog/todo-one-place-sync/worried-business-owner-two-todo-lists.webp
-     alt: 悩める社長が、片手に紙のToDo、もう片手にスマホのToDoを持ち、行の数も済みも違う2つを見比べて迷っているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/todo-one-place-sync/worried-business-owner-two-todo-lists.webp) に置き換える -->
+![悩める社長が、片手に紙のToDo、もう片手にスマホのToDoを持ち、行の数も済みも違う2つを見比べて迷っているイラスト](../../assets/blog/todo-one-place-sync/worried-business-owner-two-todo-lists.webp)
 
 2か所に書くと、どちらかで済ませても、もう一方には残ります。
 
