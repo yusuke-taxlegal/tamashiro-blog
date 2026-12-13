@@ -4,12 +4,11 @@ description: '文章が苦手な事業者でも、質問に答えると計画書
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/jizokuka-plan-29-questions/hero-rira-worried-business-owner-questions.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（スマホで1問ずつ答える場面）
-     生成後の保存先: src/assets/blog/jizokuka-plan-29-questions/hero-rira-worried-business-owner-questions.webp
-     alt: 悩める社長が作業場でスマートフォンの質問に指で答えて驚いた顔をし、Rira🌸がはてなマークのカードを差し出して1問ずつ案内しているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/jizokuka-plan-29-questions/hero-rira-worried-business-owner-questions.webp' を足し、この行を消す -->
+<!-- product-article-character-sheets: rira-character-sheet-v3.png, worried-business-owner-character-sheet-v1.png, tl-four-character-style-master-v2.png, tamashiro-yusuke-character-sheet-v5.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 「補助金を申請したいけれど、計画書に何を書けばいいか分からない」。
 
@@ -65,10 +64,7 @@ AIが書いた下書きは、そのまま出せる文章ではありません。
 
 たとえば実現できそうかの問いでは、スケジュールが月単位で書かれているか、必要な経費が具体的な金額で書かれているかを確かめます。
 
-<!-- 画像プレースホルダー: 本文挿絵（赤ペンで直した下書きを見せる場面）
-     生成後の保存先: src/assets/blog/jizokuka-plan-29-questions/tamashiro-yusuke-worried-business-owner-redpen.webp
-     alt: 悩める社長が赤ペンと付せんの入った計画書の下書きを持って自信のある顔をし、玉城祐輔が赤で直した所をペンで指して親指を立てているイラスト
-     → 画像設置後、この行を、上の alt と保存先を使った画像の行（../../assets/blog/ から始まるパス）に置き換える -->
+![悩める社長が赤ペンと付せんの入った計画書の下書きを持って自信のある顔をし、玉城祐輔が赤で直した所をペンで指して親指を立てているイラスト](../../assets/blog/jizokuka-plan-29-questions/tamashiro-yusuke-worried-business-owner-redpen.webp)
 
 作っている途中で、困ったことにも気づきました。AIは、補助金の目的に合わない取り組みでも、それらしい販路開拓の話に仕立ててしまうのです。
 
