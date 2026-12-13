@@ -7,7 +7,7 @@ accent: 'ink'
 heroImage: '../../assets/blog/business-trip-calendar/hero-tamashiro-yusuke-rira-trip-calendar.webp'
 ---
 
-<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, tamashiro-yusuke-business-casual-character-sheet-v3.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, riku-character-sheet-v3.png -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, tamashiro-yusuke-business-casual-character-sheet-v3.png, rira-character-sheet-v3.png, riku-character-sheet-v3.png -->
 <!-- product-article-character-check: hero-and-body-verified -->
 
 泊まりの出張が決まると、便を調べ、家を出る時刻を数え、宿を探し、前後の予定を確かめて、カレンダーに書き込みます。
