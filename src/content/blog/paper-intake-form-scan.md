@@ -4,11 +4,11 @@ description: '手書きの受付表を複合機でスキャンすると、AIが�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'coral'
+heroImage: '../../assets/blog/paper-intake-form-scan/hero-accounting-staff-rira-scan.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 総務・経理担当者が複合機で紙の受付表をスキャンし、Rira🌸が虫めがねで読み取って台帳に1行足している場面
-     生成後の保存先: src/assets/blog/paper-intake-form-scan/hero-accounting-staff-rira-scan.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/paper-intake-form-scan/hero-accounting-staff-rira-scan.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: accounting-staff-character-sheet-v1.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 お客様に書いてもらった紙の受付表を、もう一度パソコンに打ち込んでいませんか。
 
@@ -74,10 +74,7 @@ accent: 'coral'
 
 私がこの決まりで大事にしたのは、AIに無理に埋めさせないことです。迷ったところが分かれば、人は紙のその部分だけを見れば済みます。
 
-<!-- 画像プレースホルダー: Rira🌸が読みにくい手書きの欄を指さし、総務・経理担当者が紙の受付表の原本と見比べて確かめている場面
-     生成後の保存先: src/assets/blog/paper-intake-form-scan/rira-accounting-staff-check-unclear.webp
-     alt: Rira🌸が受付表の読みにくい手書きの欄を指さし、総務・経理担当者が紙の原本と画面を見比べて確かめているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/paper-intake-form-scan/rira-accounting-staff-check-unclear.webp) に置き換える -->
+![Rira🌸が受付表の読みにくい手書きの欄を指さし、総務・経理担当者が紙の原本と画面を見比べて確かめているイラスト](../../assets/blog/paper-intake-form-scan/rira-accounting-staff-check-unclear.webp)
 
 ## ここまでに、やり方を3回変えた
 
