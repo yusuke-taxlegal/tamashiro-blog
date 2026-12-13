@@ -1,5 +1,7 @@
 # 画像引き継ぎ｜「毎回同じ指摘」をやめた話（社内の決まりの点検）
 
+- 状態：設置済み（2026-12-13 Codex CLI で生成・正本と目視で照合）
+
 対象記事: `src/content/blog/internal-rules-ai-checker.md`
 作成日: 2026-12-12
 
@@ -45,9 +47,9 @@ Background: bright tidy small office, whiteboard, desk with laptop, warm natural
 Aspect ratio: 3:2
 ```
 
-- [ ] 生成した
-- [ ] 正本シートと並べて目視で確かめた（顔・髪・衣装・靴・約2頭身・手指・余分な文字やロゴ）
-- [ ] `.webp` にして保存先パスへ置いた
+- [x] 生成した
+- [x] 正本シートと並べて目視で確かめた（顔・髪・衣装・靴・約2頭身・手指・余分な文字やロゴ）
+- [x] `.webp` にして保存先パスへ置いた
 
 ---
 
@@ -73,7 +75,7 @@ Background: tidy small office desk, binder, coffee mug, soft light
 Aspect ratio: 16:9
 ```
 
-- [ ] 生成した
-- [ ] 正本シートと並べて目視で確かめた（顔・髪・衣装・靴・約2頭身・手指・余分な文字やロゴ）
-- [ ] `.webp` にして保存先パスへ置いた
+- [x] 生成した
+- [x] 正本シートと並べて目視で確かめた（顔・髪・衣装・靴・約2頭身・手指・余分な文字やロゴ）
+- [x] `.webp` にして保存先パスへ置いた
 

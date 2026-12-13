@@ -4,12 +4,11 @@ description: '審査や稟議で同じ指摘がくり返されるなら、過去
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/internal-rules-ai-checker/hero-tamashiro-yusuke-accounting-staff-checklist.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（同じ指摘の付せんを、1枚の点検の一覧にまとめる場面）
-     生成後の保存先: src/assets/blog/internal-rules-ai-checker/hero-tamashiro-yusuke-accounting-staff-checklist.webp
-     alt: 総務・経理担当者が同じ赤い付せんだらけの書類の束を抱え、玉城祐輔がホワイトボードで付せんを短い点検の一覧にまとめているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/internal-rules-ai-checker/hero-tamashiro-yusuke-accounting-staff-checklist.webp' を足し、この行を消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, accounting-staff-character-sheet-v1.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 経費精算の領収書の宛名、稟議に付ける見積の数、申請書の書き方。
 
@@ -79,10 +78,7 @@ AIに送る前に、名前は「人物A」のような記号に、電話番号�
 
 この道具の使い方は、[議案まるごとチェックを作った記事](/blog/jc-gian-marugoto-check/)にくわしく書きました。ここでは、仕組みとして何が変わったかだけを書きます。
 
-<!-- 画像プレースホルダー: 本文挿絵（黄色の行だけを確かめる場面）
-     生成後の保存先: src/assets/blog/internal-rules-ai-checker/accounting-staff-yellow-rows.webp
-     alt: 総務・経理担当者が、ほとんどの行に緑のチェックが付いた一覧のうち、黄色の2行だけをペンで落ち着いて確かめているイラスト
-     → 画像設置後、この行を、上の alt と保存先を使った画像の行（../../assets/blog/ から始まるパス）に置き換える -->
+![総務・経理担当者が、ほとんどの行に緑のチェックが付いた一覧のうち、黄色の2行だけをペンで落ち着いて確かめているイラスト](../../assets/blog/internal-rules-ai-checker/accounting-staff-yellow-rows.webp)
 
 まず、議案を書く人が、出す前に自分で点検できるようになりました。去年の指摘を知らなくても、同じところで止まれます。
 
