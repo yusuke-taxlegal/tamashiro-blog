@@ -4,12 +4,11 @@ description: '「○日に泊まりで講師」と伝えるだけで、便・家
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/business-trip-calendar/hero-tamashiro-yusuke-rira-trip-calendar.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（出張の段取りがカレンダーにそろう場面）
-     生成後の保存先: src/assets/blog/business-trip-calendar/hero-tamashiro-yusuke-rira-trip-calendar.webp
-     alt: 小さなスーツケースとスマホを持った玉城祐輔の横で、Rira🌸がバス・電車・飛行機・宿の順に並んだカレンダーを見せているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/business-trip-calendar/hero-tamashiro-yusuke-rira-trip-calendar.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, tamashiro-yusuke-business-casual-character-sheet-v3.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png, riku-character-sheet-v3.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 泊まりの出張が決まると、便を調べ、家を出る時刻を数え、宿を探し、前後の予定を確かめて、カレンダーに書き込みます。
 
@@ -55,10 +54,7 @@ AIはまず、出発の前の日から帰った次の日までの予定を読み
 
 いちばん助かっているのが、家を出る時刻の逆算です。
 
-<!-- 画像プレースホルダー: 便から家を出る時刻を逆算する場面
-     生成後の保存先: src/assets/blog/business-trip-calendar/tamashiro-yusuke-riku-backward-plan.webp
-     alt: 玉城祐輔とRiku⚡️がパソコンをのぞき、飛行機から電車、バス、家へと右から左へさかのぼる時間の流れを、Riku⚡️が指さして説明しているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/business-trip-calendar/tamashiro-yusuke-riku-backward-plan.webp) に置き換える -->
+![玉城祐輔とRiku⚡️がパソコンをのぞき、飛行機から電車、バス、家へと右から左へさかのぼる時間の流れを、Riku⚡️が指さして説明しているイラスト](../../assets/blog/business-trip-calendar/tamashiro-yusuke-riku-backward-plan.webp)
 
 乗る便が決まると、空港に着く時刻、電車の時刻、バスの時刻と、順にさかのぼります。
 
