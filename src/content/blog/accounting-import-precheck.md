@@ -4,11 +4,11 @@ description: '出納帳や通帳のファイルを読み、直す行にだけ色
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/accounting-import-precheck/hero-accounting-staff-yellow-red-rows.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 黄色と赤の行が光る画面を見て、赤の行をペンで指す総務・経理担当者
-     生成後の保存先: src/assets/blog/accounting-import-precheck/hero-accounting-staff-yellow-red-rows.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/accounting-import-precheck/hero-accounting-staff-yellow-red-rows.webp' を足す -->
+<!-- product-article-character-sheets: accounting-staff-character-sheet-v1.png, tamashiro-yusuke-character-sheet-v5.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 事業者が Excel でつけた出納帳を受け取る。それを見ながら、会計ソフトに1行ずつ打ち直す。
 
@@ -86,10 +86,7 @@ accent: 'olive'
 
 この道具は、帳簿の中身を勝手に書き換えません。色を付けて知らせ、直すのは職員さんです。
 
-<!-- 画像プレースホルダー: 色の付いた行を職員と一緒に確かめる場面
-     生成後の保存先: src/assets/blog/accounting-import-precheck/tamashiro-yusuke-accounting-staff-check.webp
-     alt: 玉城祐輔と総務・経理担当者が並んでパソコンの画面を見て、黄色の行を指さしながら話しているイラスト
-     → 画像設置後、この行を画像の記法に置き換える（alt は上、パスは保存先） -->
+![玉城祐輔と総務・経理担当者が並んでパソコンの画面を見て、黄色の行を指さしながら話しているイラスト](../../assets/blog/accounting-import-precheck/tamashiro-yusuke-accounting-staff-check.webp)
 
 使えない文字の置き換えも、ボタンを押したときだけ行います。ボタンには、どの文字が何に変わるかが出ます。
 
