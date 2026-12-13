@@ -1,5 +1,7 @@
 # 画像の引き継ぎ：decision-log
 
+- 状態：設置済み（2026-12-13 Codex CLI で生成・正本と目視で照合）
+
 > ChatGPTで GPT Image 2 を選び、記載の正本シートを画像添付のうえ、下記プロンプトをそのまま貼り付けて生成してください。
 > 生成後は `CHARACTER_GUIDE.md` の「生成後の確認項目」で崩れがないか確認し、`.webp` に変換して指定パスへ保存し、チェックを入れてください。
 
@@ -19,7 +21,7 @@
 - alt：お茶を前に決めたことを話す玉城祐輔の横で、Rira🌸が日付入りのノートに書き留めているイラスト
 - 添付する正本シート：tamashiro-yusuke-character-sheet-v5.png、2026-09-19_style-unified/tl-four-character-style-master-v2.png、tamashiro-yusuke-business-casual-character-sheet-v3.png、rira-character-sheet-v3.png（正本の場所：`00_Obsidian/01_T&L_収益化プロジェクト/brand-assets/tl-support/character-sheets/`）
 - 縦横比：3:2（1536x1024）。切らずにそのまま使う
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use tamashiro-yusuke-character-sheet-v5.png and tl-four-character-style-master-v2.png as the current identity and style references. Use the old tamashiro-yusuke-business-casual-character-sheet-v3.png ONLY for the casual clothing design, overriding its brown shoes with BLACK lace-up leather shoes. Do not use a portrait photo to regenerate his face.
@@ -43,7 +45,7 @@ Aspect ratio: 3:2
 - alt：悩める社長が、線で消された古い計画を描いたホワイトボードの前でマーカーを持ち、なぜこの計画を選んだのか思い出せずに首をかしげているイラスト
 - 添付する正本シート：worried-business-owner-character-sheet-v1.png（正本の場所：`00_Obsidian/01_T&L_収益化プロジェクト/brand-assets/tl-support/character-sheets/`）
 - 縦横比：3:2（1536x1024）。切らずにそのまま使う
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached worried-business-owner-character-sheet-v1.png as the canonical identity and outfit reference.

@@ -4,12 +4,11 @@ description: '話し終えたら「記録して」と一言。決めたことと
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/decision-log/hero-tamashiro-yusuke-rira-decision-notes.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（話し終えた決めごとをRira🌸が書き留める場面）
-     生成後の保存先: src/assets/blog/decision-log/hero-tamashiro-yusuke-rira-decision-notes.webp
-     alt: お茶を前に決めたことを話す玉城祐輔の横で、Rira🌸が日付入りのノートに書き留めているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/decision-log/hero-tamashiro-yusuke-rira-decision-notes.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, tamashiro-yusuke-business-casual-character-sheet-v3.png, rira-character-sheet-v3.png, worried-business-owner-character-sheet-v1.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 半年前に決めたことを、いざ見直そうとしたとき。
 
@@ -25,10 +24,7 @@ accent: 'ink'
 
 いわゆる壁打ちです。
 
-<!-- 画像プレースホルダー: 前に決めた理由を思い出せない社長
-     生成後の保存先: src/assets/blog/decision-log/worried-business-owner-forgotten-reason.webp
-     alt: 悩める社長が、線で消された古い計画を描いたホワイトボードの前でマーカーを持ち、なぜこの計画を選んだのか思い出せずに首をかしげているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/decision-log/worried-business-owner-forgotten-reason.webp) に置き換える -->
+![悩める社長が、線で消された古い計画を描いたホワイトボードの前でマーカーを持ち、なぜこの計画を選んだのか思い出せずに首をかしげているイラスト](../../assets/blog/decision-log/worried-business-owner-forgotten-reason.webp)
 
 話している間は、決めた理由もはっきりしています。
 
