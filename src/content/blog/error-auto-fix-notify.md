@@ -4,11 +4,11 @@ description: 'アプリでエラーが起きると、AIが原因を調べて直�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/error-auto-fix-notify/hero-tamashiro-yusuke-rira-error-notice.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 朝のオフィスで、スマホに届いた「直しました」の知らせを見る場面
-     生成後の保存先: src/assets/blog/error-auto-fix-notify/hero-tamashiro-yusuke-rira-error-notice.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/error-auto-fix-notify/hero-tamashiro-yusuke-rira-error-notice.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 自分で作った業務アプリが増えてくると、どこかで起きたエラーに気づけなくなります。
 
@@ -66,10 +66,7 @@ accent: 'ink'
 
 当たらない小さな直しは、テストが通れば、私を待たずに本番まで出ます。
 
-<!-- 画像プレースホルダー: 6つの場所に当たった直しを、玉城が OK か NG で決める場面
-     生成後の保存先: src/assets/blog/error-auto-fix-notify/tamashiro-yusuke-rira-approve-or-not.webp
-     alt: 玉城祐輔がスマホを両手で持ち、画面の緑のチェックと赤のバツの2つのボタンを前に考えている。となりで Rira🌸 がクリップボードを持って説明しているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/error-auto-fix-notify/tamashiro-yusuke-rira-approve-or-not.webp) に置き換える -->
+![玉城祐輔がスマホを両手で持ち、画面の緑のチェックと赤のバツの2つのボタンを前に考えている。となりで Rira🌸 がクリップボードを持って説明しているイラスト](../../assets/blog/error-auto-fix-notify/tamashiro-yusuke-rira-approve-or-not.webp)
 
 私の OK は、プログラムの中身を読んで確かめたという意味ではありません。私はエンジニアではないので、細かいところまでは読めません。
 

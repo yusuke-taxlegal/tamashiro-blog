@@ -1,5 +1,7 @@
 # 画像引き継ぎ｜エラーが起きると AI が直し案を作って知らせる仕組み
 
+- 状態：設置済み（2026-12-13 Codex CLI で生成・正本と目視で照合）
+
 対象記事: `src/content/blog/error-auto-fix-notify.md`
 作成日: 2026-12-12
 
@@ -40,9 +42,9 @@ PC の Codex CLI で作るときは、`tamashiro-product-article` の `scripts/g
 - 用途: 記事のヒーロー画像（フロントマターの heroImage）
 - alt: （ヒーローは alt 不要）
 - 添付する正本シート: tamashiro-yusuke-character-sheet-v5.png、rira-character-sheet-v3.png
-- [ ] 生成した
-- [ ] 正本と見比べた
-- [ ] WebP にして設置した
+- [x] 生成した
+- [x] 正本と見比べた
+- [x] WebP にして設置した
 
 ```text
 Use the attached tamashiro-yusuke-character-sheet-v5.png as the canonical illustration identity reference. Do not use a portrait photo to regenerate his face.
@@ -63,9 +65,9 @@ Aspect ratio: 3:2
 - 用途: 本文「直したら本番まで出す。ただし6つの場所は私に聞く」
 - alt: `玉城祐輔がスマホを両手で持ち、画面の緑のチェックと赤のバツの2つのボタンを前に考えている。となりで Rira🌸 がクリップボードを持って説明しているイラスト`
 - 添付する正本シート: tamashiro-yusuke-character-sheet-v5.png、rira-character-sheet-v3.png
-- [ ] 生成した
-- [ ] 正本と見比べた
-- [ ] WebP にして設置した
+- [x] 生成した
+- [x] 正本と見比べた
+- [x] WebP にして設置した
 
 ```text
 Use the attached tamashiro-yusuke-character-sheet-v5.png as the canonical illustration identity reference. Do not use a portrait photo to regenerate his face.
