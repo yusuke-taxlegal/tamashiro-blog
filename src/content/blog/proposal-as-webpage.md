@@ -4,11 +4,11 @@ description: '提案書をファイルで送るのをやめ、WebページのURL
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'ink'
+heroImage: '../../assets/blog/proposal-as-webpage/hero-tamashiro-yusuke-worried-business-owner-proposal-page.webp'
 ---
 
-<!-- 画像プレースホルダー（ヒーロー）: 玉城祐輔がスマホのWebページを悩める社長に見せ、社長が紙の資料を脇に置いて見入っている場面
-     生成後の保存先: src/assets/blog/proposal-as-webpage/hero-tamashiro-yusuke-worried-business-owner-proposal-page.webp
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/proposal-as-webpage/hero-tamashiro-yusuke-worried-business-owner-proposal-page.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, worried-business-owner-character-sheet-v1.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 「この前の提案書、どれが最新でしたっけ？」。
 
@@ -64,10 +64,7 @@ iPhoneのブラウザは、動画を少しずつ取り寄せながら再生し�
 - 打ち合わせの回ごとに、その回で使う指示文の一覧のページを足す
 - 途中で進め方を見直したときは、見直しのページを足す
 
-<!-- 画像プレースホルダー: 悩める社長が作業場でスマホを片手に持ち、日程や確認の項目が並ぶWebページをスクロールしている場面
-     生成後の保存先: src/assets/blog/proposal-as-webpage/worried-business-owner-phone-proposal.webp
-     alt: 悩める社長が作業場でスマホを片手に持ち、カレンダーのマークやチェックの並んだWebページを親指でスクロールしている。壁のカレンダーに丸が付いている
-     → 画像設置後、このコメントを、上の alt と保存先（../../assets/blog/proposal-as-webpage/worried-business-owner-phone-proposal.webp）の画像の行に置き換える -->
+![悩める社長が作業場でスマホを片手に持ち、カレンダーのマークやチェックの並んだWebページを親指でスクロールしている。壁のカレンダーに丸が付いている](../../assets/blog/proposal-as-webpage/worried-business-owner-phone-proposal.webp)
 
 相手の方は、最初にもらったURLを開けば、次に何をすればよいかが分かります。
 

@@ -1,13 +1,13 @@
 # 画像引き継ぎ｜提案書はWebページで渡す
 
+- 状態：設置済み（2026-12-14 Gemini API の Nano Banana 2 で生成・正本と目視で照合）
+
 対象記事: `src/content/blog/proposal-as-webpage.md`
 作成日: 2026-12-12
 
 ## 状態
 
-説明の図（`diagram-`・`screen-`）は、HTMLで組んで Chromium で撮影し、設置済みです。道具は `docs/figures/proposal-as-webpage/`（`base.css`・図ごとのHTML・`shot.cjs`）。
-
-キャラクターの挿絵2枚（ヒーロー1枚＋本文1枚）は**未設置**です。記事を書いたときに Codex CLI の画像生成が「workspace のクレジット切れ（out of credits）」で止まったため、引き継ぎにしました。記事にはヒーローの `heroImage` を書かず、2枚とも HTML コメントのプレースホルダーにしてあります。
+設置済み。2026-12-14 に Gemini API の Nano Banana 2 で生成し、正本シートと見比べてから記事に置きました。
 
 ## 使い方
 
@@ -43,7 +43,7 @@ ChatGPTで GPT Image 2 を選び（または Codex CLI の `generate_character_i
 - alt文言: 記事本文には書かず、フロントマターの `heroImage` に指定する
 - 添付する正本シート: `tamashiro-yusuke-character-sheet-v5.png`、`worried-business-owner-character-sheet-v1.png`、`2026-09-19_style-unified/tl-four-character-style-master-v2.png`
 - アスペクト比: 3:2（1536x1024）
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Render the following characters together in one illustration. Use each attached individual character sheet as that character's identity and outfit reference, and tl-four-character-style-master-v2.png as the shared drawing-style reference. Keep each face, hair, outfit, palette, accessories and approximately 2.0-head chibi proportions identical to its sheet. Do not blend features or exchange clothing.
@@ -70,7 +70,7 @@ Aspect ratio: 3:2
 - alt文言: 悩める社長が作業場でスマホを片手に持ち、カレンダーのマークやチェックの並んだWebページを親指でスクロールしている。壁のカレンダーに丸が付いている
 - 添付する正本シート: `worried-business-owner-character-sheet-v1.png`、`2026-09-19_style-unified/tl-four-character-style-master-v2.png`
 - アスペクト比: 3:2（1536x1024）
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Render the following characters together in one illustration. Use each attached individual character sheet as that character's identity and outfit reference, and tl-four-character-style-master-v2.png as the shared drawing-style reference. Keep each face, hair, outfit, palette, accessories and approximately 2.0-head chibi proportions identical to its sheet. Do not blend features or exchange clothing.
