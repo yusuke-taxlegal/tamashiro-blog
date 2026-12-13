@@ -4,12 +4,11 @@ description: '名刺交換や紹介で来た相談を、話すだけで台帳に
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/inquiry-ledger/hero-tamashiro-yusuke-rira-inquiry-board.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（相談を台帳の段階で追う場面）
-     生成後の保存先: src/assets/blog/inquiry-ledger/hero-tamashiro-yusuke-rira-inquiry-board.webp
-     alt: 名刺の束を持った玉城祐輔の横で、Rira🌸が段階ごとに並んだ相談のカードを次の列へ動かしているイラスト
-     → 画像設置後、フロントマターに heroImage: '../../assets/blog/inquiry-ledger/hero-tamashiro-yusuke-rira-inquiry-board.webp' を足し、このコメントを消す -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, tamashiro-yusuke-business-casual-character-sheet-v3.png, rira-character-sheet-v3.png, worried-business-owner-character-sheet-v1.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 交流会で名刺を交換し、「今度ちょっと相談したいことがあって」と言われる。
 
@@ -25,10 +24,7 @@ accent: 'olive'
 
 交流会での名刺交換、知り合いからの紹介、セミナーのあとの立ち話、メールでの問い合わせ。
 
-<!-- 画像プレースホルダー: 名刺の山を前に相談の中身を思い出せない社長
-     生成後の保存先: src/assets/blog/inquiry-ledger/worried-business-owner-business-cards.webp
-     alt: 悩める社長が、机に散らばった名刺とメモの山から1枚を持ち上げ、その人から何の相談を受けたか思い出せずに困っているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/inquiry-ledger/worried-business-owner-business-cards.webp) に置き換える -->
+![悩める社長が、机に散らばった名刺とメモの山から1枚を持ち上げ、その人から何の相談を受けたか思い出せずに困っているイラスト](../../assets/blog/inquiry-ledger/worried-business-owner-business-cards.webp)
 
 入口がばらばらだと、記録もばらばらになります。
 
