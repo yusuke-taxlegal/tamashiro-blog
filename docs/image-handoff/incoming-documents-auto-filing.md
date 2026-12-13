@@ -1,5 +1,7 @@
 # 画像引き継ぎ｜受け取った書類を、名前を付けて正しいフォルダへ
 
+- 状態：設置済み（2026-12-13 Codex CLI で生成・正本と目視で照合）
+
 対象記事: `src/content/blog/incoming-documents-auto-filing.md`  
 作成日: 2026-12-12
 
@@ -27,7 +29,7 @@ Codex CLI の枠が戻っていれば、`~/.claude/skills/tamashiro-product-arti
 - alt文言: `玉城祐輔が机の上の1つの受け取り箱に書類の束を入れ、横でRiraが箱から1枚を取り出して棚の色分けしたフォルダへ入れているイラスト`（参考。ヒーローは本文に alt を書かず、フロントマターの `heroImage` に指定する）
 - 添付する正本シート: `tamashiro-yusuke-character-sheet-v5.png`、`rira-character-sheet-v3.png`、`2026-09-19_style-unified/tl-four-character-style-master-v2.png`
 - アスペクト比: 3:2（1536x1024）。切らずにそのまま使う
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Two characters appear in one image. Keep each character's face, hair, outfit, palette, accessories and proportions identical to their own attached sheet; do not blend faces or exchange clothing. Use one consistent outline weight and flat shading for both, matching tl-four-character-style-master-v2.png.
@@ -53,7 +55,7 @@ Aspect ratio: 3:2 (1536x1024)
 - alt文言: `Riraが見慣れない書類を1枚手に持ち、頭の上に「？」の吹き出しを出して、フォルダに入れずに受け取り箱へそっと戻しているイラスト`（本文のプレースホルダーと同じ）
 - 添付する正本シート: `rira-character-sheet-v3.png`、`2026-09-19_style-unified/tl-four-character-style-master-v2.png`
 - アスペクト比: 3:2（1536x1024）。切らずにそのまま使う
-- 完了: - [ ]
+- 完了: - [x]
 
 ```text
 Use the attached rira-character-sheet-v3.png as the canonical identity reference.

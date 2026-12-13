@@ -4,12 +4,11 @@ description: '受け取った書類を1つのフォルダに入れるだけで�
 pubDate: '2026-12-12'
 category: '経営と仕事の仕組み'
 accent: 'olive'
+heroImage: '../../assets/blog/incoming-documents-auto-filing/hero-tamashiro-yusuke-rira-inbox-filing.webp'
 ---
 
-<!-- 画像プレースホルダー: ヒーロー（書類を1つの箱に入れる場面）
-     生成後の保存先: src/assets/blog/incoming-documents-auto-filing/hero-tamashiro-yusuke-rira-inbox-filing.webp
-     alt: 玉城祐輔が机の上の1つの受け取り箱に書類の束を入れ、横でRiraが箱から1枚を取り出して棚の色分けしたフォルダへ入れているイラスト
-     → 画像設置後、フロントマターに heroImage として書く -->
+<!-- product-article-character-sheets: tamashiro-yusuke-character-sheet-v5.png, rira-character-sheet-v3.png, tl-four-character-style-master-v2.png -->
+<!-- product-article-character-check: hero-and-body-verified -->
 
 メールで届いた PDF を、ダウンロードフォルダに置いたままにしていませんか。
 
@@ -53,10 +52,7 @@ AIは書類の中身を読み、ルール表の見分け方を全部満たすか
 
 いちばん大事にしているのは、迷ったら動かさないことです。
 
-<!-- 画像プレースホルダー: 迷った書類を受け取り箱に戻す場面
-     生成後の保存先: src/assets/blog/incoming-documents-auto-filing/rira-unknown-document-keep.webp
-     alt: Riraが見慣れない書類を1枚手に持ち、頭の上に「？」の吹き出しを出して、フォルダに入れずに受け取り箱へそっと戻しているイラスト
-     → 画像設置後、この行を ![alt](../../assets/blog/incoming-documents-auto-filing/rira-unknown-document-keep.webp) に置き換える -->
+![Riraが見慣れない書類を1枚手に持ち、頭の上に「？」の吹き出しを出して、フォルダに入れずに受け取り箱へそっと戻しているイラスト](../../assets/blog/incoming-documents-auto-filing/rira-unknown-document-keep.webp)
 
 見分け方が1つでも欠けた書類は、受け取り用のフォルダに残します。残した理由は、あとで私が読む報告に書かれます。
 
