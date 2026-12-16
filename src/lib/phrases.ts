@@ -23,13 +23,21 @@ export function splitPhrases(text: string): string[] {
 	}
 
 	return merged.flatMap((phrase) =>
-		phrase
+		keepNamesTogether(phrase)
 			// 製品名の空白（「CIO NovaPort SLIM」）でも折り返せるようにする。
 			.split(/( +)/)
 			.filter(Boolean)
 			.map((part) => (part.trim() === '' ? ' ' : part))
-			.flatMap(splitLongPhrase),
+			// KEEP_TOGETHER の名前を含むかたまりは、長くても分けない。
+			.flatMap((part) => (part.includes('\u00A0') ? [part] : splitLongPhrase(part))),
 	);
+}
+
+// 空白で割ると読めなくなるアプリ名。空白を改行しない空白（U+00A0）に替えて、1つのかたまりのまま残す。
+const KEEP_TOGETHER = ['NFC Tools'];
+
+function keepNamesTogether(phrase: string): string {
+	return KEEP_TOGETHER.reduce((text, name) => text.replaceAll(name, name.replaceAll(' ', '\u00A0')), phrase);
 }
 
 const wordSegmenter = new Intl.Segmenter('ja', { granularity: 'word' });
