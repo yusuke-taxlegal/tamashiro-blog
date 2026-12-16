@@ -38,7 +38,7 @@ QRコードとの違いは、相手がカメラを開かなくてよいことで
 
 私が使っているカードは、Amazonで買ったものです。
 
-<a href="https://www.amazon.co.jp/dp/B08WRV4NHM?linkCode=ml1&tag=tamashirotool-22&linkId=a47457b3daae19f9ffadd3fe3b68da79" target="_blank" rel="sponsored noopener noreferrer">Amazon.co.jpでカードを見る</a>（広告・アフィリエイトリンクです）
+<a href="https://www.amazon.co.jp/dp/B08WRV4NHM?linkCode=ll2&tag=tamashirotool-22&linkId=7c47e309851b875add5889d3634239da" target="_blank" rel="sponsored noopener noreferrer">Amazon.co.jpでカードを見る</a>（広告・アフィリエイトリンクです）
 
 <!-- 商品の仕様（チップの種類・枚数・大きさ・材質）は、Amazonの商品ページで確かめてから書き足す。購入枠も、商品画像のURLが分かってから置く。 -->
 
