@@ -1,6 +1,6 @@
 # 2026-12-23 Gemini for business の記事
 
-- 記事：`src/content/blog/gemini-for-business.md`（未公開。ブランチ `claude/gemini-for-business`）
+- 記事：`src/content/blog/gemini-for-business.md`（2026-12-23 玉城さんの OK で main へ合流して公開）
 - 挿絵3枚（Codex CLI）：ヒーロー＝玉城・Rira、本文＝総務・経理担当者、悩める社長・Riku。正本シートを画像で渡し、できた絵と見比べた
 - 図解3枚：`docs/figures/gemini-for-business/`（縦長・幅360px）
 - 事実：Google の公式ページを 2026-12-23 に確かめた。原文は `~/research/gemini-for-business/sources/`
