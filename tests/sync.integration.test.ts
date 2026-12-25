@@ -47,14 +47,20 @@ function serviceAccount() {
 	return JSON.stringify({ client_email: 'sync-test@project.iam.gserviceaccount.com', private_key: privateKey });
 }
 
+// 集計は「直近30日」を入れ替えるので、見本の日付は動かした日（日本時間）から数える。固定すると30日後に落ちる。
+const daysAgo = (days: number) => new Date(Date.now() + 9 * 3600_000 - days * 86400_000).toISOString().slice(0, 10);
+const recentDate = daysAgo(3); // 入れ替わる期間の中
+const olderDate = daysAgo(60); // 入れ替わらずに残る期間（31〜365日前）
+const gaDate = recentDate.replaceAll('-', '');
+
 const metadata = { timeZone: 'Asia/Tokyo' };
 const views = { metadata, rowCount: 2, rows: [
-	{ dimensionValues: [{ value: '20260918' }, { value: '/blog/chatgpt-desktop-work-setup/' }], metricValues: [{ value: '7' }] },
-	{ dimensionValues: [{ value: '20260918' }, { value: '/blog/google-workspace-gmail-gemini-productivity' }], metricValues: [{ value: '5' }] },
+	{ dimensionValues: [{ value: gaDate }, { value: '/blog/chatgpt-desktop-work-setup/' }], metricValues: [{ value: '7' }] },
+	{ dimensionValues: [{ value: gaDate }, { value: '/blog/google-workspace-gmail-gemini-productivity' }], metricValues: [{ value: '5' }] },
 ] };
 const events = { metadata, rowCount: 2, rows: [
-	{ dimensionValues: [{ value: '20260918' }, { value: '/blog/chatgpt-desktop-work-setup' }, { value: 'article_helpful' }], metricValues: [{ value: '3' }] },
-	{ dimensionValues: [{ value: '20260918' }, { value: '/blog/google-workspace-gmail-gemini-productivity/' }, { value: 'article_try' }], metricValues: [{ value: '2' }] },
+	{ dimensionValues: [{ value: gaDate }, { value: '/blog/chatgpt-desktop-work-setup' }, { value: 'article_helpful' }], metricValues: [{ value: '3' }] },
+	{ dimensionValues: [{ value: gaDate }, { value: '/blog/google-workspace-gmail-gemini-productivity/' }, { value: 'article_try' }], metricValues: [{ value: '2' }] },
 ] };
 
 function stubFetch(mode: 'data' | 'empty' | 'failure') {
@@ -83,25 +89,25 @@ test('actual local D1 accepts populated and empty json_each inserts', () => {
 test('sync imports GA data atomically, accepts an empty snapshot, and preserves data on failure', async () => {
 	const { sqlite, db } = createDatabase();
 	const runtime = { DB: db, GA4_PROPERTY_ID: '550976520', GA4_SERVICE_ACCOUNT_JSON: serviceAccount() } as any;
-	sqlite.prepare("INSERT INTO ga_daily(date,article,views) VALUES('2026-08-18','chatgpt-desktop-work-setup',9)").run();
+	sqlite.prepare("INSERT INTO ga_daily(date,article,views) VALUES(?,'chatgpt-desktop-work-setup',9)").run(olderDate);
 	let restore = stubFetch('data');
 	try {
 		const result = await sync(runtime);
 		assert.deepEqual(result, { ok: true, rows: 2 });
 	} finally { restore(); }
-	assert.deepEqual(Array.from(sqlite.prepare("SELECT article,views,helpful_events,try_events FROM ga_daily WHERE date='2026-09-18' ORDER BY article").all(), (row) => ({ ...row })), [
+	assert.deepEqual(Array.from(sqlite.prepare("SELECT article,views,helpful_events,try_events FROM ga_daily WHERE date=? ORDER BY article").all(recentDate), (row) => ({ ...row })), [
 		{ article: 'chatgpt-desktop-work-setup', views: 7, helpful_events: 3, try_events: 0 },
 		{ article: 'google-workspace-gmail-gemini-productivity', views: 5, helpful_events: 0, try_events: 2 },
 	]);
-	assert.equal(sqlite.prepare("SELECT views FROM ga_daily WHERE date='2026-08-18'").get().views, 9);
+	assert.equal(sqlite.prepare("SELECT views FROM ga_daily WHERE date=?").get(olderDate).views, 9);
 	restore = stubFetch('empty');
 	try { assert.deepEqual(await sync(runtime), { ok: true, rows: 0 }); } finally { restore(); }
-	assert.equal(sqlite.prepare("SELECT count(*) AS count FROM ga_daily WHERE date='2026-09-18'").get().count, 0);
+	assert.equal(sqlite.prepare("SELECT count(*) AS count FROM ga_daily WHERE date=?").get(recentDate).count, 0);
 	const emptySuccess = sqlite.prepare("SELECT value FROM sync_state WHERE key='last_success'").get().value;
-	sqlite.prepare("INSERT INTO ga_daily(date,article,views) VALUES('2026-09-18','chatgpt-desktop-work-setup',11)").run();
+	sqlite.prepare("INSERT INTO ga_daily(date,article,views) VALUES(?,'chatgpt-desktop-work-setup',11)").run(recentDate);
 	restore = stubFetch('failure');
 	try { assert.deepEqual(await sync(runtime), { ok: false, status: 'ga4_http_500' }); } finally { restore(); }
-	assert.equal(sqlite.prepare("SELECT views FROM ga_daily WHERE date='2026-09-18'").get().views, 11);
+	assert.equal(sqlite.prepare("SELECT views FROM ga_daily WHERE date=?").get(recentDate).views, 11);
 	assert.equal(sqlite.prepare("SELECT value FROM sync_state WHERE key='last_success'").get().value, emptySuccess);
 	assert.equal(sqlite.prepare("SELECT value FROM sync_state WHERE key='status'").get().value, 'ga4_http_500');
 	sqlite.close();
