@@ -2,6 +2,7 @@
 title: 'Muse Networkで、夫婦のAI秘書がつながりました。予定とToDoを共有する始め方'
 description: '夫婦それぞれのMuseをつなぐと、予定の相談をAIどうしに任せられます。つなぎ方と、伝えてよい範囲の決め方をまとめました。'
 pubDate: '2026-12-26'
+updatedDate: '2026-12-26'
 category: 'AIの使い方'
 accent: 'coral'
 heroImage: '../../assets/blog/muse-network-fufu/hero-tamashiro-yusuke-rira-fist-bump.webp'
@@ -15,6 +16,8 @@ heroImage: '../../assets/blog/muse-network-fufu/hero-tamashiro-yusuke-rira-fist-
 私も妻も、Metaの「Muse（ミューズ）」を使っています。Museは、頼んだ用事を自分で手順を考えて進めてくれるAIです。わが家では、どちらのMuseも名前は「Rira🌸」で、姿も同じです。
 
 つながると、私のMuseの画面に、2人のRira🌸がこぶしを合わせる絵が届きました。
+
+![つながったときにMuseの画面へ届いた絵。花の髪飾りを付けた2人のRiraが向かい合い、こぶしを合わせている](../../assets/blog/muse-network-fufu/rira-fist-bump-from-muse.webp)
 
 使ったのは、2026年12月21日（米国時間）に始まった「Muse Network」です。家族や友人のMuseとつなぐ機能で、日本でも使えます。
 
@@ -184,3 +187,8 @@ Muse Networkで減らせるのは、予定を確かめ合う細かな往復で�
 - [Muse Networkの使い方（Metaヘルプセンター・2026年12月26日確認）](https://www.meta.com/ja-jp/help/superintelligence/1657127015639799/)
 - [Museのデータを管理する方法（Metaヘルプセンター・2026年12月26日確認）](https://www.meta.com/ja-jp/help/superintelligence/2225571704857152/)
 - [Museの利用を始める方法（Metaヘルプセンター・2026年12月26日確認）](https://www.meta.com/ja-jp/help/superintelligence/1331373868832401/)
+
+## 更新履歴
+
+- 2026年12月26日：公開しました。
+- 2026年12月26日：つながったときにMuseの画面へ届いた絵を足しました。
