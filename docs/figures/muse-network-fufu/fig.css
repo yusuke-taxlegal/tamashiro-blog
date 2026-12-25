@@ -1,0 +1,14 @@
+.stage{width:360px;padding:22px 18px 20px}
+.cap{font-size:21px;line-height:1.45;margin-bottom:14px}
+.step{background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:13px 14px;display:flex;gap:12px;align-items:flex-start}
+.num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--coral);color:#fff;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center}
+.t{font-size:16px;font-weight:800;line-height:1.5;word-break:auto-phrase}
+.t small{display:block;font-size:15px;font-weight:500;color:var(--sub);line-height:1.6;margin-top:2px}
+.down{text-align:center;font-size:18px;color:#94A3B8;font-weight:800;line-height:1;margin:8px 0}
+.note{font-size:12px;line-height:1.6;margin-top:12px;color:var(--sub)}
+.who{flex:none;width:74px;font-size:13px;font-weight:800;text-align:center;border-radius:10px;padding:6px 2px;line-height:1.4}
+.me{background:var(--coral-l);color:#8A3621}.you{background:var(--olive-l);color:#46531F}.both{background:var(--blue-l);color:#1E40AF}
+.role{background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(30,40,60,.08);padding:14px 15px;margin-bottom:12px;border-left:7px solid var(--coral)}
+.role.b{border-color:var(--olive)}.role.c{border-color:#94A3B8}
+.role .k{font-size:15px;color:var(--sub);line-height:1.6;word-break:auto-phrase}
+.role .v{font-size:19px;font-weight:800;line-height:1.5;margin-top:3px}
